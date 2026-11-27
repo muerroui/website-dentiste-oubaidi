@@ -55,29 +55,58 @@ export function buildPageMetadata({
 }
 
 export function getGlobalClinicSchema() {
+  const postalAddress = {
+    "@type": "PostalAddress",
+    streetAddress: CLINIC_INFO.address.street,
+    addressLocality: CLINIC_INFO.address.city,
+    addressRegion: CLINIC_INFO.address.region,
+    postalCode: CLINIC_INFO.address.postalCode,
+    addressCountry: CLINIC_INFO.address.country,
+  };
+
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": ["Dentist", "MedicalClinic", "LocalBusiness"],
         "@id": `${CLINIC_INFO.siteUrl}/#clinic`,
-        name: "Mimosa Smile : Clinique Dentaire Dr. Oubaidi Kénitra",
+        name: CLINIC_INFO.gbpName,
+        alternateName: CLINIC_INFO.fullName,
         url: `${CLINIC_INFO.siteUrl}/`,
+        email: CLINIC_INFO.email,
         logo: `${CLINIC_INFO.siteUrl}/assets/logo-mimosa-smile.svg`,
         image: `${CLINIC_INFO.siteUrl}/assets/mimosa-hero-kenitra.jpg`,
         telephone: CLINIC_INFO.phoneSchema,
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: CLINIC_INFO.phoneSchema,
+            contactType: "customer service",
+            areaServed: "MA",
+            availableLanguage: ["fr", "ar"],
+          },
+          {
+            "@type": "ContactPoint",
+            telephone: CLINIC_INFO.mobileSchema,
+            contactType: "emergency",
+            areaServed: "MA",
+            availableLanguage: ["fr", "ar"],
+          },
+        ],
+        medicalSpecialty: "Dentistry",
+        areaServed: {
+          "@type": "City",
+          name: "Kénitra",
+        },
+        sameAs: [...CLINIC_INFO.sameAs],
+        founder: {
+          "@id": `${CLINIC_INFO.siteUrl}/#physician`,
+        },
         priceRange: "$$",
         currenciesAccepted: "MAD",
         paymentAccepted:
           "Espèces, Carte Bancaire, Chèque, Règlement échelonné par étape clinique",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: CLINIC_INFO.address.street,
-          addressLocality: CLINIC_INFO.address.city,
-          addressRegion: CLINIC_INFO.address.region,
-          postalCode: CLINIC_INFO.address.postalCode,
-          addressCountry: CLINIC_INFO.address.country,
-        },
+        address: postalAddress,
         geo: {
           "@type": "GeoCoordinates",
           latitude: CLINIC_INFO.geo.latitude,
@@ -98,6 +127,19 @@ export function getGlobalClinicSchema() {
             closes: "14:30",
           },
         ],
+      },
+      {
+        "@type": "Physician",
+        "@id": `${CLINIC_INFO.siteUrl}/#physician`,
+        name: CLINIC_INFO.doctorFullName,
+        jobTitle: "Chirurgien-Dentiste",
+        medicalSpecialty: "Dentistry",
+        telephone: CLINIC_INFO.phoneSchema,
+        url: `${CLINIC_INFO.siteUrl}/`,
+        worksFor: {
+          "@id": `${CLINIC_INFO.siteUrl}/#clinic`,
+        },
+        address: postalAddress,
       },
     ],
   };

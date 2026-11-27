@@ -31,7 +31,10 @@ export function Footer() {
               <div className="footer-contact-block">
                 <div className="footer-label-text">Prise de rendez-vous</div>
                 <a href={CLINIC_INFO.phoneHref} className="footer-link-medium">
-                  Tél : {CLINIC_INFO.phoneDisplay}
+                  Fixe : {CLINIC_INFO.phoneDisplay}
+                </a>
+                <a href={CLINIC_INFO.mobileHref} className="footer-link-medium">
+                  Mobile : {CLINIC_INFO.mobileDisplay}
                 </a>
                 <a
                   href={CLINIC_INFO.whatsappHref}

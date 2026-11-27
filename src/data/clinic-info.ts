@@ -1,16 +1,30 @@
 export const CLINIC_INFO = {
   brandName: "Mimosa Smile",
   doctorName: "Dr. Oubaidi",
+  doctorFullName: "Dr. Younes Oubaidi",
+  gbpName: "Mimosa Smile – Clinique Dentaire Dr. Oubaidi",
   fullName: "Mimosa Smile — Clinique Dentaire Dr. Oubaidi Kénitra",
   shortSubtitle: "Dr. Oubaidi · Kénitra",
   siteUrl: "https://mimosasmile.ma",
+  email: "contact@mimosasmile.ma",
   phoneDisplay: "05 30 59 48 00",
   phoneHref: "tel:+212530594800",
   phoneSchema: "+212-530-594800",
-  whatsappDisplay: "06 61 48 20 90",
-  whatsappNumber: "212661482090",
+  mobileDisplay: "06 75 47 72 37",
+  mobileHref: "tel:+212675477237",
+  mobileSchema: "+212-675-477237",
+  whatsappDisplay: "06 75 47 72 37",
+  whatsappNumber: "212675477237",
   whatsappHref:
-    "https://wa.me/212661482090?text=Bonjour%20Cabinet%20Mimosa%20Smile%20K%C3%A9nitra%20(Dr.%20Oubaidi)%2C%20je%20souhaite%20prendre%20un%20rendez-vous.",
+    "https://wa.me/212675477237?text=Bonjour%20Cabinet%20Mimosa%20Smile%20K%C3%A9nitra%20(Dr.%20Oubaidi)%2C%20je%20souhaite%20prendre%20un%20rendez-vous.",
+  sameAs: [
+    "https://www.provenexpert.com/mimosa-smile-clinique-dentaire-dr-oubaidi/",
+    "https://linktr.ee/mimosasmile",
+    "https://mimosasmile.substack.com/",
+    "https://taplink.cc/mimosasmile",
+    "https://allmylinks.com/mimosasmile",
+    "https://lnk.bio/mimosasmile",
+  ],
   address: {
     street:
       "23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01",

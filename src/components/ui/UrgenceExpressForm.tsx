@@ -75,7 +75,7 @@ export function UrgenceExpressForm() {
             id="urg-phone"
             type="tel"
             className="urg-form-input"
-            placeholder="Ex. 06 61 48 20 90"
+            placeholder="Ex. 06 12 34 56 78"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             required

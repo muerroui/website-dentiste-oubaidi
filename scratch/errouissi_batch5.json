@@ -1,0 +1,23 @@
+[
+  {
+    "dir": "taplink.cc",
+    "url": "https://errouissi.taplink.ws/",
+    "category": "Plateforme Profil / Citation",
+    "status": "live_published",
+    "notes": "Profil Taplink DA 88 publie et verifie HTTP 200 sur https://errouissi.taplink.ws/ avec NAP complet, errouissi.ma et Google Maps."
+  },
+  {
+    "dir": "annuaire-nofollow.ovh",
+    "url": "https://annuaire-nofollow.ovh/soumission/remerciements.php",
+    "category": "Annuaire Francophone",
+    "status": "submitted_pending_review",
+    "notes": "Soumis via navigateur dans Entreprises > Justice (id 144) en option Lien Dofollow avec NAP complet et errouissi.ma."
+  },
+  {
+    "dir": "marocannuaire.org",
+    "url": "https://www.marocannuaire.org/errouissi-avocat",
+    "category": "Maroc Local",
+    "status": "submitted_pending_review",
+    "notes": "Compte ID 337576 cree et fiche Pro soumise via navigateur (Activite: Avocat, Ville: MOHAMMEDIA, NAP complet + errouissi.ma) en attente de moderation."
+  }
+]

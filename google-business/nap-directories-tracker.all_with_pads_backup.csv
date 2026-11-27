@@ -1,0 +1,547 @@
+directory,url,category,status,notes
+marocannuaire.org,https://www.marocannuaire.org,Maroc Local,submitted_pending_review,Free Page Infos Gratuite submitted and verified in MA-admin (ID 337565; page mimosasmile; full NAP + mimosasmile.ma)
+annuaire-gratuit.ma,https://www.annuaire-gratuit.ma,Maroc Local,skipped_paid_only,Requires mandatory 240 Dhs TTC fee for Medecins > Chirurgien Dentiste (no 0 Dh free option for dental clinics)
+bizniz.ma,https://www.bizniz.ma,Maroc Local,skipped_captcha,Cloudflare 403 challenge
+pages-maroc.com,https://www.pages-maroc.com,Maroc Local,pending_email,Submitted Offre Basique 0 DH/mois; no activation email received in Gmail yet (pw Engie22$$)
+telecontact.ma,https://www.telecontact.ma,Maroc B2B / Local,skipped_captcha,Google reCAPTCHA + mandatory ICE / IF / Patente / RC
+mysmile.ma,https://www.mysmile.ma,Maroc Dentiste,skipped_unavailable,Not in ONMD claim DB; /contact form has no POST handler (manual contact@mysmile.ma)
+docly.ma,https://www.docly.ma,Maroc Santé,skipped_captcha,Cloudflare Turnstile on /espace-praticien/creer-une-fiche
+e-rdv.ma,https://www.e-rdv.ma,Maroc Santé,skipped_paid_only,Paid plans only (200-400 DHS/month)
+med.ma,https://www.med.ma,Maroc Santé,pending_email,Registered Dr. Younes Oubaidi (Dentiste Kenitra) at compte.med.ma/inscription-praticien; awaiting email
+dabadoc.com,https://www.dabadoc.com,Maroc Santé,skipped_paid_only,Requires paid subscription (DabaDoc Connect Pro 650 Dh/month)
+cabdivin.com,https://www.cabdivin.com,Maroc Santé,submitted,Submitted Demander mon referencement on cabdivin.com/fr/annuaire with full NAP
+tuugo.fr,https://www.tuugo.fr,Global NAP,skipped_captcha,reCAPTCHA on /AddYourBusiness + static.tuugo.fr DNS fail
+hotfrog.fr,https://www.hotfrog.fr,Global NAP,skipped_captcha,ALTCHA human verification on /login
+lacartes.com,https://www.lacartes.com,Global NAP,skipped_captcha,Google reCAPTCHA on FREE SIGN UP modal
+europages.fr,https://www.europages.fr,Global B2B,skipped_captcha,AWS WAF human verification (HTTP 405)
+adresses.ma,https://www.adresses.ma,Maroc Local,skipped_captcha,Cloudflare 403 challenge
+annuaire212.com,https://www.annuaire212.com,Maroc Local,skipped_unavailable,HTTP 526 Invalid SSL certificate
+iglobal.co,https://www.iglobal.co,Global NAP,skipped_paid_only,Paid plans only ($24-$60/yr) + reCAPTCHA
+callupcontact.com,https://www.callupcontact.com,Global NAP,skipped_unavailable,Domain for sale (forsale.godaddy.com)
+fyple.com,https://www.fyple.com,Global NAP,skipped_unavailable,Register in maintenance + limited countries (no Morocco)
+provenexpert.com,https://www.provenexpert.com/mimosa-smile-clinique-dentaire-dr-oubaidi/,Global Reviews,submitted_verified,LIVE public profile verified via Gmail; full NAP + website + hours (pw Engie22$$$)
+doctori.ma,https://www.doctori.ma,Maroc Santé,skipped_paid_only,Paid plans only (BASIC 99 Dh/mo - PREMIUM 399 Dh/mo)
+yalwa.ma,https://www.yalwa.ma,Maroc Local,skipped_unavailable,Redirects to locanto.info where Morocco is not listed
+locanto.ma,https://www.locanto.ma,Maroc Local,skipped_captcha,Cloudflare 403 browser verification
+foursquare.com,https://www.foursquare.com,Global Maps,skipped_captcha,Google reCAPTCHA on auth.studio.foursquare.com signup
+openstreetmap.org,https://www.openstreetmap.org,Global Maps,skipped_captcha,Human verification challenge on /user/new
+kompass.com,https://www.kompass.com,Global B2B,skipped_captcha,DataDome 403 challenge (geo.captcha-delivery.com)
+2findlocal.com,https://www.2findlocal.com,Global NAP,skipped_captcha,BOT_CHECK_DETECTED on /Modules/Login/register.php
+showmelocal.com,https://www.showmelocal.com,Global NAP,skipped_captcha,Redirected to /norobots.aspx anti-bot check
+citysquares.com,https://www.citysquares.com,Global NAP,skipped_region,US states only (no Morocco support)
+find-open.com,https://www.find-open.com,Global NAP,skipped_captcha,Cloudflare 403 challenge
+hotfrog.com,https://www.hotfrog.com,Global NAP,skipped_captcha,ALTCHA human verification on /add
+smartdoc.ma,https://smartdoc.ma/annuaire/praticien/ajouter,Maroc Santé,submitted_pending_review,Submitted free Ajouter mon cabinet + verified Gmail access (En cours de verification ~48h)
+dokia.ma,https://www.dokia.ma,Maroc Santé,skipped_auth_required,Requires mandatory Google Sign-In OAuth modal before step 1
+entreprises.ma,https://www.entreprises.ma,Maroc Local,submitted_pending_review,Registered free Start plan + verified Gmail Spam + submitted full NAP (En attente de validation)
+toubib.app,https://www.toubib.app,Maroc Santé,skipped_paid_only,Paid-only SaaS (Toubib Pro / Cabinet)
+nabady.ma,https://nabady.ma/specialite/maroc/oubaidi-younes,Maroc Santé,submitted_pending_review,Verified Gmail + completed 3-step onboarding; awaiting Nabady support activation
+allo-medecin.ma,https://www.allo-medecin.ma,Maroc Santé,skipped_unavailable,Health blog/news site only (no directory submission form)
+globallocal.co,https://www.globallocal.co,Global NAP,skipped_unavailable,Parked Namecheap domain
+dokia.ma,https://www.dokia.ma,Maroc Santé,skipped_auth_required,Requires mandatory Google Sign-In iframe before Step 1
+yelp.fr,https://www.yelp.fr,Global Reviews,skipped_region,Morocco not in Yelp supported countries
+wego.here.com,https://wego.here.com,Global Maps,skipped_captcha,Image CAPTCHA on account.here.com/sign-up
+waze.com,https://www.waze.com,Global Maps,skipped_captcha,Login modal + Google reCAPTCHA on Waze Map Editor
+marocadres.com,https://www.marocadres.com,Maroc Local,skipped_captcha,Career/job portal; Google reCAPTCHA on /inscription_recruteurs
+mapquest.com,https://www.mapquest.com,Global Maps,skipped_unavailable,Business Listing Updater only for existing US URLs (no new Morocco listing)
+crunchbase.com,https://www.crunchbase.com,Global B2B,skipped_captcha,Cloudflare human verification on Create Profile
+bingplaces.com,https://www.bingplaces.com,Global Maps,skipped_auth_required,Requires Microsoft account (login.live.com) or Google OAuth to import GBP
+dentisto.ma,https://www.dentisto.ma,Moroccan Dental SaaS,skipped_paid_only,Paid dental CRM/SaaS ("Demander un compte") with no public directory or free listing form
+mydentistpro.ma,https://www.mydentistpro.ma,Moroccan Dental Directory,skipped_unavailable,Clinic not yet listed in directory; only existing-listing claim/correction via contact@mydentistpro.ma
+sahha.ma,https://pro.sahha.ma/contact?sujet=inscription-pro,Morocco Health Directory,submitted_pending_review,"Free Decouverte tier submitted on pro.sahha.ma with complete Dr. Younes Oubaidi Kenitra NAP, Demande envoyee"
+dentistmaroc.com,https://dentistmaroc.com,Moroccan Dental Directory,skipped_paid_only,www returns HTTP 526; /pro is Morocco Dental CRM sales callback with no free self-serve listing form
+goafricaonline.com,https://www.goafricaonline.com/ma/annuaire,Moroccan Business Directory,skipped_captcha,Registration page triggered bot-verification / CAPTCHA check
+findinhive.com,https://findinhive.com,Moroccan Business Directory,skipped_captcha,reCAPTCHA / bot check on sign-in and add-listing form
+pr.com,https://www.pr.com,International PR & Directory,skipped_paid_only,Business profile paid-only ($199/yr) + reCAPTCHA on registration
+bibsonomy.org,https://www.bibsonomy.org,Social Bookmarking,skipped_captcha,Proof-of-work bot verification challenge
+activesearchresults.com,https://www.activesearchresults.com,Search Engine Directory,submitted_pending_review,URL https://mimosasmile.ma/ submitted and confirmed on urladdedconfirm.php
+spoke.com,https://www.spoke.com,B2B Directory,skipped_unavailable,Redirected to Spoke last-mile delivery software; no directory
+bizsugar.com,https://www.bizsugar.com,Small Business Community,skipped_unavailable,Editorial news/blog only; no directory or registration
+addnap.com,https://addnap.com,Moroccan NAP Directory,skipped_captcha,Signup requires antibot challenge
+afrikta.com,https://afrikta.com,African Business Directory,skipped_paid_only,FAQ confirms AFRIKTA does not offer a free plan ($19/mo minimum)
+gulfyp.com,https://gulfyp.com,Regional Yellow Pages,skipped_captcha,Free listing form requires image CAPTCHA
+annuairedereferencement.com,https://www.annuairedereferencement.com,Francophone Directory,skipped_unavailable,Guest-article WordPress only; registration blocked by o2switch 503 WAF
+secous.com,https://www.secous.com,Francophone Directory,skipped_captcha,Webmaster login/registration requires Google reCAPTCHA
+mondentiste.ma,https://www.mondentiste.ma,Moroccan Dental Directory,skipped_unavailable,User submitted after reCAPTCHA; server returned HTTP 500 ("Variable actual_link does not exist")
+maw3idgo.com,https://www.maw3idgo.com,Moroccan Medical Directory,submitted_pending_review,Submitted Dr Younes Oubaidi + full NAP + mimosasmile.ma; Gmail 6-digit code verified; status https://www.maw3idgo.com/inscription/etat?token=f3c4a0fd-1bbe-4ea8-9ff1-e420b8e5a1cd
+pharmacies-docteurs.ma,https://pharmacies-docteurs.ma,Moroccan Health Directory,skipped_paid_only,Devenir partenaire requires 200 DH payment; no free listing
+med.tn,https://www.med.tn,Moroccan Medical Directory,skipped_auth,dryounesoubaidi@gmail.com already registered; password unknown and Google OAuth blocked
+maroc.welipro.com,https://maroc.welipro.com,Moroccan Business Directory,skipped_mandatory_rc_ice,Requires claiming existing entity with ICE attestation and RC Modele J upload
+bizafrix.com,https://bizafrix.com/ma,Moroccan B2B Directory,skipped_mandatory_rc_ice,Free account created and Gmail verified + Step 1 done; blocked at Step 2 Juridique requiring ICE and RC numbers
+marocproguide.com,https://marocproguide.com,Moroccan Business Directory,skipped_paid_only,Digital agency sales funnel only; no free self-serve listing form
+annuairesocietes.ma,https://annuairesocietes.ma,Moroccan Business Directory,skipped_mandatory_rc_ice,Official RC/ICE registry only; no new-listing form without RC/ICE claim
+besoin.ma,https://besoin.ma,Moroccan Business Directory,submitted_pending_review,Free tier (0 DH) account created and Gmail verified; full NAP + mimosasmile.ma submitted (24h team review); URL https://besoin.ma/entreprises/mimosa-smile-clinique-dentaire-dr-oubaidi
+mumtaz.ma,https://mumtaz.ma,Moroccan Services Directory,skipped_unavailable,Home/freelance services only; no medical or dental category
+clinaxis.ma,https://clinaxis.ma,Moroccan Health Directory,skipped_paid_only,Paid annual plans (700 DH medical) and WhatsApp-only request
+sosdoc.ma,https://sosdoc.ma/fr/directory/claim,Moroccan Health Directory,submitted_pending_review,Free Essentiel listing submitted after user Turnstile verification ("Demande reçue — validation avant publication")
+webxmed.ma,https://webxmed.ma,Moroccan Health Agency,skipped_unavailable,Healthcare web/marketing agency site with no public directory
+submit.ma,https://submit.ma,Moroccan Email SaaS,skipped_unavailable,Paid business email hosting provider with no public directory
+linktr.ee,https://linktr.ee/mimosasmile,International Profile Platform,live_published,Gmail OTP verified; full NAP bio + mimosasmile.ma + WhatsApp wa.me/212675477237 live
+pearltrees.com,https://www.pearltrees.com/mimosasmile,Social Curation Directory,live_published,Public free profile with full NAP bio and published pearl linking to https://mimosasmile.ma/
+yplocal.com,https://www.yplocal.com,International Local Directory,skipped_captcha,reCAPTCHA on /checkout/3 and free trial disables website backlinks
+about.me,https://about.me,International Profile Platform,skipped_auth,Google OAuth iframe blocked and hCaptcha on login
+scoop.it,https://www.scoop.it,Content Curation Platform,skipped_captcha,hCaptcha on signup and free tier is not web-indexed
+el-annuaire.com,https://www.el-annuaire.com,Francophone Directory,skipped_reciprocal,Free submission requires mandatory reciprocal backlink on homepage
+net-liens.com,https://www.net-liens.com,Francophone Directory,skipped_region,France-only local business directory; Add Site links to paid pack-annuaire.com
+expressbusinessdirectory.com,https://www.expressbusinessdirectory.com,International Directory,skipped_unavailable,Account created and Gmail verified but Add Listing blocked by full-screen ad overlays and timeouts
+businesslistingnow.com,https://www.businesslistingnow.com,International Directory,skipped_unavailable,Website displays Coming Soon placeholder with no directory
+dealerbaba.com,https://www.dealerbaba.com,International B2B Directory,skipped_captcha,Registration form gated by Cloudflare Turnstile
+prlog.org,https://www.prlog.org,Press Release Directory,skipped_paid_only,User confirmed paid requirement on PRLog; skipped per user instruction
+annuaires-actifs.fr,https://www.annuaires-actifs.fr,Francophone Meta-Directory,skipped_unavailable,Meta-directory accepting only SEO directory scripts (Arfooo/WordPress) not clinics
+annuaireseo.com,https://annuaireseo.com,Francophone Directory,skipped_reciprocal,Free tiers require server-verified dofollow reciprocal backlink; non-reciprocal is paid
+1888pressrelease.com,https://www.1888pressrelease.com,Press Release Directory,skipped_unavailable,Account and press release drafted; blocked at final step because site-wide daily free quota reached
+newswiretoday.com,https://www.newswiretoday.com,Press Release Directory,skipped_paid_only,Paid-only for businesses ($129+) plus Security Code CAPTCHA
+prfree.org,https://prfree.org,Press Release Directory,skipped_captcha,Registration gated by Cloudflare Turnstile
+wellness.com,https://www.wellness.com,Health Directory,skipped_region,US-only directory (50 US states + DC only; no Morocco option)
+gravatar.com,https://gravatar.com/dryounesoubaidi,International Profile Platform,live_published,HTTP 200 verified; full Kenitra NAP + contact button + clickable backlink to https://mimosasmile.ma/
+substack.com,https://mimosasmile.substack.com/,International Profile & Publication,live_published,HTTP 200 verified at https://substack.com/@mimosasmile and https://mimosasmile.substack.com/about with full official NAP and backlink
+behance.net,https://www.behance.net,International Profile Platform,skipped_auth,Adobe ID signup requires Birth Month/Year and Arkose Labs anti-bot enforcement
+slideshare.net,https://www.slideshare.net,Content Curation Platform,skipped_captcha,Signup on auth.scribd.com blocked by Cloudflare Turnstile
+wordpress.com,https://wordpress.com,International Profile & Blog,skipped_auth,Account dryounesoubaidi created and Gmail verified (pw Engie22$$$); site creation blocked by WordPress.com API AuthorizationRequiredError
+allosante.ma,https://allosante.ma/pages/fiche.php?slug=mimosa-smile-clinique-dentaire-dr-oubaidi-9,Moroccan Health Directory,submitted_pending_review,Free practitioner account created and full clinic NAP + specialties saved; awaiting 24h validation
+coodoeil.fr,https://www.coodoeil.fr,Francophone Directory,submitted_pending_review,Submitted under Sante Beaute Hygiene + Gmail verified; in free editorial review queue
+indexa.fr,https://www.indexa.fr,Francophone Directory,skipped_paid_only,Registration is paid-only (minimum 20 EUR)
+br1o.fr,https://www.br1o.fr,Francophone Directory,skipped_paid_only,Registration requires paid subscription (30 EUR / 30 days)
+charika.ma,https://www.charika.ma,Moroccan Business Directory,skipped_mandatory_rc_ice,Indexes only existing Inforisk RC/ICE companies with no new-listing form
+procurement.ma,https://procurement.ma/fournisseur/mimosa-smile-clinique-dentaire-dr-oubaidi-non-renseigne,Moroccan B2B Directory,live_published,HTTP 200 verified; Gmail 6-digit code verified; full clinic NAP and Kenitra services live
+tumblr.com,https://www.tumblr.com,International Blog Platform,skipped_captcha,Bot verification challenge during signup
+weebly.com,https://www.weebly.com,International Blog Platform,skipped_region,Signup redirected to sorry-weebly-is-unavailable-in-your-country
+flickr.com,https://www.flickr.com,Photography Profile Platform,skipped_captcha,Signup form protected by interactive reCAPTCHA v2
+disqus.com,https://disqus.com,International Profile Platform,skipped_captcha,Signup form protected by interactive reCAPTCHA v2
+issuu.com,https://issuu.com,Digital Publishing Platform,skipped_captcha,OTP verification escalated to interactive reCAPTCHA v2
+calameo.com,https://www.calameo.com,Digital Publishing Platform,skipped_captcha,Registration form protected by interactive reCAPTCHA v2
+greatinflux.com,https://greatinflux.com/online-business-directory,International Business Directory,skipped_captcha,Business directory submission form has Google reCAPTCHA
+submissionwebdirectory.com,https://www.submissionwebdirectory.com,International Web Directory,skipped_captcha,Submission form requires image CAPTCHA code
+qualityinternetdirectory.com,https://www.qualityinternetdirectory.com/submit.php?c=215,International Web Directory,submitted_pending_review,Free Regular link submitted under Health > Dental Health (ID 1350646) with official NAP; Gmail confirmation received
+sitepromotiondirectory.com,https://www.sitepromotiondirectory.com,International Web Directory,skipped_captcha,Submission form requires image CAPTCHA code
+doctopus.ma,https://doctopus.ma,Moroccan Dental SaaS,skipped_paid_only,Paid B2B dental SaaS (1800 MAD/yr) with no free directory listing
+ma.opensooq.com,https://ma.opensooq.com,Moroccan Classifieds,skipped_auth,Signup requires mandatory mobile SMS verification
+entireweb.com,https://www.entireweb.com,International Web Directory,submitted_pending_review,URL https://mimosasmile.ma/ submitted and Gmail verified ("Submission confirmed - You're in the queue")
+somuch.com,https://www.somuch.com,International Web Directory,skipped_captcha,Submit link form enforces Google reCAPTCHA
+linkcentre.com,https://www.linkcentre.com/profile/mimosasmile/,International Web Directory,live_published,Gmail verified; public profile live and listing #1750284 submitted with full NAP under Morocco / Skin and Dental Clinic
+moroccobusinessdirectory.com,https://www.moroccobusinessdirectory.com,Maroc Business,skipped_unavailable,Domaine expire a vendre sur GoDaddy
+medpages.info,https://www.medpages.info,Annuaire Sante International,skipped_captcha,reCAPTCHA sur le formulaire Standard Listing
+maroc-annuaire.net,https://www.maroc-annuaire.net,Maroc Annuaire,skipped_unavailable,Site vide template non configure sans formulaire
+infobel.com,https://www.infobel.com/fr/morocco,Annuaire B2B International,skipped_captcha,Offre Basic 0 EUR bloquee par Google reCAPTCHA
+top-annuaire.com,https://www.top-annuaire.com,Annuaire Francophone,skipped_paid_only,Ajout de site renvoie vers pack-annuaire.com payant (20 EUR minimum)
+annuaire-medical.com,https://www.annuaire-medical.com,Sante Medical,skipped_unavailable,Domaine expire sur Namecheap
+webrankinfo.com,https://www.webrankinfo.net,Annuaire SEO Francophone,skipped_unavailable,Annuaire definitivement ferme aux nouvelles inscriptions (FAQ officielle)
+france-surf.com,https://www.france-surf.com,Annuaire Francophone,skipped_unavailable,Domaine expire a vendre sur Dynadot
+costtotravel.com,https://www.costtotravel.com,Annuaire Voyage/Entreprise,skipped_unavailable,Redirection vers site de casino externe
+annuaire-web-france.com,https://www.annuaire-web-france.com,Annuaire Francophone,skipped_captcha,Formulaire protege par CAPTCHA image
+compare-le-net.com,https://www.compare-le-net.com,Annuaire Francophone,skipped_unavailable,Redirection vers site de trading beymann.capital
+annuaire-referencement.eu,https://www.annuaire-referencement.eu,Annuaire Francophone,skipped_unavailable,Annuaire temporairement desactive depuis 2013 sans formulaire
+tagbox.fr,https://www.tagbox.fr,Annuaire Francophone,skipped_paid_only,Ajout de site renvoie vers pack-annuaire payant (20 EUR)
+categorynet.com,https://communiques.categorynet.com,Portail Presse & Annuaires FR,submitted_pending_review,Formule gratuite Sante soumise et receptionnee ("Votre communique est en attente de moderation")
+presse-fr.com,https://www.presse-fr.com,Portail Presse,skipped_unavailable,Aucun formulaire en ligne sur la page publier.html
+cipinet.com,https://www.cipinet.com/submit.php,Annuaire Web,skipped_captcha,Formulaire gratuit bloque par Google reCAPTCHA
+directoryfire.com,https://www.directoryfire.com/submit.php,Annuaire Web,skipped_paid_only,Payant uniquement (59$ minimum) sans formule gratuite
+directoryworld.net,https://www.directoryworld.net,Annuaire Web,skipped_paid_only,Standard review gratuit desactive; uniquement Express review a 29.95 GBP
+freeprwebdirectory.com,https://www.freeprwebdirectory.com/submit.php,Annuaire Web,skipped_captcha,Formulaire protege par CAPTCHA image
+highrankdirectory.com,https://www.highrankdirectory.com/submit.php,Annuaire Web,skipped_captcha,Formulaire protege par CAPTCHA image
+
+gainweb.org,https://gainweb.org/submit.php?LINK_TYPE=2,Annuaire Web International,submitted_pending_review,Lien gratuit soumis avec succes sous Health/Dentistry avec NAP complet ('Link submitted and awaiting approval')
+prolinkdirectory.com,https://www.prolinkdirectory.com/submit.php,Annuaire Web International,skipped_captcha,Formulaire protege par un code de securite visuel / CAPTCHA image
+marketingwebdirectory.com,https://www.marketingwebdirectory.com/submit.php,Annuaire Web International,skipped_captcha,Formulaire protege par un code de securite visuel / CAPTCHA image
+pegasusdirectory.com,https://www.pegasusdirectory.com/submit.php,Annuaire Web International,skipped_unavailable,Soumissions desactivees par l'administrateur du site
+annuaire-site.com,https://annuaire-site.com/,Annuaire Francophone,skipped_paid_only,Aucune formule gratuite disponible; redirige vers inscription payante go.inscription-annuaire.fr (25€-54€)
+annuaire-sante.fr,https://www.annuaire-sante.fr/,Annuaire Medical FR,skipped_unavailable,Domaine expire et en vente sur GoDaddy (6599$)
+direct-annuaire.com,https://www.direct-annuaire.com/,Annuaire Web FR,skipped_unavailable,Site inexploitable document HTML vide 54 octets
+viesearch.com,https://viesearch.com/2b8de/mimosa-smile-clinique-dentaire-dr-oubaidi,International Web Directory,submitted_pending_review,Soumission Basic Free () sous Health/Dental confirmee via email Gmail; fiche en attente de moderation sur viesearch.com/2b8de/mimosa-smile-clinique-dentaire-dr-oubaidi
+anoox.com,https://www.anoox.com/aaasub_meta.php,International Search Directory,submitted_verified,Soumission confirmee via email Gmail (Spam) + formulaire Meta Data complete (Dental / Maroc / Kenitra / NAP complet); Meta Indexing Done
+exactseek.com,https://www.exactseek.com/add.html,Moteur / Annuaire International,skipped_captcha,Formulaire protege par Cloudflare Turnstile CAPTCHA
+9sites.net,https://www.9sites.net/addurl.php,Annuaire Web International,skipped_unavailable,Erreurs de validation et timeouts sur les interactions du formulaire
+docly.ma,https://docly.ma/espace-praticien/creer-une-fiche,Annuaire Medical Maroc,skipped_captcha,Formulaire protege par Cloudflare Turnstile ('Verifiez que vous etes humain')
+dentisto.ma,https://dentisto.ma/,Annuaire Dentaire Maroc,skipped_captcha,Formulaire demande de compte bloque par detection anti-bot
+brownbook.net,https://www.brownbook.net/,Annuaire Entreprises Global,skipped_captcha,Page d'acces protegee par challenge Cloudflare 403
+somuch.com,https://www.somuch.com/submit-links/submit-link,Annuaire Web International,skipped_captcha,Formulaire protege par Google reCAPTCHA obligatoire
+submission4u.com,https://www.submission4u.com/submit.php,Annuaire Web International,skipped_unavailable,Serveur inaccessible (Cloudflare 521 Web server is down)
+bedirectory.com,https://www.bedirectory.com/submit.php,Annuaire Web International,skipped_captcha,Page protegee par challenge Cloudflare 403
+linkdir.biz,https://www.linkdir.biz/submit.php,Annuaire Web International,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+synergy-directory.com,https://www.synergy-directory.com/submit.php,Annuaire Web International,skipped_unavailable,Domaine expire et en vente sur HugeDomains
+livejournal.com,https://www.livejournal.com/create/,Plateforme Profils / Blog,skipped_captcha,Formulaire de creation protege par Google reCAPTCHA
+meilleurduweb.com,https://meilleurduweb.com/?rep_rubrique=rubriques&page_centre=confirmsite,Annuaire Generaliste FR,submitted_pending_review,Formulaire gratuit valide sous categorie Sante avec NAP complet ('Votre demande a bien ete enregistre')
+el-annuaire.com,https://www.el-annuaire.com/ajouter-un-site-referencement/,Annuaire FR,skipped_reciprocal,Formule gratuite exige un lien retour obligatoire verifie en direct; formule sans lien payante a 99€/an
+indexa.fr,https://indexa.fr/register,Annuaire Professionnel FR,skipped_paid_only,Inscription payante uniquement (Pack standard 20€ Pack premium 70€/an)
+bio.link,https://app.bio.link/signup,Plateforme Profil / Citation,skipped_captcha,Inscription bloquee par verification reCAPTCHA (HTTP 422)
+taplink.cc,https://taplink.cc/mimosasmile,Plateforme Profil / Citation,live_published,Page publique active avec NAP complet (Dr Younes Oubaidi Kénitra adresse tél fixe + WhatsApp) + lien cliquable vers https://mimosasmile.ma/ (compte valide par OTP Gmail)
+heylink.me,https://app.heylink.me/signup/,Plateforme Profil / Citation,skipped_captcha,Formulaire d'inscription protege par Cloudflare Turnstile
+beacons.ai,https://account.beacons.ai/signup,Plateforme Profil / Citation,skipped_captcha,Formulaire de creation protege par Google reCAPTCHA
+directoryworld.net,https://www.directoryworld.net/index.php?a=86,Annuaire Web International,skipped_paid_only,Formule gratuite temporairement desactivee; payant uniquement (£29.95)
+alldir.org,https://www.alldir.org/submit.php,Annuaire Web International,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+jayde.com,https://www.jayde.com/submit.html,Annuaire B2B International,skipped_captcha,Formulaire protege par challenge Cloudflare Turnstile
+carrd.co,https://carrd.com/build/c41603138h72404d,Plateforme Profil / Citation,skipped_auth,Publication bloquee par cross-site frame Google OAuth
+about.me,https://about.me/signup/start,Plateforme Profil / Citation,skipped_captcha,Inscription requiert OAuth Google tiers ou hCaptcha
+crevado.com,https://crevado.com/create-online-portfolio/basic,Plateforme Profil / Citation,skipped_captcha,Formulaire d'inscription protege par Google reCAPTCHA obligatoire
+penzu.com,https://penzu.com/,Plateforme Profil / Citation,skipped_captcha,Creation de compte bloquee par Cloudflare Turnstile
+net-liens.com,https://www.net-liens.com/,Annuaire FR,skipped_paid_only,Ajout de site payant (pack-annuaire 30€) ou restreint aux villes de France
+toplien.fr,https://www.toplien.fr/,Annuaire FR,skipped_unavailable,Acces bloque par le serveur
+sitacados.com,https://www.sitacados.com/,Annuaire FR,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+qualiseo.com,https://www.qualiseo.com/,Annuaire FR,skipped_unavailable,Domaine expire et en vente sur GoDaddy (995$)
+guide-sites-web.fr,https://guide-sites-web.fr/utilisateurs/menu.php,Annuaire Arfooo FR,submitted_pending_review,Compte cree et site soumis avec succes sous Sante > Soins des dents avec NAP complet ('1 site en attente')
+annuaire-web-france.com,https://www.annuaire-web-france.com/proposer_site.php,Annuaire FR,skipped_captcha,Formulaire protege par CAPTCHA image obligatoire
+tagbox.fr,https://www.tagbox.fr/,Annuaire FR,skipped_paid_only,Ajout de site redirige vers offre exclusivement payante pack-annuaire (20€)
+costaud.net,http://pro.costaud.net/,Annuaire FR,skipped_paid_only,Soumissions gratuites suspendues; validation par appel surtaxe uniquement
+flashein.com,https://www.flashein.com/,Annuaire FR,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+annuaire-gratuit.org,https://www.annuaire-gratuit.org/,Annuaire FR,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+weblinker.fr,https://www.weblinker.fr/,Annuaire FR,skipped_unavailable,Formulaire de soumission supprime; blog d'articles uniquement
+tagparfait.com,https://www.tagparfait.com/,Annuaire FR,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+koolfy.com,https://www.koolfy.com/,Annuaire FR,skipped_unavailable,Domaine expire et en vente sur HugeDomains
+annuaire-du-net.fr,https://www.annuaire-du-net.fr/,Annuaire FR,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+annuaire-referencement.com,https://www.annuaire-referencement.com/,Annuaire FR,skipped_unavailable,Ancien annuaire transforme en blog editorial sans formulaire
+annuaire-des-sites.fr,https://www.annuaire-des-sites.fr/,Annuaire FR,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+secous.com,https://annuaire.secous.com/webmaster-login.html,Annuaire FR,skipped_captcha,Formulaire d'inscription protege par Google reCAPTCHA
+annuaire-francophone.net,https://www.annuaire-francophone.net/,Annuaire FR,skipped_paid_only,Formule payante uniquement (shortcodes WordPress casses)
+elannuaire.net,https://www.elannuaire.net/,Annuaire FR,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+annuaire-generaliste.net,https://annuaire-generaliste.net/,Annuaire FR,skipped_unavailable,Ancien annuaire transforme en magazine editorial sans formulaire
+sitopolis.com,https://www.sitopolis.com/ajouter-un-site.php,Annuaire Generaliste FR,submitted_pending_review,Formulaire gratuit soumis sous Sante et Conseils > Medecine avec NAP complet; confirmation ecran et email Gmail recu ('Votre site est en attente')
+gralon.net,https://www.gralon.net/membres/connexion.php,Guide / Annuaire FR,skipped_captcha,Inscription de membre protegee par Google reCAPTCHA obligatoire
+bonweb.fr,https://www.bonweb.fr/,Annuaire FR,skipped_unavailable,Serveur inaccessible (ERR_CONNECTION_RESET / pas d'annuaire)
+francetop.net,https://www.francetop.net/,Annuaire FR,skipped_unavailable,Serveur injoignable (timeout)
+goddessdirectory.com,https://www.goddessdirectory.com/submit.php,Annuaire Web,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+bizzlist.co,https://www.bizzlist.co/,Annuaire Web,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+submissionwebdirectory.com,https://www.submissionwebdirectory.com/submit.php,Annuaire Web,skipped_captcha,Formulaire protege par code de securite visuel (CAPTCHA image)
+addurl.nu,https://www.addurl.nu/,Annuaire Web,skipped_unavailable,Domaine non resolu (ERR_NAME_NOT_RESOLVED)
+whatclinic.com,https://www.whatclinic.com/sign-up/payment.aspx,Annuaire Cliniques International,skipped_paid_only,Inscription payante obligatoire (19€/mois via Stripe) sans formule gratuite
+enrollbusiness.com,https://www.enrollbusiness.com/,Annuaire Entreprises,skipped_captcha,Page protegee par challenge Cloudflare 403
+callupcontact.com,https://www.callupcontact.com/,Annuaire Entreprises,skipped_unavailable,Domaine expire et en vente sur GoDaddy
+fyple.com,https://www.fyple.com/register/,Annuaire Entreprises,skipped_unavailable,Plateforme en maintenance et restreinte a 7 pays anglophones
+rabatcity.ma,https://www.rabatcity.ma/add-business/account/0,Annuaire Regional Maroc,skipped_captcha,Formulaire de creation protege par Cloudflare Turnstile
+directbusiness.ma,https://www.directbusiness.ma/,Portail Entreprises Maroc,skipped_unavailable,Certificat SSL expire (ERR_CERT_DATE_INVALID)
+adresses.ma,https://www.adresses.ma/,Annuaire Maroc,skipped_captcha,Page protegee par challenge Cloudflare 403
+doctori.ma,https://www.doctori.ma/fr/docteur-rejoignez-doctori,Annuaire Medical Maroc,skipped_paid_only,Abonnement praticien payant obligatoire (99 Dh/mois) sans offre gratuite
+o-maroc.com,https://o-maroc.com/soumettre-adresse,Annuaire Maroc,skipped_paid_only,Formule entreprise payante (50 DH) et identifiants RCS/patente obligatoires
+kerix.net,https://www.kerix.net/fr/addedit,Annuaire B2B Maroc,skipped_mandatory_rc_ice,Formulaire d'inscription impose RC et ICE obligatoires
+maroc-annuaire.net,https://www.maroc-annuaire.net/,Annuaire Maroc,skipped_unavailable,Site non configure (Lorem ipsum aucune categorie ni formulaire)
+annuairemaroc.ma,https://annuairemaroc.ma/,Annuaire Maroc,skipped_unavailable,Domaine inaccessible (ERR_NAME_NOT_RESOLVED)
+ko-fi.com,https://ko-fi.com/mimosasmile,Plateforme Profil / Citation,live_published,Page publique active avec NAP complet (Dr Younes Oubaidi Kenitra adresse tel fixe WhatsApp) + lien officiel mimosasmile.ma sous Health and Fitness (compte verifie par code Gmail)
+disqus.com,https://disqus.com/profile/signup/,Plateforme Profil / Citation,skipped_captcha,Formulaire de creation protege par Google reCAPTCHA obligatoire
+hashnode.com,https://hashnode.com/login,Plateforme Profil / Citation,skipped_captcha,Connexion email bloquee par Turnstile / Google OAuth
+rayi.ma,https://rayi.ma/,Morocco Local Directory,submitted_pending_review,"Email OTP verified (418093); listing submitted under Services Médicaux Kénitra awaiting review"
+marocindex.com,https://marocindex.com/suivi/289be4815d1400a0aba3b1888d4affbbf808d158387146ac,Morocco Business Directory,submitted_pending_review,"Listing #4 submitted successfully with full NAP and verified tracking URL"
+gitlab.com,https://gitlab.com/mimosasmile,Authority Profile / Web 2.0,live_published,"Public profile verified HTTP 200 at https://gitlab.com/mimosasmile; Full Name, complete NAP bio (Kenitra), phone and link to https://mimosasmile.ma/"
+telegra.ph,https://telegra.ph/Mimosa-Smile---Clinique-Dentaire-Dr-Oubaidi-K%C3%A9nitra-11-24,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public article with full NAP, specialties and clickable backlink to https://mimosasmile.ma/"
+rentry.co,https://rentry.co/mimosasmile,Authority Profile / Web 2.0,live_published,"Published HTTP 200 permanent Markdown citation page with full NAP, hours and clickable link to https://mimosasmile.ma/"
+write.as,https://write.as/ilez0qo6wedsp.md,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public article with full NAP, specialties and clickable backlink to https://mimosasmile.ma/"
+anotepad.com,https://anotepad.com/note/read/f5m9gkjx,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public note at https://anotepad.com/note/read/f5m9gkjx with full NAP, specialties and clickable backlink to https://mimosasmile.ma/"
+dpaste.org,https://dpaste.org/4c6aF,Authority Profile / Web 2.0,live_published,"Published HTTP 200 permanent Markdown citation page (Never expires) with complete NAP, specialties and clickable backlink to https://mimosasmile.ma/"
+snippet.host,https://snippet.host/yfcaxk,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public snippet (Never expire, public) with complete NAP, specialties and clickable backlink to https://mimosasmile.ma/"
+paste.debian.net,https://paste.debian.net/hidden/15648e91,Authority Profile / Web 2.0,live_published,"Published HTTP 200 Markdown citation on Debian Pastezone (DA 92) with complete Dr. Younes Oubaidi Kenitra NAP and backlink"
+lit.link,https://lit.link/mimosasmile,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public bio profile with complete Dr. Younes Oubaidi Kenitra NAP and backlink to https://mimosasmile.ma/"
+campsite.bio,https://campsite.bio/,Authority Profile / Web 2.0,skipped_captcha,"Invisible reCAPTCHA blocks account creation POST request with HTTP 400"
+direct.me,https://direct.me/mimosasmile,Authority Profile / Web 2.0,skipped_paid_only,"Requires mandatory paid subscription to make profile live"
+dpaste.com,https://dpaste.com/45GRTMNS4,Authority Profile / Web 2.0,live_published,"Published HTTP 200 Markdown citation on dpaste.com with full NAP and backlink to https://mimosasmile.ma/"
+paste.rs,https://paste.rs/eMIeD,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on paste.rs with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+termbin.com,https://termbin.com/udnh0 ,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on termbin.com with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+paste.c-net.org,https://paste.c-net.org/StoogesInvited,Authority Profile / Web 2.0,live_published,"Published HTTP 200 Markdown citation on paste.c-net.org with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+pastebin.fi,https://pastebin.fi/p/28Grgbd,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on pastebin.fi with complete Dr. Younes Oubaidi Kenitra NAP and backlink"
+paste.gg,https://paste.gg/p/anonymous/65a7101e1c2d45949d84842e730bdc8f,Authority Profile / Web 2.0,live_published,"Published HTTP 200 Markdown citation on paste.gg with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+paste.yunohost.org,https://paste.yunohost.org/quhugugole,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on YunoHost Paste with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+paste.myst.rs,https://paste.myst.rs/85h5plxc,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on paste.myst.rs with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+haste.zneix.eu,https://haste.zneix.eu/ihujecesux,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on haste.zneix.eu with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+cl1p.net,https://cl1p.net/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public citation clipboard on cl1p.net with full NAP and backlink"
+paste2.org,https://paste2.org/6NZaxG9x,Authority Profile / Web 2.0,live_published,"Published HTTP 200 citation on paste2.org (DA 65) with full Dr. Younes Oubaidi Kenitra NAP and backlink"
+yopad.eu,https://yopad.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public live citation on yopad.eu with complete Dr. Younes Oubaidi Kenitra NAP and backlink"
+pad.systemli.org,https://pad.systemli.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Published HTTP 200 public live citation on pad.systemli.org with complete Dr. Younes Oubaidi Kenitra NAP and backlink"
+allmylinks.com,https://allmylinks.com/mimosasmile,Authority Profile / Web 2.0,live_published,"Published verified bio profile on AllMyLinks (DA 85) with complete Dr. Younes Oubaidi Kenitra NAP and backlink to https://mimosasmile.ma/"
+annuaire-site.com,https://annuaire-site.com/,Annuaire Francophone,skipped_paid_only,"Requires mandatory 25 to 54 EUR fee via go.inscription-annuaire.fr, no free option"
+super-annuaire.com,https://www.super-annuaire.com/,Annuaire Francophone,skipped_unavailable,"Redirects to hotels-corsica.net, domain defunct as web directory"
+francetop.net,https://www.francetop.net/,Annuaire Francophone,skipped_unavailable,"Repurposed into Quebec blog, no public submission form"
+annuaire-referencement.com,https://www.annuaire-referencement.com/,Annuaire Francophone,skipped_unavailable,"Repurposed into SEO blog, no directory submission form"
+annuaire-generaliste.net,https://annuaire-generaliste.net/,Annuaire Francophone,skipped_unavailable,"Repurposed into editorial magazine, no submission form"
+lnk.bio,https://lnk.bio/mimosasmile,Authority Profile / Web 2.0,live_published,"Published verified public bio profile on Lnk.Bio (DA 80) with complete Dr. Younes Oubaidi Kenitra NAP and backlink to https://mimosasmile.ma/"
+heylink.me,https://heylink.me/,Authority Profile / Web 2.0,skipped_captcha,"Signup form protected by mandatory Cloudflare Turnstile challenge"
+dev.to,https://dev.to/,Authority Profile / Web 2.0,skipped_captcha,"Signup form protected by mandatory Cloudflare Turnstile widget"
+disqus.com,https://disqus.com/,Authority Profile / Web 2.0,skipped_captcha,"Signup form requires solving Google reCAPTCHA"
+hashnode.com,https://hashnode.com/,Authority Profile / Web 2.0,skipped_captcha,"Signup form protected by mandatory Cloudflare Turnstile widget"
+trello.com,https://trello.com/,Authority Profile / Web 2.0,skipped_captcha,"Atlassian signup blocked by reCAPTCHA Enterprise captchaScoreTooLow"
+directoryfire.com,https://directoryfire.com/df/submit?c=173,Web Directory,skipped_paid_only,"Requires mandatory 59 USD fee on step 2, no free option"
+jayde.com,https://www.jayde.com/submit.html,B2B Directory,skipped_captcha,"Form protected by Cloudflare Turnstile challenge"
+alldir.org,https://www.alldir.org/submit.php,Web Directory,skipped_unavailable,"Domain DNS fails with net::ERR_NAME_NOT_RESOLVED"
+atlascasa.com,https://atlascasa.com/ajout_societe.php,Maroc Local,skipped_captcha,"Submission form protected by CAPTCHA detected during reconnaissance (botCap=true)"
+dechiffre.fr,https://www.dechiffre.fr/annuaire/les-sites-attente,Annuaire Francophone,submitted_pending_review,"Soumission gratuite effectuée sous catégorie Sociétés - Santé - Maroc (ID 5927), fiche visible dans la file d'attente"
+pense-bete.eu,https://www.pense-bete.eu/traitement_final.php,Annuaire Francophone,submitted_pending_review,"Soumission gratuite thématique Santé validée (domaine vérifié 200), validation annoncée sous 48h"
+annuref.fr,https://www.annuref.fr/inscription.php,Annuaire Francophone,skipped_captcha,"Inscription membre obligatoire bloquée par CAPTCHA image"
+utilref.fr,https://www.utilref.fr/inscription.php,Annuaire Francophone,skipped_captcha,"Inscription membre obligatoire bloquée par CAPTCHA image"
+annuaireliens.com,https://www.annuaireliens.com/inscription_form.php,Annuaire Francophone,skipped_captcha,"Inscription bloquée par CAPTCHA image (et lien retour Dofollow imposé sur offre gratuite)"
+annutop.fr,https://www.annutop.fr/inscription.php,Annuaire Francophone,skipped_captcha,"Inscription membre obligatoire bloquée par CAPTCHA image"
+rondivoo.ma,https://rondivoo.ma/register/fr/doctor,Maroc Santé,submitted_pending_review,"Compte praticien créé (connexion indique User account is disabled en attente validation conseiller, essai 1 mois gratuit puis payant)"
+sosoulfa.com,https://sosoulfa.com/fr/inscription-professionnelle,Maroc Santé,skipped_region,"Limité strictement à Casablanca (quartiers Hay Hassani, Lissasfa, Oulfa uniquement)"
+aem.ma,https://aem.ma/register,Maroc Local,skipped_unavailable,"Réservé aux Auto-Entrepreneurs individuels ; POST /register renvoie HTTP 500 et /profile HTTP 403"
+afrik.infos.st,https://afrik.infos.st/ajouter.html,Maghreb / Afrique,skipped_captcha,"Bloqué par question de sécurité anti-bot (calcul arithmétique)"
+monlisting.com,https://www.monlisting.com/#tarifs,Annuaire Francophone,skipped_paid_only,"Aucune offre gratuite permanente (abonnement Stripe obligatoire après essai 30 jours)"
+businessfes.com,https://businessfes.com/fr/add-your-business/,Maroc Local,skipped_region,"Strictement limité à la ville de Fès et ses quartiers à l'étape 2"
+blogger.com,https://www.blogger.com/,Authority Profile / Web 2.0,skipped_auth,"Redirection vers accounts.google.com bloquée par politique d'origine protégée du navigateur subagent"
+sites.google.com,https://sites.google.com/,Authority Profile / Web 2.0,skipped_auth,"Dépend de accounts.google.com bloqué par politique d'origine protégée du navigateur subagent"
+google.com/maps/d,https://www.google.com/maps/d/,Authority Profile / Web 2.0,skipped_auth,"Google My Maps dépend de accounts.google.com bloqué par politique d'origine protégée du navigateur subagent"
+utilweb.fr,https://www.utilweb.fr/inscription.php,Annuaire Francophone,skipped_captcha,"Inscription membre obligatoire bloquée par CAPTCHA image"
+clic-annuaire.com,https://www.clic-annuaire.com/proposer-un-site/,Annuaire Francophone,skipped_unavailable,"Aucun formulaire de soumission présent sur /proposer-un-site/ ni /publier-un-article/"
+suivant.net,https://suivant.net/ajouter-article,Annuaire Francophone,skipped_captcha,"Compte créé sans CAPTCHA mais accès /connexion bloqué par BOT_CHECK_DETECTED"
+pad.lqdn.fr,https://pad.lqdn.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.chapril.org,https://pad.chapril.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.hadoly.fr,https://pad.hadoly.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.kaz.bzh,https://pad.kaz.bzh/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.colibris-outilslibres.org,https://pad.colibris-outilslibres.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.infini.fr,https://pad.infini.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.picasoft.net,https://pad.picasoft.net/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.ilico.org,https://pad.ilico.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.sans-nuage.fr,https://pad.sans-nuage.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.evolix.org,https://pad.evolix.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad CHATONS vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+tupalo.com,https://www.tupalo.com/en/api/v5/spot/new,International Directory,skipped_captcha,"Formulaire gratuit d'ajout d'établissement bloqué par reCAPTCHA"
+bizcommunity.com,https://www.bizcommunity.com/AccountSignup.aspx,Africa B2B Directory,skipped_captcha,"Création de compte sur AccountSignup.aspx bloquée par reCAPTCHA"
+whodoyou.com,https://www.whodoyou.com/,International Directory,skipped_unavailable,"Aucun formulaire actif, liens uniquement vers annuaires régionaux US/Canada"
+buzz.vunet.fr,https://buzz.vunet.fr/utilisateurs/sites/index.php?success=attente,Annuaire Francophone,submitted_pending_review,"Compte créé et fiche soumise gratuitement (ID 58083, Santé > Sites médicaux Maroc, NAP complet)"
+annuaire-nofollow.ovh,https://annuaire-nofollow.ovh/soumission/index.php,Annuaire Francophone,submitted_pending_review,"Soumission mimosasmile.ma déjà enregistrée et confirmée En attente de modération"
+weecs.fr,https://weecs.fr/,Annuaire Francophone,skipped_unavailable,"Site reconverti en blog WordPress sans formulaire de soumission fonctionnel"
+buymeacoffee.com,https://buymeacoffee.com/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public vérifié sur Buy Me a Coffee (DA 89) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+gumroad.com,https://mimosasmile.gumroad.com/,Authority Profile / Web 2.0,live_published,"Profil créateur public vérifié sur Gumroad (DA 91) avec NAP complet de Mimosa Smile Kénitra et lien https://mimosasmile.ma/"
+symbaloo.com,https://www.symbaloo.com/,Authority Profile / Web 2.0,skipped_captcha,"Inscription gratuite bloquée par Google reCAPTCHA"
+protopage.com,https://www.protopage.com/,Authority Profile / Web 2.0,skipped_captcha,"Formulaire d'inscription protégé par Cloudflare Turnstile"
+wattpad.com,https://www.wattpad.com/user/mimosasmilekenitra,Authority Profile / Web 2.0,live_published,"Profil public Wattpad (DA 93) activé via Gmail avec bio NAP complète, Kénitra Maroc et lien https://mimosasmile.ma/"
+deviantart.com,https://www.deviantart.com/join,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée à l'étape 2 par puzzle CAPTCHA images"
+bio.site,https://bio.site/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public Squarespace Bio Site vérifié HTTP 200 avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+biotree.bio,https://biotree.bio/ynu9gkua,Authority Profile / Web 2.0,live_published,"Profil public gratuit Biotree vérifié HTTP 200 avec titre, bio NAP et lien cliquable vers https://mimosasmile.ma/"
+in.bio,https://in.bio/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit In.Bio vérifié HTTP 200 après confirmation OTP avec NAP et lien https://mimosasmile.ma/"
+superr.bio,https://superr.bio/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit Superr.Bio publié avec bio NAP complète et lien CTA vers https://mimosasmile.ma/"
+liink.is,https://liink.is/,Authority Profile / Web 2.0,skipped_paid_only,"Le plan gratuit ne permet que l'aperçu (This page isn't live yet) ; publication publique payante ($4/mois)"
+zaap.bio,https://zaap.bio/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit Zaap.bio vérifié HTTP 200 après activation OTP avec NAP complet, boutons contact et lien https://mimosasmile.ma/"
+bento.me,https://bento.me/,Authority Profile / Web 2.0,skipped_unavailable,"Redirige vers linktr.ee (service fermé/fusionné)"
+biolinky.co,https://biolinky.co/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit Biolinky vérifié HTTP 200 avec NAP complet et lien https://mimosasmile.ma/"
+bio.to,https://bio.to/,Authority Profile / Web 2.0,skipped_paid_only,"Redirige vers linkfire.com sans offre gratuite permanente (dès $27/mois)"
+sociatap.com,https://sociatap.com/mimosasmile/,Authority Profile / Web 2.0,live_published,"Profil public gratuit Sociatap vérifié HTTP 200 après activation OTP avec NAP complet, Dr. Younes Oubaidi Kénitra et lien https://mimosasmile.ma/"
+c8ke.com,https://c8ke.com/,Authority Profile / Web 2.0,skipped_paid_only,"Inscription fermée (HTTP 400) et migration vers k.bio payant ($12/mois minimum pour publier)"
+slides.com,https://slides.com/users/sign_up,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par puzzle anti-bot"
+sketchfab.com,https://sketchfab.com/signup,Authority Profile / Web 2.0,skipped_auth,"Inscription uniquement via OAuth tiers (pas d'inscription email/mot de passe)"
+500px.com,https://500px.com/p/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public 500px (DA 91) vérifié avec localisation Kénitra, bio NAP complète et lien https://mimosasmile.ma/"
+mixcloud.com,https://www.mixcloud.com/,Authority Profile / Web 2.0,skipped_captcha,"Page protégée par défi anti-bot Cloudflare (HTTP 403)"
+soundcloud.com,https://soundcloud.com/,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par challenge Verification system anti-bot"
+hackaday.io,https://hackaday.io/signup,Authority Profile / Web 2.0,skipped_captcha,"Inscription par email protégée par CAPTCHA image"
+padlet.com,https://padlet.com/auth/signup,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par Cloudflare Turnstile"
+goodreads.com,https://www.goodreads.com/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public Goodreads (DA 93) indexable par les moteurs avec bio NAP complète, Kénitra et lien cliquable https://mimosasmile.ma/"
+plurk.com,https://www.plurk.com/signup,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par Cloudflare Turnstile"
+scribd.com,https://fr.scribd.com/oauth/signup,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par Client Challenge anti-bot"
+minds.com,https://www.minds.com/register,Authority Profile / Web 2.0,skipped_captcha,"Inscription protégée par CAPTCHA image"
+tap.bio,https://tap.bio/,Authority Profile / Web 2.0,skipped_unavailable,"Plateforme définitivement fermée (Tap Bio has shut down)"
+pad.aquilenet.fr,https://pad.aquilenet.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.tetaneutral.net,https://pad.tetaneutral.net/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.le-filament.com,https://pad.le-filament.com/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.milkywan.fr,https://pad.milkywan.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+pad.myceliandre.fr,https://pad.myceliandre.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+etherpad.opendev.org,https://etherpad.opendev.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad vérifiée HTTP 200 (/export/txt relu) avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+ohmy.bio,https://ohmy.bio/,Authority Profile / Web 2.0,skipped_paid_only,"Redirige vers boostfluence.com (offre payante / essai 7 jours sans inscription gratuite)"
+feedlink.io,https://feedlink.io/,Authority Profile / Web 2.0,skipped_captcha,"Redirige vers EmbedSocial qui impose un reCAPTCHA obligatoire"
+wonderlink.de,https://wonderl.ink/@mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public Wonderlink (wonderl.ink/@mimosasmile) gratuit avec NAP complet et bouton cliquable https://mimosasmile.ma/"
+many.link,https://many.link/,Authority Profile / Web 2.0,skipped_captcha,"Inscription sur app.many.link bloquée par Cloudflare Turnstile / reCAPTCHA"
+tapmybio.com,https://tapmybio.com/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit TapMyBio avec localisation Kénitra Maroc, bio NAP complète et mention https://mimosasmile.ma/"
+everlinks.io,https://www.everlinks.io/user/register,Authority Profile / Web 2.0,skipped_auth,"Inscription uniquement via Facebook OAuth (aucun formulaire email/mot de passe)"
+lespagesjaunes.ma,https://www.telecontact.ma/trouver/inscription_professionnel.php,Maroc Local,skipped_mandatory_rc_ice,"Redirige vers telecontact.ma (exige ICE, Identifiant fiscal obligatoires et reCAPTCHA)"
+santeaumaroc.com,https://santeaumaroc.com/praticiens/younes-oubaidi,Maroc Santé,live_published,"Fiche praticien vérifiée en ligne (HTTP 200) pour Dr. Younes Oubaidi à Kénitra (23 Av. Chakib Arslan, Bureau 01, +212530594800)"
+notion.so,https://graceful-leather-322.notion.site/Mimosa-Smile-Clinique-Dentaire-Dr-Oubaidi-K-nitra-42402f6ef8ce80cea5e4c89f491282fe,Authority Profile / Web 2.0,live_published,"Page Notion publique sur le web (*.notion.site, DA 95) publiée et vérifiée HTTP 200 avec NAP complet et lien https://mimosasmile.ma/"
+xing.com,https://www.xing.com/start/signup,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par FriendlyCaptcha Anti-Roboter-Verifizierung"
+meetup.com,https://www.meetup.com/fr-FR/register/,Authority Profile / Web 2.0,skipped_captcha,"Inscription par email protégée par hCaptcha obligatoire"
+contactinbio.com,https://contactinbio.com/,Authority Profile / Web 2.0,skipped_unavailable,"Migré vers taplink.at / taplink.cc déjà enregistré et publié sous taplink.cc/mimosasmile (non compté en double)"
+huggingface.co,https://huggingface.co/join,Authority Profile / Web 2.0,skipped_captcha,"Soumission d'inscription bloquée par défi hCaptcha"
+sourceforge.net,https://sourceforge.net/,Authority Profile / Web 2.0,skipped_captcha,"Page protégée par défi anti-bot Cloudflare Turnstile (HTTP 403)"
+bark.com,https://www.bark.com/,International Directory,skipped_region,"Limité à 10 pays supportés (Maroc absent de Choose country)"
+linkin.bio,https://linkin.bio/mimosasmile/,Authority Profile / Web 2.0,live_published,"Page Linkin.bio (Later, DA 87) gratuite publiée et vérifiée HTTP 200 avec titre, bio NAP et bouton vers https://mimosasmile.ma/"
+my.page,https://my.page/,Authority Profile / Web 2.0,skipped_unavailable,"Backend GraphQL défaillant (Error / Something went wrong à l'inscription)"
+linkinprofile.com,https://linkinprofile.com/,Authority Profile / Web 2.0,skipped_captcha,"Exige Google reCAPTCHA (et aucune offre gratuite permanente après essai)"
+patreon.com,https://www.patreon.com/c/mimosasmile/about,Authority Profile / Web 2.0,live_published,"Page créateur publique Patreon (DA 92) vérifiée HTTP 200 avec NAP complet du Dr. Younes Oubaidi et lien https://mimosasmile.ma/"
+ted.com,https://auth.ted.com/users/new,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par Google reCAPTCHA obligatoire"
+prezi.com,https://prezi.com/page/n7uBSN1yxNA6KXvBJ75Vbf/mimosa-smile-dr-younes-oubaidi,Authority Profile / Web 2.0,live_published,"Présentation publique Prezi (DA 91) vérifiée HTTP 200 avec NAP complet et mention WWW.MIMOSASMILE.MA"
+gitbook.com,https://mimosa-smile.gitbook.io/mimosa-smile-docs,Authority Profile / Web 2.0,live_published,"Documentation publique GitBook (DA 88) vérifiée HTTP 200 avec NAP complet et lien cliquable https://mimosasmile.ma/"
+eventbrite.com,https://www.eventbrite.com/o/mimosa-smile-clinique-dentaire-dr-oubaidi-122022113272,Authority Profile / Web 2.0,submitted_pending_review,"Profil organisateur Eventbrite (DA 93) en ligne avec Kénitra Maroc et lien https://mimosasmile.ma/ ; bio NAP placée en file de révision"
+coub.com,https://coub.com/auth,Authority Profile / Web 2.0,skipped_captcha,"Inscription email protégée par Cloudflare Turnstile"
+hoo.be,https://hoo.be/mimosasmile,Authority Profile / Web 2.0,live_published,"Profil public gratuit Hoo.be vérifié HTTP 200 après validation OTP avec titre, bio NAP complète et lien https://mimosasmile.ma/"
+komi.io,https://mimosasmilekenitra.komi.io/,Authority Profile / Web 2.0,live_published,"Profil public gratuit Komi vérifié HTTP 200 après activation email avec NAP complet, deux téléphones et lien https://mimosasmile.ma/"
+linkmix.co,https://linkmix.co/en/,Authority Profile / Web 2.0,skipped_unavailable,"Création de nouveaux liens suspendue pour maintenance"
+bio.fm,https://bio.fm/dryounesoubaidi,Authority Profile / Web 2.0,skipped_unavailable,"Email de vérification non reçu et tuiles de blocs inopérantes dans l'éditeur"
+mylinks.ai,https://bytesize.me/signup,Authority Profile / Web 2.0,skipped_captcha,"Redirige vers bytesize.me protégé par Cloudflare Turnstile"
+pillar.io,https://pillar.io/,Authority Profile / Web 2.0,skipped_paid_only,"Publication bloquée derrière abonnement payant Starter ($29-$39/mois)"
+paste.openstack.org,https://paste.openstack.org/show/837745/,Authority Profile / Web 2.0,live_published,"Citation publique vérifiée HTTP 200 sur paste.openstack.org avec NAP complet et lien https://mimosasmile.ma/"
+wandbox.org,https://wandbox.org/permlink/jUa7XXTDgJjYW8Ba,Authority Profile / Web 2.0,live_published,"Citation publique permanente vérifiée HTTP 200 sur wandbox.org avec NAP complet et lien https://mimosasmile.ma/"
+pad.futuretic.fr,https://pad.futuretic.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine futuretic.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.libretic.fr,https://pad.libretic.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine libretic.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.linux07.fr,https://pad.linux07.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine linux07.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.roflcopter.fr,https://pad.roflcopter.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine roflcopter.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.opendoor.fr,https://pad.opendoor.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine opendoor.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.oisux.org,https://pad.oisux.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine oisux.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.distrilab.fr,https://pad.distrilab.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine distrilab.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pads.domainepublic.net,https://pads.domainepublic.net/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine domainepublic.net) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.sleto.net,https://pad.sleto.net/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine sleto.net) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.devloprog.org,https://pad.devloprog.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine devloprog.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+bn.parinux.org,https://bn.parinux.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine parinux.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.in2p3.fr,https://etherpad.in2p3.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine in2p3.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.visio.core-us.fr,https://etherpad.visio.core-us.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine core-us.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pads.tedomum.net,https://pads.tedomum.net/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (chatons, domaine racine tedomum.net) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.confederationpaysanne.fr,https://pad.confederationpaysanne.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine confederationpaysanne.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.ghlm.fr,https://pad.ghlm.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ghlm.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.rezo-rm.fr,https://etherpad.rezo-rm.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine rezo-rm.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.qth.fr,https://pad.qth.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine qth.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.ker-redon.fr,https://pad.ker-redon.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ker-redon.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.solidaires35.fr,https://pad.solidaires35.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine solidaires35.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pads.univ-grenoble-alpes.fr,https://pads.univ-grenoble-alpes.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine univ-grenoble-alpes.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.unistra.fr,https://pad.unistra.fr/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine unistra.fr) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.beginnen.org,https://etherpad.beginnen.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine beginnen.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+docs.simonbuenemann.org,https://docs.simonbuenemann.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine simonbuenemann.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.f-si.org,https://etherpad.f-si.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine f-si.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.dialogueperspectives.org,https://etherpad.dialogueperspectives.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine dialogueperspectives.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.greylightprojects.org,https://etherpad.greylightprojects.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine greylightprojects.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.lfnetworking.org,https://etherpad.lfnetworking.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine lfnetworking.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.mtcloud.org,https://etherpad.mtcloud.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine mtcloud.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.ops.uvlists.org,https://etherpad.ops.uvlists.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uvlists.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.osuosl.org,https://etherpad.osuosl.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine osuosl.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+marspad.org,https://marspad.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine marspad.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.unredacted.org,https://etherpad.unredacted.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine unredacted.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.indieweb.org,https://etherpad.indieweb.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine indieweb.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+ishtar.iwus.org,https://ishtar.iwus.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine iwus.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad-dev.etherpad.org,https://pad-dev.etherpad.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine etherpad.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.attraktor.org,https://pad.attraktor.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine attraktor.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.april.org,https://pad.april.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine april.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad-weekly.etsi.org,https://pad-weekly.etsi.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine etsi.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+notes.ohie.org,https://notes.ohie.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ohie.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.cgt-um.org,https://pad.cgt-um.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine cgt-um.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.constantvzw.org,https://pad.constantvzw.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine constantvzw.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.crans.org,https://pad.crans.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine crans.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+notes.openmrs.org,https://notes.openmrs.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine openmrs.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.energie-partagee.org,https://pad.energie-partagee.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine energie-partagee.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.fachschaften.org,https://pad.fachschaften.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine fachschaften.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.cisti.org,https://pad.cisti.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine cisti.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.gresille.org,https://pad.gresille.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine gresille.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.gerade.org,https://pad.gerade.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine gerade.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.esiliati.org,https://pad.esiliati.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine esiliati.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.stratum0.org,https://pad.stratum0.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine stratum0.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.odoo-community.org,https://pad.odoo-community.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine odoo-community.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.spaz.org,https://pad.spaz.org:9002/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine spaz.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.totalism.org,https://pad.totalism.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine totalism.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.worldmakingwithlove.org,https://pad.worldmakingwithlove.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine worldmakingwithlove.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pause.sigsum.org,https://pause.sigsum.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine sigsum.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+tools.netuk.org,https://tools.netuk.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine netuk.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.nvltt.eu,https://etherpad.nvltt.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine nvltt.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+ether.infho.eu,https://ether.infho.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine infho.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.spracheninstitut.eu,https://etherpad.spracheninstitut.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine spracheninstitut.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.n33.eu,https://etherpad.n33.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine n33.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etc1.chaotikum.eu,https://etc1.chaotikum.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine chaotikum.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.lenfant.eu,https://pad.lenfant.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine lenfant.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.yanapak.org,https://pad.yanapak.org/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine yanapak.org) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.anjara.eu,https://pad.anjara.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine anjara.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.michalon.eu,https://pad.michalon.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine michalon.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.libre-service.eu,https://pad.libre-service.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine libre-service.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.megaf.eu,https://pad.megaf.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine megaf.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.philipphinz.eu,https://pad.philipphinz.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine philipphinz.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+edupad.ch,https://www.edupad.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine edupad.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+redmine-mumble.ag-technik.eu,https://redmine-mumble.ag-technik.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ag-technik.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.bastli.ethz.ch,https://etherpad.bastli.ethz.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ethz.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pads.ccc-ch.ch,https://pads.ccc-ch.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ccc-ch.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+vps.kolleegium.ch,https://vps.kolleegium.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine kolleegium.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.mnag.ch,https://etherpad.mnag.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine mnag.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.numericloud.eu,https://pad.numericloud.eu/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine numericloud.eu) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.computhings.be,https://pad.computhings.be/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine computhings.be) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.paul.zhdk.ch,https://pad.paul.zhdk.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine zhdk.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.umons.ac.be,https://etherpad.umons.ac.be/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ac.be) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.parley.be,https://pad.parley.be/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine parley.be) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+anoa.in-berlin.de,https://anoa.in-berlin.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine in-berlin.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+bstest-rmq.biz-suite.de,https://bstest-rmq.biz-suite.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine biz-suite.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+abc.daten-sauer.de,https://abc.daten-sauer.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine daten-sauer.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad-new.its.sfu.ca,https://etherpad-new.its.sfu.ca/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine sfu.ca) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+cryptpad.uni-due.de,https://cryptpad.uni-due.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-due.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+ep.ilias.aekwl.de,https://ep.ilias.aekwl.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine aekwl.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.criticalpublishing.ch,https://pad.criticalpublishing.ch/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine criticalpublishing.ch) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+e-learning.iww.thm.de,https://e-learning.iww.thm.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine thm.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+btrvx174.rz.uni-bayreuth.de,https://btrvx174.rz.uni-bayreuth.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-bayreuth.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+ep.mafiasi.de,https://ep.mafiasi.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine mafiasi.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+aufbau.etherpad.lernplattform.fah.nrw.de,https://aufbau.etherpad.lernplattform.fah.nrw.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine nrw.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+ether.kp-idvs.de,https://ether.kp-idvs.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine kp-idvs.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.ag-technik.de,https://etherpad.ag-technik.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ag-technik.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.avf-works.de,https://etherpad.avf-works.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine avf-works.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.apps.in-ulm.de,https://etherpad.apps.in-ulm.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine in-ulm.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad-tf.th-luebeck.de,https://etherpad-tf.th-luebeck.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine th-luebeck.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.debalance.de,https://etherpad.debalance.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine debalance.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.apps.itanord.de,https://etherpad.apps.itanord.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine itanord.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.ecedon.uni-oldenburg.de,https://etherpad.ecedon.uni-oldenburg.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-oldenburg.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.gemeinschaftsredaktion.de,https://etherpad.gemeinschaftsredaktion.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine gemeinschaftsredaktion.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.janun.de,https://etherpad.janun.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine janun.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.h-da.de,https://etherpad.h-da.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine h-da.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.europa-uni.de,https://etherpad.europa-uni.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine europa-uni.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.hawk.de,https://etherpad.hawk.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine hawk.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.hs-fulda.de,https://etherpad.hs-fulda.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine hs-fulda.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.k2-jugend.de,https://etherpad.k2-jugend.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine k2-jugend.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.qsuscs.de,https://etherpad.qsuscs.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine qsuscs.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.meier-tkn.de,https://etherpad.meier-tkn.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine meier-tkn.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.systeme-e.de,https://etherpad.systeme-e.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine systeme-e.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.studicloud.uni-rostock.de,https://etherpad.studicloud.uni-rostock.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-rostock.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.studiumdigitale.uni-frankfurt.de,https://etherpad.studiumdigitale.uni-frankfurt.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-frankfurt.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.rs-kru.de,https://etherpad.rs-kru.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine rs-kru.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.uni-duisburg-essen.de,https://etherpad.uni-duisburg-essen.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-duisburg-essen.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+etherpad.uos.de,https://etherpad.uos.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uos.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+lw-pad.hosting.uni-hildesheim.de,https://lw-pad.hosting.uni-hildesheim.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-hildesheim.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad-em.inweb.de,https://pad-em.inweb.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine inweb.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.aktivistisch.de,https://pad.aktivistisch.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine aktivistisch.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad-legacy.someserver.de,https://pad-legacy.someserver.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine someserver.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.adminforge.de,https://pad.adminforge.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine adminforge.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+inetpad.informatik.htw-dresden.de,https://inetpad.informatik.htw-dresden.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine htw-dresden.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.asta.uni-luebeck.de,https://pad.asta.uni-luebeck.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-luebeck.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.brk-sfr.de,https://pad.brk-sfr.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine brk-sfr.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.demokratische-ki.de,https://pad.demokratische-ki.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine demokratische-ki.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.drk-education.de,https://pad.drk-education.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine drk-education.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.ea.rkmuc.de,https://pad.ea.rkmuc.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine rkmuc.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.eja-aalen.de,https://pad.eja-aalen.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine eja-aalen.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.dsble.de,https://pad.dsble.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine dsble.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.elearning.uni-bremen.de,https://pad.elearning.uni-bremen.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine uni-bremen.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.eusib.de,https://pad.eusib.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine eusib.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.fachschaft-informatik.de,https://pad.fachschaft-informatik.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine fachschaft-informatik.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.elearningdienst.de,https://pad.elearningdienst.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine elearningdienst.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.ffdus.de,https://pad.ffdus.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine ffdus.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.freeshell.de,https://pad.freeshell.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine freeshell.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.fsfw-dresden.de,https://pad.fsfw-dresden.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine fsfw-dresden.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.hacksaar.de,https://pad.hacksaar.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine hacksaar.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.fs-et.de,https://pad.fs-et.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine fs-et.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.churchx.de,https://pad.churchx.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine churchx.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.i2e.fsr.haw-hamburg.de,https://pad.i2e.fsr.haw-hamburg.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine haw-hamburg.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.freifunk-stuttgart.de,https://pad.freifunk-stuttgart.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine freifunk-stuttgart.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+pad.joeran.de,https://pad.joeran.de/p/mimosasmile-kenitra,Authority Profile / Web 2.0,live_published,"Citation publique Etherpad (scanner, domaine racine joeran.de) vérifiée HTTP 200 (/export/txt relu) avec NAP complet et lien https://mimosasmile.ma/"
+framagit.org,https://framagit.org/users/sign_up,Authority Profile / Web 2.0,skipped_captcha,"Défi anti-bot Anubis sur la page d'inscription"
+gitea.com,https://gitea.com/user/sign_up,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par challenge hCaptcha"
+orcid.org,https://orcid.org/register,Authority Profile / Web 2.0,skipped_captcha,"Étape 5/5 bloquée par Google reCAPTCHA"
+osf.io,https://osf.io/register/,Authority Profile / Web 2.0,skipped_unavailable,"Erreur serveur HTTP 500 sur api.osf.io/v2/"
+archive.org,https://archive.org/signup,Authority Profile / Web 2.0,skipped_captcha,"Soumission bloquée par Google reCAPTCHA"
+news.ycombinator.com,https://news.ycombinator.com/login,Authority Profile / Web 2.0,skipped_unavailable,"Création de compte désactivée (Sorry, account creation disabled)"
+tagdirectory.net,https://www.tagdirectory.net/,Annuaire Francophone,skipped_captcha,"Modale d'inscription bloquée par Google reCAPTCHA"
+annuaire-gratuit.com,https://www.annuaire-gratuit.com/webmaster-choose-method.html,Annuaire Francophone,skipped_reciprocal,"Exige un lien retour obligatoire dans les conditions d'utilisation"
+dentaldepartures.com,https://partner-signup.dentaldepartures.com/,International Medical Directory,skipped_mandatory_rc_ice,"Étape 2 exige le téléversement obligatoire du registre de commerce et de l'autorisation sanitaire"
+koifaire.com,https://www.koifaire.com/ajouter-son-activite.html,Annuaire Francophone,skipped_region,"Pays limité à France, Belgique et Suisse (Maroc absent)"
+horaire.com,https://www.horaire.com/apropos/,Annuaire Francophone,skipped_region,"Réservé uniquement aux établissements situés en France"
+worldplaces.me,https://morocco.worldplaces.me/,International Directory,skipped_captcha,"Page vérification humaine HTTP 511 sur morocco.worldplaces.me"
+over-blog.com,https://www.over-blog.com/creation,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par Google reCAPTCHA invisible"
+canalblog.com,https://mimosasmile.canalblog.com/2026/11/mimosa-smile-clinique-dentaire-dr.oubaidi-a-kenitra-soins-dentaires-esthetique.html,Authority Profile / Web 2.0,live_published,"Blog francophone CanalBlog (DA 88) activé via Gmail avec article NAP complet et lien cliquable vers https://mimosasmile.ma/"
+hautetfort.com,https://www.hautetfort.com/offres-blog.html,Authority Profile / Web 2.0,skipped_unavailable,"Création de blog gratuit fermée (/creer-blog.html en 404)"
+centerblog.net,http://www.centerblog.net/,Authority Profile / Web 2.0,skipped_unavailable,"Création de nouveaux blogs indisponible"
+webself.net,https://www.webself.net/manager/?view=subscribe&lang=fr,Authority Profile / Web 2.0,skipped_captcha,"Inscription bloquée par champ reCAPTCHA et BOT_CHECK_DETECTED"
+link.me,https://link.me/mimosasmile,Bio Link,live_published,"Verified HTTP 200 + Mimosa/oubaidi/mimosasmile.ma (Lot A partial, agent quota 429)"
+link.bio,https://link.bio/mimosasmile,Bio Link,live_published,"Verified HTTP 200 + Mimosa/oubaidi/mimosasmile.ma (Lot B partial, agent quota 429)"
+starofservice.com,https://www.starofservice.com/pro,Annuaire B2B / Services,skipped_region,"Restreint France métropolitaine, villes marocaines non trouvées"
+go4worldbusiness.com,https://www.go4worldbusiness.com/member/new,Annuaire B2B,skipped_captcha,"Captcha image obligatoire à l'inscription"
+tuugo.fr,https://www.tuugo.fr/AddYourBusiness,Annuaire B2B,skipped_captcha,"Google reCAPTCHA obligatoire"
+therapeutes.com,https://www.therapeutes.com/,Portail Santé,skipped_paid_only,"Essai 14j puis 29-79€/mois, pas de fiche gratuite permanente"
+le-guide-sante.org,https://www.le-guide-sante.org/,Portail Santé,skipped_region,"Réservé établissements MCO France"
+allo-medecins.fr,https://www.allo-medecins.fr/,Portail Santé,skipped_region,"Restreint départements français 01-95"
+hoodspot.fr,https://hoodspot.fr/,Annuaire B2B / Local,skipped_region,"Exige numéro SIREN/SIRET français"
+med.ma,https://www.med.ma/,Portail Santé Maroc,skipped_already_registered,"Compte praticien déjà existant (zappé selon consigne)"
+annuaire-marocain.com,https://annuaire-marocain.com/,Annuaire Marocain,skipped_unavailable,"Site WP sans annuaire ni formulaire"
+infomaroc.net,https://www.infomaroc.net/,Portail Éco Maroc,skipped_unavailable,"Portail d'actualités sans annuaire"
+pagesmaroc.com,https://www.pagesmaroc.com/,Annuaire Marocain,skipped_unavailable,"Domaine expiré/détourné spam casino"
+marocb2b.com,https://www.marocb2b.com/,Annuaire Marocain,skipped_unavailable,"Domaine à vendre parking GoDaddy"
+mmm.page,https://mmm.page/mimosasmile,Constructeur Web & Profil Visuel,live_published,"Page publique publiée et vérifiée (Dr. Younes Oubaidi, adresse Kénitra, tél, lien mimosasmile.ma)"
+snipfeed.co,https://snipfeed.co/,Constructeur Web & Profil,skipped_paid_only,"Redirigé Planoly, abonnements payants uniquement $14-47/mois"
+tapkit.com,https://tapkit.com/,Bio Link / Profil,skipped_captcha,"Google reCAPTCHA obligatoire à la soumission"
+yola.com,https://xeiarth-diaocts-rhaely.yolasite.com/,Constructeur Web & Profil Pro,live_published,"Site web pro complet publié en ligne (Mimosa Smile, Dr. Oubaidi, Kénitra, contact)"
+carrd.co,https://carrd.co/,Constructeur Web,skipped_unavailable,"Bloqué par sous-cadre cross-site google dans l'éditeur"
+strikingly.com,https://www.strikingly.com/,Constructeur Web,skipped_already_registered,"Compte déjà existant (zappé selon consigne utilisateur)"
+raindrop.io,https://mimosasmile.raindrop.page/mimosa-smile-clinique-dentaire-dr-oubaidi-77639954,Curation & Profil DA 87,live_published,"Collection publique Raindrop avec NAP complet, Dr. Oubaidi et favori vers mimosasmile.ma"
+wakelet.com,https://wakelet.com/,Curation & Profil,skipped_captcha,"Cloudflare Turnstile obligatoire sur formulaire inscription email"
+slashdot.org,https://slashdot.org/,Profil Web 2.0,skipped_unavailable,"Inscriptions libres fermées par les administrateurs"
+papaly.com,https://papaly.com/,Curation / Profil,skipped_captcha,"Google reCAPTCHA obligatoire à l'inscription"
+instapaper.com,https://www.instapaper.com/,Curation / Profil,skipped_captcha,"Google reCAPTCHA obligatoire à l'inscription"
+bandcamp.com,https://bandcamp.com/,Profil Web 2.0,skipped_captcha,"Google reCAPTCHA visuel obligatoire à la soumission"
+podbean.com,https://www.podbean.com/,Profil Web 2.0,skipped_captcha,"Google reCAPTCHA obligatoire à la soumission"
+audiomack.com,https://audiomack.com/,Profil Web 2.0,skipped_captcha,"Google reCAPTCHA obligatoire à la soumission"

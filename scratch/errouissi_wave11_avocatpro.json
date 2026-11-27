@@ -1,0 +1,9 @@
+[
+  {
+    "dir": "avocatpro.ma",
+    "url": "https://avocatpro.ma/fr/avocats/",
+    "category": "Moroccan Legal Directory",
+    "status": "submitted_pending_review",
+    "notes": "Free lawyer listing request submitted (POST /demande-referencement HTTP 201) with full NAP, Barreau de Casablanca, specialties"
+  }
+]

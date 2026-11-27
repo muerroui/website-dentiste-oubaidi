@@ -5,7 +5,7 @@ import { ARTICLES_DATA } from "@/data/articles";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CLINIC_INFO.siteUrl;
-  const now = new Date("2026-11-18");
+  const now = new Date("2026-11-26");
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {

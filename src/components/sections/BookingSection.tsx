@@ -167,7 +167,7 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                       aria-live="polite"
                     >
                       {phoneStatus === "error"
-                        ? "Format attendu : 10 chiffres marocains (ex. 06 61 48 20 90)."
+                        ? "Format attendu : 10 chiffres marocains (ex. 06 12 34 56 78)."
                         : phoneStatus === "ok"
                         ? "Numéro valide pour le rappel du secrétariat."
                         : ""}

@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script async src="https://www.cookiewise.net/api/script.js?website_id=e3edb09e-632c-421b-a241-e4014d1866fd"></script>
+    <title>Add Your Business to LinkCentre | Boost Your Online Visibility</title>
+    <meta name="description" content="Join over 1.6 million businesses on LinkCentre. Get found online and grow your business with the UK's most trusted directory since 1996.">
+    <link rel="canonical" href="https://www.linkcentre.com/addurl/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Add Your Business to LinkCentre">
+    <meta property="og:description" content="Join over 1.6 million businesses. Get found online and grow your visibility.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.linkcentre.com/addurl/">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.cookiewise.net">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+    /* CSS Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    :root {
+        --primary: #0052CC;
+        --primary-dark: #003d99;
+        --primary-light: #e6f0ff;
+        --secondary: #00875A;
+        --accent: #FF5630;
+        --text: #172B4D;
+        --text-light: #5E6C84;
+        --bg: #FAFBFC;
+        --white: #FFFFFF;
+        --border: #DFE1E6;
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.12);
+        --radius: 12px;
+        --radius-lg: 20px;
+    }
+    
+    html { scroll-behavior: smooth; }
+    
+    body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+    }
+    
+    /* Utility */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+    
+    /* Navigation */
+    .nav {
+        background: var(--white);
+        padding: 16px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    
+    .nav-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .nav-logo {
+        font-size: 24px;
+        font-weight: 800;
+        color: var(--primary);
+        text-decoration: none;
+    }
+    
+    .nav-logo span { color: var(--text); }
+    
+    .nav-cta {
+        background: var(--primary);
+        color: var(--white);
+        padding: 10px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        transition: all 0.2s;
+    }
+    
+    .nav-cta:hover {
+        background: var(--primary-dark);
+        transform: translateY(-1px);
+    }
+    
+    /* Hero Section */
+    .hero {
+        background: linear-gradient(135deg, var(--primary) 0%, #0747A6 100%);
+        padding: 80px 0 100px;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 800px;
+        height: 800px;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        pointer-events: none;
+    }
+    
+    .hero-content {
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255,255,255,0.15);
+        color: var(--white);
+        padding: 8px 16px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 24px;
+        backdrop-filter: blur(10px);
+    }
+    
+    .hero-badge svg {
+        width: 16px;
+        height: 16px;
+        fill: #FFD700;
+    }
+    
+    .hero h1 {
+        font-size: clamp(36px, 5vw, 56px);
+        font-weight: 800;
+        color: var(--white);
+        line-height: 1.1;
+        margin-bottom: 20px;
+        letter-spacing: -0.02em;
+    }
+    
+    .hero p {
+        font-size: clamp(18px, 2.5vw, 22px);
+        color: rgba(255,255,255,0.9);
+        max-width: 600px;
+        margin: 0 auto 32px;
+    }
+    
+    .hero-ctas {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 24px;
+    }
+
+    .url-form {
+        display: flex;
+        gap: 12px;
+        max-width: 640px;
+        margin: 0 auto 40px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .url-form input[type="url"] {
+        flex: 1 1 280px;
+        min-width: 220px;
+        padding: 16px 18px;
+        border: 2px solid rgba(255,255,255,0.35);
+        border-radius: 10px;
+        font-size: 16px;
+        background: rgba(255,255,255,0.95);
+        color: var(--text);
+    }
+
+    .url-form input[type="url"]::placeholder { color: #8b97a8; }
+
+    .url-form .btn { flex: 0 0 auto; }
+
+    .heritage {
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        padding: 48px 0;
+    }
+
+    .heritage-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 40px;
+        align-items: start;
+    }
+
+    .heritage h2 {
+        font-size: 28px;
+        margin-bottom: 12px;
+        color: var(--text);
+    }
+
+    .heritage p {
+        color: var(--text-light);
+        margin-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .heritage-badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 20px 0 8px;
+    }
+
+    .heritage-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        background: var(--primary-light);
+        color: var(--primary-dark);
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .heritage-tweet {
+        background: var(--bg);
+        border-radius: var(--radius);
+        padding: 20px;
+        border: 1px solid var(--border);
+    }
+
+    .heritage-tweet .follow-link {
+        display: inline-block;
+        margin-top: 12px;
+        color: var(--primary);
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .hero-heritage {
+        margin-top: 36px;
+        text-align: left;
+        max-width: 920px;
+        margin-left: auto;
+        margin-right: auto;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 24px;
+        align-items: start;
+    }
+
+    .hero-heritage h2 {
+        font-size: 22px;
+        margin: 0 0 10px;
+        color: #fff;
+    }
+
+    .hero-heritage p {
+        color: rgba(255,255,255,0.9);
+        margin-bottom: 12px;
+        font-size: 15px;
+    }
+
+    .hero-heritage .heritage-badge {
+        background: rgba(255,255,255,0.16);
+        color: #fff;
+    }
+
+    .hero-heritage .heritage-tweet {
+        background: rgba(255,255,255,0.96);
+        border-color: transparent;
+    }
+
+    .hero-heritage .heritage-tweet p,
+    .hero-heritage .lc-x-stat p {
+        color: #334155;
+        margin-bottom: 8px;
+    }
+
+    .hero-heritage .lc-x-stat {
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .hero-heritage .follow-link {
+        color: var(--primary);
+    }
+
+    @media (max-width: 800px) {
+        .heritage-grid { grid-template-columns: 1fr; }
+        .hero-heritage { grid-template-columns: 1fr; }
+    }
+    
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 16px 32px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s;
+        cursor: pointer;
+        border: none;
+    }
+    
+    .btn-primary {
+        background: var(--white);
+        color: var(--primary);
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+    
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+    
+    .btn-secondary {
+        background: transparent;
+        color: var(--white);
+        border: 2px solid rgba(255,255,255,0.4);
+    }
+    
+    .btn-secondary:hover {
+        background: rgba(255,255,255,0.1);
+        border-color: var(--white);
+    }
+    
+    /* Social Proof Stats */
+    .hero-stats {
+        display: flex;
+        justify-content: center;
+        gap: 48px;
+        flex-wrap: wrap;
+    }
+    
+    .stat {
+        text-align: center;
+    }
+    
+    .stat-number {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--white);
+        display: block;
+    }
+    
+    .stat-label {
+        font-size: 14px;
+        color: rgba(255,255,255,0.7);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+    
+    /* Trust Bar */
+    .trust-bar {
+        background: var(--white);
+        padding: 24px 0;
+        border-bottom: 1px solid var(--border);
+    }
+    
+    .trust-items {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+    
+    .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text-light);
+        font-size: 14px;
+        font-weight: 500;
+    }
+    
+    .trust-item svg {
+        width: 24px;
+        height: 24px;
+        fill: var(--secondary);
+    }
+    
+    .trust-item img {
+        height: 32px;
+        width: auto;
+    }
+    
+    /* Section Styling */
+    .section {
+        padding: 80px 0;
+    }
+    
+    .section-header {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 48px;
+    }
+    
+    .section-header h2 {
+        font-size: clamp(28px, 4vw, 40px);
+        font-weight: 700;
+        margin-bottom: 16px;
+        color: var(--text);
+    }
+    
+    .section-header p {
+        font-size: 18px;
+        color: var(--text-light);
+    }
+    
+    /* Features Grid */
+    .features {
+        background: var(--white);
+    }
+    
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 32px;
+    }
+    
+    .feature-card {
+        padding: 32px;
+        background: var(--bg);
+        border-radius: var(--radius);
+        transition: all 0.3s;
+    }
+    
+    .feature-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+    }
+    
+    .feature-icon {
+        width: 56px;
+        height: 56px;
+        background: var(--primary-light);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    
+    .feature-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--primary);
+    }
+    
+    .feature-card h3 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+        color: var(--text-light);
+        font-size: 15px;
+    }
+    
+    /* Pricing Section */
+    .pricing {
+        background: var(--bg);
+    }
+    
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    @media (max-width: 1024px) {
+        .pricing-grid {
+            grid-template-columns: 1fr;
+            max-width: 450px;
+            gap: 40px;
+        }
+    }
+    
+    .pricing-card {
+        background: var(--white);
+        border-radius: var(--radius-lg);
+        padding: 36px 28px;
+        border: 2px solid var(--border);
+        position: relative;
+        transition: all 0.3s;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .pricing-card:hover {
+        border-color: var(--primary);
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-4px);
+    }
+    
+    .pricing-card.featured {
+        border-color: var(--primary);
+        box-shadow: var(--shadow-lg);
+        transform: scale(1.02);
+    }
+    
+    .pricing-card.featured:hover {
+        transform: scale(1.04);
+    }
+    
+    .popular-badge {
+        position: absolute;
+        top: -14px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(135deg, var(--primary) 0%, #0747A6 100%);
+        color: var(--white);
+        padding: 8px 20px;
+        border-radius: 50px;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+    }
+    
+    .pricing-header {
+        text-align: center;
+        margin-bottom: 24px;
+    }
+    
+    .pricing-name {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+    
+    .pricing-desc {
+        color: var(--text-light);
+        font-size: 14px;
+    }
+    
+    .pricing-price {
+        text-align: center;
+        margin-bottom: 24px;
+        padding-bottom: 24px;
+        border-bottom: 1px solid var(--border);
+    }
+    
+    .price-amount {
+        font-size: 48px;
+        font-weight: 800;
+        color: var(--text);
+    }
+    
+    .price-period {
+        color: var(--text-light);
+        font-size: 16px;
+    }
+
+    .anniversary-badge {
+        display: inline-block;
+        margin: 0 0 12px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: #fff3cd;
+        color: #856404;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+    }
+
+    .anniversary-ends {
+        margin: 0 auto 8px;
+        font-size: 14px;
+        color: var(--text-light);
+        max-width: 560px;
+    }
+
+    .price-stack--sale .price-was {
+        display: block;
+        font-size: 15px;
+        color: #94a3b8;
+        text-decoration: line-through;
+        font-weight: 600;
+        margin-bottom: 2px;
+    }
+
+    .price-stack--sale .price-was .price-amount {
+        font-size: inherit;
+        font-weight: inherit;
+        color: inherit;
+    }
+
+    .price-stack--sale .price-now {
+        display: block;
+        font-size: 48px;
+        font-weight: 800;
+        letter-spacing: -1px;
+        color: var(--primary);
+        line-height: 1.1;
+    }
+
+    .price-stack--sale .price-save {
+        display: inline-block;
+        margin-top: 6px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: #dcfce7;
+        color: #15803d;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .price-period-note {
+        display: block;
+        margin-top: 6px;
+        font-size: 12px;
+        color: var(--text-light);
+    }
+    
+    .pricing-features,
+    .pricing-card .features {
+        list-style: none !important;
+        flex: 1;
+        margin: 0 0 32px 0;
+        padding: 0;
+    }
+    
+    .pricing-features li,
+    .pricing-card .features li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 12px 0;
+        font-size: 14px;
+        color: var(--text);
+        border-bottom: 1px solid var(--border);
+        list-style: none !important;
+    }
+    
+    .pricing-features li:last-child,
+    .pricing-card .features li:last-child {
+        border-bottom: none;
+    }
+    
+    .pricing-features svg,
+    .pricing-card .features li svg {
+        width: 20px;
+        height: 20px;
+        fill: var(--secondary);
+        flex-shrink: 0;
+        margin-top: 2px;
+    }
+    
+    .pricing-card .features li::before {
+        display: none !important;
+    }
+    
+    .pricing-cta {
+        display: block;
+        text-align: center;
+        padding: 16px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+    
+    .pricing-cta-primary {
+        background: var(--primary);
+        color: var(--white);
+    }
+    
+    .pricing-cta-primary:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+    
+    .pricing-cta-secondary {
+        background: var(--bg);
+        color: var(--primary);
+        border: 2px solid var(--primary);
+    }
+    
+    .pricing-cta-secondary:hover {
+        background: var(--primary-light);
+    }
+    
+    .plans-teaser {
+        text-align: center;
+        max-width: 640px;
+        margin: 0 auto;
+    }
+    .plans-teaser .pricing-cta {
+        display: inline-block;
+        min-width: 220px;
+        margin: 8px 8px 0;
+    }
+    
+    /* Testimonials */
+    .testimonials {
+        background: var(--white);
+    }
+    
+    .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        align-items: stretch;
+    }
+    
+    .testimonial-card {
+        background: var(--bg);
+        border-radius: var(--radius);
+        padding: 32px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .testimonial-quote {
+        font-size: 48px;
+        color: var(--primary);
+        opacity: 0.2;
+        position: absolute;
+        top: 16px;
+        left: 24px;
+        font-family: Georgia, serif;
+    }
+    
+    .testimonial-text {
+        font-size: 16px;
+        color: var(--text);
+        line-height: 1.7;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 1;
+        flex: 1;
+    }
+    
+    .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: auto;
+        padding-top: 16px;
+    }
+    
+    .testimonial-avatar {
+        width: 48px;
+        height: 48px;
+        background: var(--primary-light);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: var(--primary);
+        flex-shrink: 0;
+    }
+    
+    .testimonial-info {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+        flex: 1;
+    }
+    
+    .testimonial-info strong {
+        font-size: 15px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    
+    .testimonial-meta {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+        font-size: 13px;
+        color: var(--text-light);
+    }
+
+    .testimonial-meta .circle-flag {
+        flex-shrink: 0;
+        border: 0.5px solid var(--border) !important;
+    }
+    
+    /* FAQ Section */
+    .faq {
+        background: var(--bg);
+    }
+    
+    .faq-list {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    .faq-item {
+        background: var(--white);
+        border-radius: var(--radius);
+        margin-bottom: 16px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    
+    .faq-question {
+        width: 100%;
+        padding: 24px;
+        background: none;
+        border: none;
+        text-align: left;
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--text);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        font-family: inherit;
+    }
+    
+    .faq-question:hover {
+        color: var(--primary);
+    }
+    
+    .faq-icon {
+        width: 24px;
+        height: 24px;
+        fill: var(--text-light);
+        transition: transform 0.3s;
+        flex-shrink: 0;
+    }
+    
+    .faq-item.active .faq-icon {
+        transform: rotate(180deg);
+    }
+    
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+    }
+    
+    .faq-answer-inner {
+        padding: 0 24px 24px;
+        color: var(--text-light);
+        font-size: 15px;
+        line-height: 1.7;
+    }
+    
+    .faq-item.active .faq-answer {
+        max-height: 500px;
+    }
+    
+    /* Final CTA */
+    .final-cta {
+        background: linear-gradient(135deg, var(--primary) 0%, #0747A6 100%);
+        padding: 80px 0;
+        text-align: center;
+    }
+    
+    .final-cta h2 {
+        font-size: clamp(28px, 4vw, 40px);
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 16px;
+    }
+    
+    .final-cta p {
+        font-size: 18px;
+        color: rgba(255,255,255,0.9);
+        margin-bottom: 32px;
+    }
+    
+    /* Animations */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .animate-in {
+        animation: fadeInUp 0.6s ease-out forwards;
+    }
+    
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+        .hero { padding: 60px 0 80px; }
+        .hero-stats { gap: 32px; }
+        .stat-number { font-size: 24px; }
+        .trust-items { gap: 24px; }
+        .section { padding: 60px 0; }
+        .pricing-card.featured { transform: none; }
+        .pricing-card.featured:hover { transform: translateY(-4px); }
+        .pricing-grid { gap: 40px; }
+        .testimonials-grid { grid-template-columns: 1fr; }
+    }
+    
+    @media (max-width: 480px) {
+        .container { padding: 0 16px; }
+        .hero-ctas { flex-direction: column; align-items: stretch; }
+        .btn { justify-content: center; }
+        .hero-stats { flex-direction: column; gap: 24px; }
+    }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav">
+    <div class="container nav-inner">
+        <a href="/" class="nav-logo">
+            <img src="/images/LinkCentre-Logo.png" alt="Link Centre" style="height: 40px; width: auto;">
+        </a>
+        <a href="/get-started/create/?from=addurl" class="nav-cta">Add Website</a>
+    </div>
+</nav>
+
+<style id="lc-ticker-css">
+.lc-ticker{display:flex;align-items:stretch;width:100%;min-height:40px;background:#fff;border-bottom:1px solid #e5e7eb;color:#172b4d;font:14px/1.45 Inter,Arial,Helvetica,sans-serif;box-sizing:border-box;overflow:hidden}
+.lc-ticker-label{flex:0 0 auto;display:flex;align-items:center;padding:0 14px;background:#c8102e;color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;z-index:1;box-shadow:6px 0 10px -6px rgba(0,0,0,.18)}
+#TICKER,.lc-ticker-viewport,#TICKER.lc-ticker-viewport{display:block!important;flex:1 1 auto;min-width:0;width:auto!important;overflow:hidden!important;line-height:40px;white-space:nowrap}
+.lc-ticker-track{display:inline-block;white-space:nowrap;will-change:transform}
+.lc-ticker-group{display:inline-block;white-space:nowrap;vertical-align:middle}
+.lc-ticker-item{display:inline-block;padding:0 28px;color:#334155;white-space:nowrap;vertical-align:middle;line-height:40px;border-right:1px solid #e5e7eb}
+.lc-ticker-item img{width:16px;height:16px;border:0;border-radius:50%;vertical-align:middle;margin:0 4px 0 2px}
+.lc-ticker-when{color:#64748b;font-size:12px;font-weight:600;margin-right:8px}
+.lc-ticker-quote{color:#1e293b}
+.lc-ticker-item a{color:#0052cc;font-weight:600;text-decoration:none}
+.lc-ticker-item a:hover{text-decoration:underline}
+.lc-ticker-more{font-weight:700}
+</style><div class="lc-ticker" role="region" aria-label="Member testimonials"><span class="lc-ticker-label">Testimonials</span><div id="TICKER" class="lc-ticker-viewport"><div class="lc-ticker-track"><div class="lc-ticker-group"><span class="lc-ticker-item"><span class="lc-ticker-when">posted yesterday</span><span class="lc-ticker-quote">"The website is easy to use, and the AI-generated content feature is very helpful. The listing creation process is smooth and straightforward. I appreciate the simple interface and useful suggestions. Overall, everything looks great so far. Keep up th"</span><span>- <img src="/images/flags/circle/us.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/customclothiers/">Customclothiers</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 24 November</span><span class="lc-ticker-quote">"Link Centre is a useful platform for improving online visibility and discovering opportunities to promote businesses. The interface is simple and easy to navigate. It would be great to see more features, resources, and opportunities for business prom"</span><span>- <img src="/images/flags/circle/un.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/embroiderykits/">Judlin Berna</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 24 November</span><span class="lc-ticker-quote">"The listing process was smooth and easy to understand. The AI-generated content suggestions were helpful and saved time. We appreciate the opportunity to showcase HealthPoints on Link Centre and look forward to improving our online visibility, reachi"</span><span>- <img src="/images/flags/circle/in.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/healthpoints/">Healthpoints</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 22 November</span><span class="lc-ticker-quote">"The onboarding flow was clear and easy to follow. The automatic website analysis and category suggestion were helpful."</span><span>- <img src="/images/flags/circle/me.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/stanislavk/">Stanislavk</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 22 November</span><span class="lc-ticker-quote">"Thank you"</span><span>- <img src="/images/flags/circle/us.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/angelgirlbrianna/">Angel Girl Brianna</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 21 November</span><span class="lc-ticker-quote">"The platform is easy to use and provides a smooth listing submission process.. Overall, a good experience so far."</span><span>- <img src="/images/flags/circle/gb.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/workgl/">Work GL</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 21 November</span><span class="lc-ticker-quote">"Great"</span><span>- <img src="/images/flags/circle/in.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/tekmanprojects/">Tekman Projects</a></span></span><span class="lc-ticker-item"><span class="lc-ticker-when">posted 20 November</span><span class="lc-ticker-quote">"The listing process is simple and user-friendly. It was easy to add our business website and service information. Thank you for providing an opportunity to list GrowVika."</span><span>- <img src="/images/flags/circle/in.svg" width="16" height="16" alt=""> <a href="https://www.linkcentre.com/profile/growvika/">Growvika</a></span></span><a class="lc-ticker-item lc-ticker-more" href="/testimonials/">read more</a></div></div></div></div><script>
+(function(){
+  function start(root){
+    if (!root || root.getAttribute("data-lc-ticker") === "1") return;
+    root.setAttribute("data-lc-ticker", "1");
+    var view = root.querySelector(".lc-ticker-viewport") || root.querySelector("#TICKER");
+    var track = root.querySelector(".lc-ticker-track");
+    var group = root.querySelector(".lc-ticker-group");
+    if (!view || !track || !group) return;
+    view.style.overflow = "hidden";
+    view.style.whiteSpace = "nowrap";
+    view.style.display = "block";
+    track.style.display = "inline-block";
+    track.style.whiteSpace = "nowrap";
+    track.style.animation = "none";
+    group.style.display = "inline-block";
+    group.style.whiteSpace = "nowrap";
+    if (track.children.length === 1) {
+      var clone = group.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      track.appendChild(clone);
+    }
+    var paused = false;
+    root.addEventListener("mouseenter", function(){ paused = true; });
+    root.addEventListener("mouseleave", function(){ paused = false; });
+    var x = 0;
+    var last = 0;
+    var pxPerSec = 28;
+    function frame(now){
+      if (!last) last = now;
+      var dt = Math.min(48, now - last);
+      last = now;
+      var w = group.offsetWidth;
+      if (!paused && w > 40) {
+        x += pxPerSec * (dt / 1000);
+        if (x >= w) x -= w;
+        track.style.transform = "translateX(" + (-x) + "px)";
+      }
+      window.requestAnimationFrame(frame);
+    }
+    window.requestAnimationFrame(frame);
+  }
+  function boot(){
+    var roots = document.querySelectorAll(".lc-ticker");
+    for (var i = 0; i < roots.length; i++) start(roots[i]);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-content">
+        <div class="hero-badge animate-in">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                        Trusted since 1996 - 30 years online
+                    </div>
+        
+        <h1 class="animate-in delay-1">Add Your Website<br>to LinkCentre</h1>
+        
+        <p class="animate-in delay-2">Submit your URL and join 1.6 million+ businesses listed in one of the web’s original directories.</p>
+
+        <form class="url-form animate-in delay-3" action="/get-started/create/" method="get" id="addurl-form">
+            <input type="hidden" name="from" value="addurl">
+            <input type="url" name="url" id="website-url" value="https://" placeholder="https://www.yourwebsite.com" required inputmode="url" autocomplete="url">
+            <button type="submit" class="btn btn-primary">Add Website</button>
+        </form>
+        
+        <div class="hero-ctas animate-in delay-3">
+            <a href="/get-started/create/?from=addurl" class="btn btn-secondary">Create free account</a>
+            <a href="/pricing/?from=addurl" class="btn btn-secondary">View plans</a>
+            <a href="https://secure.linkcentre.com/" class="btn btn-secondary">Already a Member? Login</a>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">1.6M+</span>
+                <span class="stat-label">Worldwide Members</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">30</span>
+                <span class="stat-label">Years Online</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">180+</span>
+                <span class="stat-label">Countries</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Human Reviewed</span>
+            </div>
+        </div>
+
+        <div class="hero-heritage animate-in delay-3">
+            <div>
+                <h2>Get found by people looking for sites like yours.</h2>
+                <p>You get a public listing in a directory that has been used for three decades. Free business profile with value added features and fully interactive dashboard to manage your web account. We check the site before it goes live.</p>
+                <div class="heritage-badges">
+                    <span class="heritage-badge">Since 1996</span>
+                    <span class="heritage-badge">Powered Lycos UK Directory</span>
+                    <span class="heritage-badge">Human-reviewed quality</span>
+                </div>
+            </div>
+            <div class="heritage-tweet">
+                <p style="font-size:13px;color:#64748b;margin-bottom:8px;font-weight:600;">Latest from @InterlinkDG</p>
+                <blockquote class="lc-x-stat">
+    <p>In October 2026 we accepted 24,155 new members, removed 1,645 sites and started to promote 12,227 new websites.</p>
+    <footer>
+        <a href="https://x.com/InterlinkDG" target="_blank" rel="noopener">
+            Interlink Digital Group (@InterlinkDG)
+        </a>
+    </footer>
+</blockquote>
+                <a class="follow-link" href="https://x.com/InterlinkDG" target="_blank" rel="noopener">Follow @InterlinkDG on X</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Bar -->
+<section class="trust-bar">
+    <div class="container">
+        <div class="trust-items">
+            <div class="trust-item">
+                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                <span>30-Day Money-Back Guarantee</span>
+            </div>
+            <div class="trust-item">
+                <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                <span>Secure Payments</span>
+            </div>
+            <div class="trust-item">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span>Human-Reviewed Listings</span>
+            </div>
+            <div class="trust-item">
+                <a href="https://x.com/InterlinkDG" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;font-weight:600;">Follow @InterlinkDG</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="section features">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose LinkCentre?</h2>
+            <p>We're not just a directory - we're your partner in building a stronger online presence.</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                </div>
+                <h3>Human-Verified Quality</h3>
+                <p>Every listing is manually reviewed by our team to ensure quality and relevance. No spam, no junk.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+                </div>
+                <h3>AI-Powered Tools</h3>
+                <p>Our AI helps optimize your listings for maximum visibility and engagement with search engines.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                </div>
+                <h3>Active Community</h3>
+                <p>Join a thriving community of business owners and marketers who trust LinkCentre.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                </div>
+                <h3>Checked before it goes live</h3>
+                <p>An editor looks at your site, then it is listed. No automated dump into the directory.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                </div>
+                <h3>Listed in the directory</h3>
+                <p>Your site appears in a category after an editor checks it. A profile page is not a listing.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                </div>
+                <h3>Website Monitoring</h3>
+                <p>Premium members get alerts if their website goes offline - we've got your back.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Plans teaser: comparison grid lives on /pricing/ only -->
+<section class="section pricing" id="pricing">
+    <div class="container">
+        <div class="section-header plans-teaser">
+            <h2>Free, Plus, Pro, and Premium</h2>
+                        <p>No hidden fees. No long-term contracts. Cancel anytime.</p>
+                        <p>
+                <a href="/pricing/?from=addurl" class="pricing-cta pricing-cta-primary">See plans</a>
+            </p>
+            <p style="margin-top: 20px; color: var(--text-light);">
+                Or <a href="/get-started/create/?from=addurl" style="color: var(--primary); font-weight: 600;">create a free account</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Our Members Say</h2>
+            <p>Join thousands of satisfied businesses already using LinkCentre</p>
+        </div>
+        
+        <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The website is easy to use, and the AI-generated content feature is very helpful. The listing creation process is smooth and straightforward. I appreciate the simple interface and ...</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">C</div>
+                    <div class="testimonial-info">
+                        <strong>Customclothiers</strong>
+                        <span class="testimonial-meta">
+                            <img src="/images/flags/circle/us.svg" width="18" height="18" alt="US" class="circle-flag" style="border-radius: 50%; border: 0.5px solid white;" onerror="this.src='/images/flags/circle/xx.svg'" />                                                        <time datetime="2026-11-25">25 Nov 2026</time>
+                                                    </span>
+                    </div>
+                </div>
+            </div>
+                        <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">Link Centre is a useful platform for improving online visibility and discovering opportunities to promote businesses. The interface is simple and easy to navigate. It would be grea...</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">J</div>
+                    <div class="testimonial-info">
+                        <strong>Judlin Berna</strong>
+                        <span class="testimonial-meta">
+                            <img src="/images/flags/circle/un.svg" width="18" height="18" alt="UN" class="circle-flag" style="border-radius: 50%; border: 0.5px solid white;" onerror="this.src='/images/flags/circle/xx.svg'" />                                                        <time datetime="2026-11-24">24 Nov 2026</time>
+                                                    </span>
+                    </div>
+                </div>
+            </div>
+                        <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The listing process was smooth and easy to understand. The AI-generated content suggestions were helpful and saved time. We appreciate the opportunity to showcase HealthPoints on L...</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">H</div>
+                    <div class="testimonial-info">
+                        <strong>Healthpoints</strong>
+                        <span class="testimonial-meta">
+                            <img src="/images/flags/circle/in.svg" width="18" height="18" alt="IN" class="circle-flag" style="border-radius: 50%; border: 0.5px solid white;" onerror="this.src='/images/flags/circle/xx.svg'" />                                                        <time datetime="2026-11-24">24 Nov 2026</time>
+                                                    </span>
+                    </div>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section faq">
+    <div class="container">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Got questions? We've got answers.</p>
+        </div>
+        
+        <div class="faq-list">
+            
+            <div class="faq-item active">
+                <button class="faq-question">
+                    Is it really free to get started?
+                    <svg class="faq-icon" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Yes! We offer a limited free account that lets you submit your website and create a basic profile. Our paid plans unlock additional features like website monitoring, priority placement, and more.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    How quickly will my website be reviewed?
+                    <svg class="faq-icon" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Every listing is checked by an editor before it goes live. Free submissions join the standard queue. Paid plans get priority review.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I cancel anytime?
+                    <svg class="faq-icon" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Absolutely! There are no long-term contracts. You can cancel your subscription at any time with no penalties or hidden fees. We also offer a 30-day money-back guarantee on all paid plans.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    How does LinkCentre help my SEO?
+                    <svg class="faq-icon" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        LinkCentre has been online since 1996, and our domain rating is 72. A listing on our directory provides a quality backlink to your website, helps with local SEO, and increases your visibility across search engines. Our Pro and Premium plans also include direct search engine submission.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    What payment methods do you accept?
+                    <svg class="faq-icon" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        We accept all major credit cards (Visa, Mastercard, American Express), PayPal, and other secure payment methods through our trusted payment processor. All transactions are encrypted and secure.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final-cta">
+    <div class="container">
+        <h2>Ready to add your website?</h2>
+        <p>Join 1.6 million+ businesses already using LinkCentre</p>
+        <a href="/get-started/create/?from=addurl" class="btn btn-primary">Add Your Website</a>
+    </div>
+</section>
+
+<script>
+// FAQ Accordion
+document.querySelectorAll('.faq-question').forEach(button => {
+    button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const wasActive = item.classList.contains('active');
+        
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        
+        // Open clicked (if wasn't already open)
+        if (!wasActive) {
+            item.classList.add('active');
+        }
+    });
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+
+// Animate elements on scroll
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+        }
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.feature-card, .testimonial-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'all 0.5s ease-out';
+    observer.observe(el);
+});
+</script>
+
+<script src="/addurl/ab-tracker.js" defer></script>
+<script>
+document.body.dataset.abTest = 'addurl_modern_2025';
+document.body.dataset.abVisitor = '6eece0a4bc34c8b5b80a7b8a1894d0f548c65fb90fe8e5d6905f7f046d50dcdb';
+document.body.dataset.abVariant = 'B';
+</script>
+<link rel="stylesheet" href="/css/footer-categories.css?v=20260312" />
+<div class="footer-categories">
+  <div class="footer-categories-inner">
+    <h4>Popular Categories</h4>
+    <div class="footer-cat-links">
+      <a href="/home-and-garden/">Home And Garden</a>
+      <a href="/industry-manufacturing/general/">General Industry</a>
+      <a href="/health-medicine/">Health Medicine</a>
+      <a href="/business/">Business</a>
+      <a href="/business/general/">General Business</a>
+      <a href="/home-family/cleaning-services/">Cleaning Services</a>
+      <a href="/computers-internet/">Computers Internet</a>
+      <a href="/automotive/">Automotive</a>
+      <a href="/travel-tourism/">Travel Tourism</a>
+      <a href="/education/">Education</a>
+      <a href="/shopping/health-beauty/">Health Beauty</a>
+      <a href="/business/finance/">Finance</a>
+      <a href="/recreation-sports/">Recreation Sports</a>
+      <a href="/industry-manufacturing/">Industry Manufacturing</a>
+      <a href="/law-legal/">Law Legal</a>
+      <a href="/industry-manufacturing/construction/">Construction</a>
+      <a href="/shopping/jewellery/">Jewellery</a>
+      <a href="/computers-internet/software/">Software</a>
+      <a href="/food-drink/">Food Drink</a>
+      <a href="/shopping/">Shopping</a>
+      <a href="/home-family/plumbers/">Plumbing Services</a>
+      <a href="/entertainment/">Entertainment</a>
+      <a href="/law-legal/personal-injury/">Personal Injury</a>
+      <a href="/shopping/vape-products/">Vape Products</a>
+    </div>
+  </div>
+</div>
+
+<!-- Cross-brand promo strip above the footer (client-side; zone toggled in admin) -->
+<link rel="stylesheet" href="/pn/unit.css?v=15" id="pn-unit-css" />
+<style id="pn-slot-reserve-css">
+.pn-banner-slot:not([data-pn-filled]):not([data-pn-empty]) {
+    min-height: 122px;
+    box-sizing: border-box;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+@media (max-width: 640px) {
+    .pn-banner-slot:not([data-pn-filled]):not([data-pn-empty]) {
+        min-height: 100px;
+    }
+}
+.pn-banner-slot[data-pn-filled] {
+    min-height: 0;
+    background: none;
+    border: none;
+}
+[data-pn-zone][data-pn-empty] {
+    min-height: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: none !important;
+}
+</style>
+<style>div[data-pn-zone="lc_footer"][data-pn-filled] { margin-bottom: 15px; }</style>
+<div style="max-width:1200px; margin:0 auto; padding:0 20px;">
+    <div class="pn-banner-slot" data-pn-zone="lc_footer" data-pn-format="banner"></div>
+</div>
+<script async src="https://www.linkcentre.com/pn/embed.js?v=15"></script>
+
+<!-- Modern site footer (matches portal/dashboard light grey footer) -->
+<style>
+.portal-footer {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    border-top: 1px solid #e2e8f0;
+    color: #475569;
+    padding: 60px 24px 80px;
+    margin-top: 60px;
+}
+
+.portal-footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.portal-footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+}
+
+.portal-footer-brand {
+    max-width: 300px;
+}
+
+.portal-footer-logo {
+    height: 40px;
+    margin-bottom: 16px;
+}
+
+.portal-footer-tagline {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.portal-footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.portal-footer-social a {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.portal-footer-social a:hover {
+    background: #00498f;
+    border-color: #00498f;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,73,143,0.3);
+}
+
+.portal-footer-column h4 {
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.portal-footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.portal-footer-column li {
+    margin-bottom: 12px;
+}
+
+.portal-footer-column a {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.portal-footer-column a:hover {
+    color: #00498f;
+}
+
+.portal-footer-bottom {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.portal-footer-copyright {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.portal-footer-copyright a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.portal-footer-copyright a:hover {
+    color: #00498f;
+}
+
+@media (max-width: 968px) {
+    .portal-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .portal-footer-brand {
+        grid-column: span 2;
+        max-width: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .portal-footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portal-footer-brand {
+        grid-column: span 1;
+    }
+
+    .portal-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+
+<footer class="portal-footer">
+    <div class="portal-footer-inner">
+        <div class="portal-footer-grid">
+            <div class="portal-footer-brand">
+                <img src="https://www.linkcentre.com/images/LinkCentre-Logo.png" alt="LinkCentre" class="portal-footer-logo">
+                <p class="portal-footer-tagline">
+                    Helping to share the web since 1996. Your trusted partner for online visibility and business growth.
+                </p>
+                <div class="portal-footer-social">
+                    <a href="https://www.facebook.com/interlinkdigital" title="Facebook" target="_blank" rel="noopener">f</a>
+                    <a href="https://x.com/InterlinkDG" title="X (Twitter)" target="_blank" rel="noopener">𝕏</a>
+                </div>
+            </div>
+
+            <div class="portal-footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/addurl/">Submit Website</a></li>
+                    <li><a href="/pricing/">Pricing</a></li>
+                    <li><a href="/members/">Members</a></li>
+                </ul>
+            </div>
+
+            <div class="portal-footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="/about-us/">About Us</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                    <li><a href="/trust/">Trust</a></li>
+                    <li><a href="/w3c/policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="portal-footer-column">
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="/community-activity/">Community</a></li>
+                    <li><a href="/charity/">Charity</a></li>
+                    <li><a href="/media/">Media &amp; Press</a></li>
+                    <li><a href="https://secure.linkcentre.com/" title="Login to Link Centre">Login</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="portal-footer-bottom">
+            <div class="portal-footer-copyright">
+                &copy; 1996 - 2026 LinkCentre. All rights reserved.
+                <a href="https://www.ipo.gov.uk/tmcase/Results/1/UK00002416294" rel="nofollow" target="_blank">UK Trademark 2416294</a>
+                <br>
+                <span style="font-size: 11px;"><a href="https://interlink.digital/" rel="nofollow">Interlink Digital Group Limited</a>. Company No. 5431902 | VAT No. 132978001</span>
+            </div>
+            <style>
+#footer {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-bottom: 20px;
+}
+
+#footer #inner_footer {
+    height: auto !important;
+    overflow: visible;
+}
+
+.lc-tree-nation-wrap {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+}
+
+.lc-tree-nation-wrap--dark {
+    clear: both;
+    width: 100%;
+    justify-content: center;
+    padding-top: 18px;
+    margin-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.lc-tree-nation-wrap--light {
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.lc-tree-nation-wrap--admin {
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.lc-tree-nation-wrap [data-widget-type="offset-website"] {
+    display: inline-block;
+    max-width: 100%;
+    line-height: 0;
+}
+
+.lc-tree-nation-wrap [data-widget-type="offset-website"] iframe {
+    display: block;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .lc-tree-nation-wrap--dark {
+        padding-top: 14px;
+        margin-top: 4px;
+    }
+
+    .lc-tree-nation-wrap--light,
+    .lc-tree-nation-wrap--admin {
+        justify-content: center;
+        width: 100%;
+    }
+}
+</style>
+<script src="https://widgets.tree-nation.com/js/widgets/v3/widgets.min.js" async defer></script>
+<div class="lc-tree-nation-wrap lc-tree-nation-wrap--light" aria-label="Tree-Nation CO2 offset badge">
+    <div data-widget-type="offset-website" data-tree-nation-code="64c29e50daeef" data-lang="en" data-theme="white-monochrome"></div>
+</div>
+        </div>
+    </div>
+</footer>
+
+
+
+<!-- LinkCentre Unified Analytics - Consolidated tracking for better performance -->
+<script defer src="/analytics-unified.js?v=1.0.2" data-cfasync="false"></script>
+
+<!-- ProFeedback.net temporarily disabled - not working properly
+<script 
+  src="https://profeedback.net/api/widget/script?v=3.0.0&site_id=YiSG4D4aoG" 
+  data-site-id="YiSG4D4aoG"
+  data-api-url="https://profeedback.net"
+  data-cfasync="false"
+  async
+></script>
+-->
+
+<script>
+window.LC_USERNAME = 'Guest';
+</script>
+
+<!-- HubSpot removed - Dec 2025 -->
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var toggleBtn = document.querySelector('.toglerbtn');
+    var mobileMenuUl = document.querySelector('.mobile-menu ul');
+    if (toggleBtn && mobileMenuUl) {
+        toggleBtn.addEventListener('click', function() {
+            mobileMenuUl.style.display = mobileMenuUl.style.display === 'none' ? 'block' : 'none';
+        });
+    }
+});
+</script>
+<!-- PageSense and Zoho SalesIQ removed - Dec 2025 -->
+
+<script data-cfasync="false" id="profitwell-js" data-pw-auth="1170b33fdd7f53e8406064364a89bead">
+        (function(i,s,o,g,r,a,m){i[o]=i[o]||function(){(i[o].q=i[o].q||[]).push(arguments)};
+        a=s.createElement(g);m=s.getElementsByTagName(g)[0];a.async=1;a.src=r+'?auth='+
+        s.getElementById(o+'-js').getAttribute('data-pw-auth');m.parentNode.insertBefore(a,m);
+        })(window,document,'profitwell','script','https://public.profitwell.com/js/profitwell.js');
+
+        profitwell('start', {});
+</script>
+<!-- HubSpot duplicate removed - Dec 2025 -->
+
+</body>
+
+</html>

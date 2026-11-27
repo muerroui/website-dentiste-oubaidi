@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Online Notepad &#x2014; a free, fast notepad to take notes online and share them. Autosaves as you type, no sign-up needed. Write in plain or rich text and download as PDF or Word." />
+    <title>Online Notepad - Take Notes and Share Notes Online</title>
+    <script>window.dataLayer = window.dataLayer || []; window.dataLayer.push({ page_location_clean: location.origin + location.pathname });</script>
+    <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-NQC99C3');</script>
+    <link rel="icon" type="image/png" href="https://cdn.anotepad.com/favicon-32x32.png?v=2611260919" sizes="32x32" />
+    <link rel="icon" type="image/png" href="https://cdn.anotepad.com/favicon-16x16.png?v=2611260919" sizes="16x16" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" integrity="sha512-jnSuA4Ss2PkkikSOLtYs8BlYIeeIK1h99ty4YfvRPAlzr377vr3CXDb7sb7eEEBYjDtcYj+AjBH3FLv5uSJuXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.anotepad.com/css/site.min.css?v=2611260919" />
+        <script data-cfasync="false">window.ramp = window.ramp || {}; window.ramp.que = window.ramp.que || []; window.pwEdgeYieldOptions = { iubendaCmpEnabled: false };</script>
+        <script src="https://cdn.anotepad.com/js/ads.js?v=2611260919" data-cfasync="false"></script>
+            <script data-cfasync="false">
+                window.googletag = window.googletag || {}; window.googletag.cmd = window.googletag.cmd || [];
+                window.googletag.cmd.push(function () {
+                    var pubads = window.googletag.pubads && window.googletag.pubads();
+                    if (!pubads || !pubads.addEventListener) return;
+                    var pushAdEvent = function (event, slot) {
+                        window.dataLayer = window.dataLayer || [];
+                        window.dataLayer.push({ event: event, slot: slot && slot.getSlotElementId ? slot.getSlotElementId() : '', cohort: (window.Notepad && window.Notepad.LinkCheckCohort) || '' });
+                    };
+                    pubads.addEventListener('impressionViewable', function (e) { pushAdEvent('ad_impression', e.slot); });
+                    pubads.addEventListener('slotRenderEnded', function (e) { if (!e.isEmpty) pushAdEvent('ad_render', e.slot); });
+                });
+            </script>
+        <script data-cfasync="false">
+            window.fnLoadRamp = function () {
+                if (window.__rampRequested) return;
+                window.__rampRequested = true;
+                var s = document.createElement('script');
+                s.async = true;
+                s.setAttribute('data-cfasync', 'false');
+                s.src = 'https://cdn.intergient.com/1025332/75100/ramp.js';
+                document.head.appendChild(s);
+            };
+            window.fnDeferRampLoad = function () {
+                var isPhone = Math.min(window.screen.width, window.screen.height) < 768;
+                if (!isPhone) {
+                    window.fnLoadRamp();
+                    return;
+                }
+                var whenIdle = function () {
+                    if ('requestIdleCallback' in window) requestIdleCallback(window.fnLoadRamp, { timeout: 2000 });
+                    else setTimeout(window.fnLoadRamp, 200);
+                };
+                if (document.readyState === 'complete') whenIdle();
+                else window.addEventListener('load', whenIdle);
+                setTimeout(window.fnLoadRamp, 4000); 
+            };
+        </script>
+    <script>var Notepad = Notepad || {}; Notepad.Theme = 'light'; Notepad.LanguageCode = 'en'; Notepad.CdnUrl = 'https://cdn.anotepad.com'; Notepad.RootDomain = 'anotepad.com'; Notepad.AdsEnabled = true; Notepad.LinkCheckCohort = 'none'; window.dataLayer = window.dataLayer || []; window.dataLayer.push({ link_check_cohort: 'none' });</script>
+    <link rel="canonical" href="https://anotepad.com/" />
+            <link rel="alternate" hreflang="en" href="https://anotepad.com/" />
+            <link rel="alternate" hreflang="zh-Hans" href="https://cn.anotepad.com/" />
+            <link rel="alternate" hreflang="de" href="https://de.anotepad.com/" />
+            <link rel="alternate" hreflang="es" href="https://es.anotepad.com/" />
+            <link rel="alternate" hreflang="fr" href="https://fr.anotepad.com/" />
+            <link rel="alternate" hreflang="id" href="https://id.anotepad.com/" />
+            <link rel="alternate" hreflang="it" href="https://it.anotepad.com/" />
+            <link rel="alternate" hreflang="ja" href="https://jp.anotepad.com/" />
+            <link rel="alternate" hreflang="ko" href="https://ko.anotepad.com/" />
+            <link rel="alternate" hreflang="pt" href="https://pt.anotepad.com/" />
+            <link rel="alternate" hreflang="ru" href="https://ru.anotepad.com/" />
+            <link rel="alternate" hreflang="th" href="https://th.anotepad.com/" />
+            <link rel="alternate" hreflang="tr" href="https://tr.anotepad.com/" />
+            <link rel="alternate" hreflang="zh-Hant" href="https://tw.anotepad.com/" />
+            <link rel="alternate" hreflang="vi" href="https://vi.anotepad.com/" />
+            <link rel="alternate" hreflang="ar" href="https://ar.anotepad.com/" />
+            <link rel="alternate" hreflang="cs" href="https://cs.anotepad.com/" />
+            <link rel="alternate" hreflang="da" href="https://da.anotepad.com/" />
+            <link rel="alternate" hreflang="nl" href="https://nl.anotepad.com/" />
+            <link rel="alternate" hreflang="fi" href="https://fi.anotepad.com/" />
+            <link rel="alternate" hreflang="el" href="https://el.anotepad.com/" />
+            <link rel="alternate" hreflang="he" href="https://he.anotepad.com/" />
+            <link rel="alternate" hreflang="hi" href="https://hi.anotepad.com/" />
+            <link rel="alternate" hreflang="ms" href="https://ms.anotepad.com/" />
+            <link rel="alternate" hreflang="no" href="https://no.anotepad.com/" />
+            <link rel="alternate" hreflang="pl" href="https://pl.anotepad.com/" />
+            <link rel="alternate" hreflang="sv" href="https://sv.anotepad.com/" />
+            <link rel="alternate" hreflang="uk" href="https://ua.anotepad.com/" />
+        <link rel="alternate" hreflang="x-default" href="https://anotepad.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Online Notepad - Take Notes and Share Notes Online" />
+        <meta property="og:description" content="Online Notepad &#x2014; a free, fast notepad to take notes online and share them. Autosaves as you type, no sign-up needed. Write in plain or rich text and download as PDF or Word." />
+        <meta property="og:url" content="https://anotepad.com/" />
+        <meta property="og:site_name" content="aNotepad" />
+        <meta property="og:image" content="https://cdn.anotepad.com/images/anotepad-og.png" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="Online Notepad - Take Notes and Share Notes Online" />
+        <meta name="twitter:description" content="Online Notepad &#x2014; a free, fast notepad to take notes online and share them. Autosaves as you type, no sign-up needed. Write in plain or rich text and download as PDF or Word." />
+        <meta name="twitter:image" content="https://cdn.anotepad.com/images/anotepad-og.png" />
+    
+
+</head>
+
+<body class="theme-light">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQC99C3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="header">
+    <nav class="navbar navbar-expand-lg navbar-inverse fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/" title="Online Notepad">
+                <img id="logo_img" src="https://cdn.anotepad.com/images/anotepad.svg?v=2611260919" alt="aNotepad" /> aNotepad
+            </a>
+            <span class="sub-title d-none d-lg-inline-block"> - free online notepad</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav nav-pills ms-auto mb-2 mb-lg-0">
+                    <li class="">
+                        <a class="nav-link" href="/templates"><span><i class="bi bi-collection me-2"></i>Templates</span></a>
+                    </li>
+                    <li class="">
+                        <a class="nav-link" href="https://anotepad.cc"><span><i class="bi bi-people me-2"></i>Workspace</span></a>
+                    </li>
+                        <li class="">
+                            <a class="nav-link" href="/create_account"><span><i class="bi bi-box-arrow-in-right me-2"></i>Register/Login</span></a>
+                        </li>
+                        <li><a href="javascript:fnLanguage();" class="nav-link"><i class="bi bi-globe"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="container main-container">
+
+
+<p id="msgDanger" class="alert alert-danger" style="display: none;"></p>
+<p id="msgWarning" class="alert alert-warning" style="display: none;"></p>
+<p id="msgInfo" class="alert alert-info" style="display: none;"></p>
+<p id="msgSuccess" class="alert alert-success" style="display: none;"></p>
+
+
+    <div class="home-hero">
+        <h1 class="home-hero-title">Online Notepad</h1>
+        <p class="home-hero-tagline">A free online notepad to take and share notes &#x2014; right in your browser.</p>
+    </div>
+<div id="edit_content">
+    
+    <form method="post" name="note_form" id="note_form" role="form" class="container g-2" action="//localhost/" onsubmit="return false;">
+        <div class="mb-3 row">
+            <div class="col-sm-12">
+                <input type="text" name="notetitle" id="edit_title" class="form-control title" placeholder="Note Title" tabindex="1" maxlength="200" autocomplete="off" />
+                <input type="hidden" name="notetype" id="notetype" value="PlainText" />
+                <input type="hidden" name="notenumber" id="notenumber" />
+                <input type="hidden" name="autosavenotenumber" id="autosavenotenumber" />
+            </div>
+        </div>
+
+        <div class="mb-3 row">
+            <div class="col-sm-12">
+                <span class="topLinks dropdown">
+                    <a id="notetypeLabel" href="#" data-bs-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                        <i class="bi bi-clipboard2-plus me-1"></i><strong class="dropdown-toggle" id="noteTypeDropdown">New Note</strong>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="notetypeLabel">
+                        <li>
+                            <a class="dropdown-item" href="/" onclick="fnNewPlainText(); return false;">
+                                <i class="bi bi-filetype-txt me-2"></i>Plain Text Note
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="Javascript:fnNewRichText();">
+                                <i class="bi bi-text-paragraph me-2"></i>Rich Text Note
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/markdown" onclick="fnNewMarkdown(); return false;">
+                                <i class="bi bi-markdown me-2"></i>Markdown
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/tasklist" onclick="fnNewTaskList(); return false;">
+                                <i class="bi bi-check-square me-2"></i>Task List
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/bookmark">
+                                <i class="bi bi-bookmark-star me-2"></i>Bookmark
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/whiteboard" onclick="fnNewWhiteboard(); return false;">
+                                <i class="bi bi-easel me-2"></i>Whiteboard
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/spreadsheet" onclick="fnNewSpreadsheet(); return false;">
+                                <i class="bi bi-table me-2"></i>Spreadsheet
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/groupchat" onclick="fnNewGroupChat(); return false;">
+                                <i class="bi bi-chat-dots me-2"></i>Group Chat
+                            </a>
+                        </li>
+                    </ul>
+                </span>
+                    <span class="topLinks"><strong><a href="Javascript:fnImportFile();"><i class="bi bi-file-earmark-arrow-up me-1"></i>Import Docs</a></strong></span>
+                <span class="topLinks"><a class="a2a_dd" rel="nofollow"><strong><i class="bi bi-share me-1"></i>Share</strong></a></span>
+                    <span class="topLinks"><strong><a href="Javascript:fnAiChatToggle();"><i class="bi bi-robot me-1"></i>AI Chat</a></strong></span>
+            </div>
+        </div>
+        
+            <div class="mb-3 row" id="textNoteContainer">
+                <div class="col-sm-12 editor-wrap">
+                    <textarea name="notecontent" class="form-control textarea " id="edit_textarea" placeholder="Note Content" tabindex="2" rows="19"></textarea>
+                        <button type="button" class="editor-maximize-btn" onclick="fnToggleEditor()" title="Maximize Editor"><i class="bi bi-arrows-fullscreen"></i></button>
+                </div>
+            </div>
+
+        
+
+        
+        
+
+
+
+
+        <div class="mb-3 row">
+            <div class="col-md-12" style="margin-bottom: 20px;">
+                <input type="button" class="btn btn-primary" value="Save" id="btnSaveNote" onclick="fnSaveNote();" tabindex="3" />  &nbsp;
+                        <label><i class="bi bi-unlock me-1"></i>Public Note (<a href="/create_account" class="register" tabindex="4">Register</a> for private notes)</label>
+                <span id="actionMessage" style="display: none;" class="alert-success"></span>
+            </div>
+
+
+                <div class="col-md-12">
+                        <!--  [Desktop/Tablet/Mobile] Standard IAB - Center Column 1 -->
+                        <div data-pw-mobi="standard_iab_cntr1" data-pw-desk="standard_iab_cntr1" id="standard_iab_cntr1"></div>
+                        <script type="text/javascript">
+                            window.ramp.que.push(function () {
+                                window.ramp.addTag("standard_iab_cntr1");
+                            })
+                        </script>
+                        <script data-cfasync="false">window.fnDeferRampLoad();</script>
+                    
+                </div>
+        </div>
+    </form>
+
+</div>
+
+<div id="aiChatPanel" class="ai-chat-panel" data-guest="true" >
+    <div class="ai-chat-header">
+        <h6><i class="bi bi-robot me-2"></i>AI Chat</h6>
+        <div class="ai-chat-header-actions">
+            <button type="button" onclick="fnAiChatClear();" title="Clear Chat"><i class="bi bi-trash3"></i></button>
+            <button type="button" onclick="fnAiChatToggle();" title="Close"><i class="bi bi-x-lg"></i></button>
+        </div>
+    </div>
+    <div id="aiChatMessages" class="ai-chat-messages">
+        <div class="ai-chat-empty">Ask the AI assistant a question to get started.</div>
+    </div>
+    <div class="ai-chat-input">
+            <label class="ai-chat-context">
+                <input type="checkbox" onchange="fnAiChatToggleContext(this);" />
+                Chat about this note
+            </label>
+        <div class="ai-chat-input-row">
+            <textarea id="aiChatInput" rows="1" placeholder="Ask me anything..."></textarea>
+            <button type="button" id="aiChatSendBtn" onclick="fnAiChatSend();">Send</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="manageNoteAccessModal" tabindex="-1" role="dialog" aria-labelledby="noteAccessLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="noteAccessModalLabel"><i class="bi bi-shield-check me-2"></i>Note Read Permission</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="form-check mb-2">
+                    <input class="form-check-input-modal" type="radio" name="access" id="accesspublic" value="2" checked=checked onclick="fnNoteAccessRadioChanged('Public');">
+                    <label class="form-check-label ps-1" for="accesspublic"><i class="bi bi-unlock me-1"></i>Public Note</label>
+                </div>
+                <div class="form-check mb-2">
+                    <input class="form-check-input-modal" type="radio" name="access" id="accessprivate" value="1"  onclick="fnNoteAccessRadioChanged('Private');">
+                    <label class="form-check-label ps-1" for="accessprivate"><i class="bi bi-lock me-1"></i>Private Note</label>
+                </div>
+                <div class="form-check mb-2 d-flex align-items-center">
+                    <input class="form-check-input-modal" type="radio" name="access" id="accesspasswordprotected" value="3"  onclick="fnNoteAccessRadioChanged('Password');">
+                    <label class="form-check-label ps-1 me-2" for="accesspasswordprotected"><i class="bi bi-shield-lock me-1"></i>Password Protected Note</label>
+                    <input type="text" name="password" id="password" class="form-control form-control-sm" style="max-width: 150px;" placeholder="Password" />
+                </div>
+                <hr class="my-3" />
+                <h5 class="mb-3"><i class="bi bi-pencil-square me-2"></i>Note Edit Permission</h5>
+                <div class="form-check mb-2">
+                    <input class="form-check-input-modal" type="checkbox" name="quickedit" id="quickedit" value="true" >
+                    <label class="form-check-label ps-1" for="quickedit">Allow others with editor password to edit this note</label>
+                    <input type="text" name="quickeditpassword" id="quickeditpassword" class="form-control form-control-sm mt-2 ms-4" style="max-width: 250px;" placeholder="Editor Password" />
+                </div>
+
+                <div id="noteAccessMessage" class="mt-3 d-none"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" onclick="fnSaveNoteAccess()">Save</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="noteVersionsModal" tabindex="-1" role="dialog" aria-labelledby="noteVersionsModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="myModalLabel">Note Version History</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="noteVersionsContent">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="emailNoteModal" tabindex="-1" role="dialog" aria-labelledby="emailNoteModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="emailNoteModalLabel">Send Note by Email</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="emailNoteContent">
+                <div class="alert alert-warning">This feature is available in Premium plan only. <a href="/settings/membership?from=email-note">Upgrade Now</a> to access more great features.</div>
+                <form role="form">
+                    <div class="mb-3 row">
+                        <label class="col-sm-3 col-form-label">Send to Email</label>
+                        <div class="col-sm-6">
+                            <input type="email" name="emailNoteEmail" id="emailNoteEmail" placeholder="Email Address" class="form-control" maxlength="50" value=""/>
+                        </div>
+                    </div>
+                    <div class="mb-3 row">
+                        <label class="col-sm-3 col-form-label">Note Format</label>
+                        <div class="col-sm-6">
+                            <div class="form-check">
+                                <input class="form-check-input-modal" name="emailNoteType" id="emailNoteTypeHtml" type="radio" value="html" checked="checked"/>
+                                <label class="form-check-label" for="emailNoteTypeHtml">Email body</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input-modal" name="emailNoteType" id="emailNoteTypePdf" type="radio" value="pdf" />
+                                <label class="form-check-label" for="emailNoteTypePdf">PDF attachment</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input-modal" name="emailNoteType" id="emailNoteTypeDocx" type="radio" value="docx" />
+                                <label class="form-check-label" for="emailNoteTypeDocx">Word attachment</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3 row">
+                        <div class="offset-sm-3 col-sm-6">
+                            <div id="emailNoteError" class="alert alert-danger" style="padding: 5px; display: none">Invalid email address</div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal" id="guestDownloadModal" tabindex="-1" role="dialog" aria-labelledby="guestDownloadModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="guestDownloadModalLabel">Save your work with a free account</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Create a free account to unlock more features:</p>
+                <ul class="mb-0">
+                    <li>Access your notes from any device</li>
+                    <li>AI Writing &amp; AI Chat assistance</li>
+                    <li>Never lose your notes</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-link" onclick="fnGuestDownloadContinue()">Continue without account</button>
+                <a href="/create_account?returnUrl=%2F" class="btn btn-primary">Sign up or log in</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    (function () {
+        window._pendingDownloadUrl = null;
+        window.fnGuestDownloadCheck = function (event, linkEl) {
+            event.preventDefault();
+            window._pendingDownloadUrl = linkEl.href;
+            var modal = new bootstrap.Modal(document.getElementById('guestDownloadModal'));
+            modal.show();
+            return false;
+        };
+        window.fnGuestDownloadContinue = function () {
+            var modalEl = document.getElementById('guestDownloadModal');
+            var modal = bootstrap.Modal.getInstance(modalEl);
+            if (modal) modal.hide();
+            if (window._pendingDownloadUrl) {
+                window.open(window._pendingDownloadUrl, '_blank');
+                window._pendingDownloadUrl = null;
+            }
+        };
+    })();
+</script>
+
+<div class="modal" id="premiumPlanModal" tabindex="-1" role="dialog" aria-labelledby="premiumPlanModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="premiumPlanModalLabel">Upgrade to Premium</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="premiumPlanContent">
+                <form method="POST" action="/premium-upgrade" id="formUpgradeToPremium">
+                    <div class="premium-features">
+                        <div><b>aNotepad Premium</b> enables the following additional features:</div>
+ <ul>
+ <li><b>Ad-free experience</b></li>
+ <li><b>AI Writing & AI Chat</b></li>
+ <li><b>File attachments & image uploads</b></li>
+ <li><b>Audio notes</b></li>
+ <li><b>10MB note size & 50 version history</b></li>
+ <li><b>Send notes via email</b></li>
+ <li><b>200 notes/day & 10GB storage</b></li>
+ <li>Starting at <span class="price">$1.99</span>/month, cancel anytime</li>
+ </ul>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button id="btnUpgradeNow" type="button" class="btn btn-primary" onclick="fnUpgradeNow()">Upgrade Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="importFileModal" tabindex="-1" role="dialog" aria-labelledby="importFileModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="importFileModalLabel">Import Note from Word/PDF File</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="importFileContent">
+                <input type="file" name="importFiles" data-fileuploader-limit="1" data-fileuploader-maxSize="1" data-fileuploader-fileMaxSize="1" data-fileuploader-extensions="doc,docx,rtf,odt,html,htm,txt,pdf" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="attachFileModal" tabindex="-1" role="dialog" aria-labelledby="attachFileModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="attachFileModalLabel">Attach Files to Note</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="attachFileContent">
+                    <div class="alert alert-warning">This feature is available in Premium plan only. <a href="/settings/membership?from=attach-file">Upgrade Now</a> to access more great features.</div>
+                    <input type="file" name="attachFiles" data-fileuploader-limit="0" data-fileuploader-maxSize="100" data-fileuploader-fileMaxSize="25" />
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="displayNotes clearfix">
+        <div class="notes">
+            <div style="font-size: 16px;font-weight: bold">My Saved Notes</div>
+            <div class="my_notes">
+            <div class="topLinks">
+                <strong>
+                    <a href="javascript:fnSortByTitle();" role="button" title="Sort Alphabetically"><i class="bi bi-sort-alpha-down me-1"></i>Sort by Title</a>
+                    <a href="javascript:fnSortByUpdated();" role="button" title="Most Recent First"><i class="bi bi-sort-down me-1"></i>Sort by Updated</a>
+                </strong>
+            </div>
+        </div>
+        </div>
+</div>
+
+<div class="modal" id="manageFolderModal" tabindex="-1" role="dialog" aria-labelledby="manageFolderModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="myModalLabel">Manage Collections</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="manageFolderContent">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="shareFolderModal" tabindex="-1" role="dialog" aria-labelledby="shareFolderModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Share &amp; Sell</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="shareFolderContent">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" onclick="fnSaveFolderAccess()">Save</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="home-content" aria-labelledby="home-content-heading">
+    <h2 id="home-content-heading" class="home-content-title">Everything you can do with aNotepad</h2>
+
+    <div class="home-feature-grid">
+            <article class="home-feature-card">
+                <div class="home-feature-icon"><i class="bi bi-share"></i></div>
+                <h3>Save and share your notes</h3>
+                <p>Every note gets its own link you can share with anyone. Choose whether a note is private, public, or password-protected, and let others view or collaborate. Notes you share stay in sync across the web app and the mobile apps.</p>
+            </article>
+            <article class="home-feature-card">
+                <div class="home-feature-icon"><i class="bi bi-cloud-check"></i></div>
+                <h3>Autosave &#x2014; never lose a note</h3>
+                <p>aNotepad saves your work as you type, so you don&#x27;t have to remember to hit save. Your notes are waiting for you in your list whenever you come back.</p>
+            </article>
+            <article class="home-feature-card">
+                <div class="home-feature-icon"><i class="bi bi-lightning-charge"></i></div>
+                <h3>No sign-up required</h3>
+                <p>Start writing instantly &#x2014; no account, no email, no install. When you want folders, sharing history, and syncing across devices, a free account takes only seconds to create.</p>
+            </article>
+            <article class="home-feature-card">
+                <div class="home-feature-icon"><i class="bi bi-shield-lock"></i></div>
+                <h3>Private and secure</h3>
+                <p>You decide who can see each note. Without an account, notes are public so you can share them through their own link; with a free account, new notes are private by default. Either way, you can switch any note between private, public, and password-protected &#x2014; and delete it whenever you like. You never have to share personal information to start.</p>
+            </article>
+            <article class="home-feature-card">
+                <div class="home-feature-icon"><i class="bi bi-file-earmark-arrow-down"></i></div>
+                <h3>Download as PDF or Word</h3>
+                <p>Need your note outside the browser? Export any note as a PDF or Microsoft Word document in one click &#x2014; your text, formatting, and layout come with it.</p>
+            </article>
+        <article class="home-feature-card">
+            <div class="home-feature-icon"><i class="bi bi-grid-1x2"></i></div>
+            <h3>Plain text, rich text, Markdown, tasks and more</h3>
+            <p>Beyond a simple notepad, aNotepad lets you write formatted notes, draft in Markdown, keep checklists, build spreadsheets, and sketch on a whiteboard &#x2014; all in one place:</p>
+            <ul class="home-feature-links">
+                    <li><a href="/richtext">Rich text editor</a></li>
+                    <li><a href="/markdown">Markdown editor</a></li>
+                    <li><a href="/tasklist">Task lists</a></li>
+                    <li><a href="/spreadsheet">Online spreadsheet</a></li>
+                    <li><a href="/whiteboard">Online whiteboard</a></li>
+            </ul>
+        </article>
+    </div>
+
+    <h2 class="home-faq-heading">Frequently asked questions</h2>
+    <div class="home-faq">
+            <details class="home-faq-item">
+                <summary><span>Is aNotepad free?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>Yes. aNotepad is a free online notepad. You can take, save, and share notes without paying. An optional Premium upgrade adds extra features, but the core notepad is free to use.</p></div>
+            </details>
+            <details class="home-faq-item">
+                <summary><span>Do I need an account to take notes?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>No. You can start writing immediately without signing up. Creating a free account lets you organize notes into folders and open them from any device.</p></div>
+            </details>
+            <details class="home-faq-item">
+                <summary><span>Are my notes saved automatically?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>Yes. aNotepad autosaves your note as you type, so your work is kept even if you close the tab or lose your connection.</p></div>
+            </details>
+            <details class="home-faq-item">
+                <summary><span>Can I share a note with someone?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>Yes. Every note has its own link you can send to anyone. You can make a note public or password-protected, and turn on Quick Edit if you want other people to be able to edit it too.</p></div>
+            </details>
+            <details class="home-faq-item">
+                <summary><span>Are my notes private?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>You&#x27;re in control of each note&#x27;s visibility. Notes you create without an account are public, so anyone with the link can open them, and you can switch any note to private or password-protected at any time. With a free account, new notes are private by default.</p></div>
+            </details>
+            <details class="home-faq-item">
+                <summary><span>Can I download my notes?</span><i class="bi bi-chevron-down home-faq-chevron"></i></summary>
+                <div class="home-faq-a"><p>Yes. You can export any note as a PDF or a Microsoft Word document.</p></div>
+            </details>
+    </div>
+</section>
+
+<script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is aNotepad free?","acceptedAnswer":{"@type":"Answer","text":"Yes. aNotepad is a free online notepad. You can take, save, and share notes without paying. An optional Premium upgrade adds extra features, but the core notepad is free to use."}},{"@type":"Question","name":"Do I need an account to take notes?","acceptedAnswer":{"@type":"Answer","text":"No. You can start writing immediately without signing up. Creating a free account lets you organize notes into folders and open them from any device."}},{"@type":"Question","name":"Are my notes saved automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. aNotepad autosaves your note as you type, so your work is kept even if you close the tab or lose your connection."}},{"@type":"Question","name":"Can I share a note with someone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every note has its own link you can send to anyone. You can make a note public or password-protected, and turn on Quick Edit if you want other people to be able to edit it too."}},{"@type":"Question","name":"Are my notes private?","acceptedAnswer":{"@type":"Answer","text":"You\u0027re in control of each note\u0027s visibility. Notes you create without an account are public, so anyone with the link can open them, and you can switch any note to private or password-protected at any time. With a free account, new notes are private by default."}},{"@type":"Question","name":"Can I download my notes?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can export any note as a PDF or a Microsoft Word document."}}]}</script>
+
+
+</div>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-primary">
+            <div class="footer-brand">
+                <a class="footer-brand-link" href="/" aria-label="aNotepad home">
+                    <img src="https://cdn.anotepad.com/images/anotepad.svg?v=2611260919" alt="" class="footer-brand-logo" />
+                    <span>aNotepad</span>
+                </a>
+                <p class="footer-description">aNotepad is a fast, clean online notepad. Take and share notes without an account, write with a rich text editor, and download as PDF or Word.</p>
+                <div class="footer-badges" aria-label="Mobile app downloads">
+                    <a target="_blank" rel="nofollow noopener" href="https://apps.apple.com/app/a-notepad-take-share-notes/id1494609935"><img alt="Download on the App Store" src="https://cdn.anotepad.com/images/badge_applestore.png?v=2611260919" height="40" /></a>
+                    <a target="_blank" rel="nofollow noopener" href="https://play.google.com/store/apps/details?id=com.anotepad.android"><img alt="Get it on Google Play" src="https://cdn.anotepad.com/images/badge_playstore.png?v=2611260919" height="40" /></a>
+                </div>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <div class="footer-nav-group" aria-labelledby="footer-heading-product">
+                    <h3 id="footer-heading-product">aNotepad</h3>
+                    <ul>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/features">Features</a></li>
+                        <li><a href="/templates">Templates</a></li>
+                        <li><a href="https://anotepad.cc">Workspace</a></li>
+                    </ul>
+                </div>
+                <div class="footer-nav-group" aria-labelledby="footer-heading-sell">
+                    <h3 id="footer-heading-sell">Share &amp; Sell</h3>
+                    <ul>
+                        <li><a href="/creators">Creator&#x27;s Guide</a></li>
+                        <li><a href="/buyers">Buyer&#x27;s Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-nav-stack">
+                    <div class="footer-nav-group" aria-labelledby="footer-heading-developers">
+                        <h3 id="footer-heading-developers">Developers</h3>
+                        <ul>
+                            <li><a href="/api-access">REST API</a></li>
+                            <li><a href="/mcp-access">AI Integration (MCP)</a></li>
+                        </ul>
+                    </div>
+                        <div class="footer-nav-group" aria-labelledby="footer-heading-tools">
+                            <h3 id="footer-heading-tools">Tools</h3>
+                            <ul>
+                                <li><a href="https://www.gotresumebuilder.com" target="_blank" rel="nofollow noopener">Resume Builder</a></li>
+                                <li><a href="https://www.gotfreefax.com" target="_blank" rel="nofollow noopener">Free Fax</a></li>
+                            </ul>
+                        </div>
+                </div>
+                <div class="footer-nav-group" aria-labelledby="footer-heading-legal">
+                    <h3 id="footer-heading-legal">Legal</h3>
+                    <ul>
+                        <li><a href="/privacy">Privacy</a></li>
+                        <li><a href="/terms">Terms of Service</a></li>
+                        <li><a href="/reportabuse">Report Abuse</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+        <p class="footer-copy">&copy; 2009-2026 aNotepad.com</p>
+    </div>
+</footer>
+
+<div class="modal" id="languageModal" tabindex="-1" role="dialog" aria-labelledby="languageModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="languageModalLabel">Select Your Language</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="languageContent">
+                <ul>
+                    <li><a href="https://anotepad.com">English</a></li>
+                    <li><a href="https://anotepad.com/language/pt">Português</a></li>
+                    <li><a href="https://anotepad.com/language/cs">Čeština</a></li>
+                    <li><a href="https://anotepad.com/language/da">Dansk</a></li>
+                    <li><a href="https://anotepad.com/language/de">Deutsch</a></li>
+                    <li><a href="https://anotepad.com/language/es">Español</a></li>
+                    <li><a href="https://anotepad.com/language/fr">Français</a></li>
+                    <li><a href="https://anotepad.com/language/it">Italiano</a></li>
+                    <li><a href="https://anotepad.com/language/id">Bahasa Indonesia</a></li>
+                    <li><a href="https://anotepad.com/language/ms">Bahasa Melayu</a></li>
+                    <li><a href="https://anotepad.com/language/nl">Nederlands</a></li>
+                    <li><a href="https://anotepad.com/language/no">Norsk</a></li>
+                    <li><a href="https://anotepad.com/language/pl">Polski</a></li>
+                    <li><a href="https://anotepad.com/language/fi">Suomi</a></li>
+                    <li><a href="https://anotepad.com/language/sv">Svenska</a></li>
+                    <li><a href="https://anotepad.com/language/vi">Tiếng Việt</a></li>
+                    <li><a href="https://anotepad.com/language/tr">Türkçe</a></li>
+                    <li><a href="https://anotepad.com/language/el">Ελληνικά</a></li>
+                    <li><a href="https://anotepad.com/language/ru">Русский</a></li>
+                    <li><a href="https://anotepad.com/language/ua">Українська</a></li>
+                    <li><a href="https://anotepad.com/language/he">עברית</a></li>
+                    <li><a href="https://anotepad.com/language/ar">العربية</a></li>
+                    <li><a href="https://anotepad.com/language/hi">हिन्दी</a></li>
+                    <li><a href="https://anotepad.com/language/th">ภาษาไทย</a></li>
+                    <li><a href="https://anotepad.com/language/ko">한국어</a></li>
+                    <li><a href="https://anotepad.com/language/cn">中文(简体)</a></li>
+                    <li><a href="https://anotepad.com/language/tw">中文(繁體)</a></li>
+                    <li><a href="https://anotepad.com/language/jp">日本語</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="modal" id="adBlockerModal" tabindex="-1" role="dialog" aria-labelledby="adBlockerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="adBlockerModalLabel">Ad blocker detected</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>It looks like you're using an ad blocker. Ads are what keep aNotepad free for everyone.</p><p>Please consider whitelisting <strong>anotepad.com</strong> in your ad blocker.</p><p>Or upgrade to Premium for:</p><ul><li><b>Ad-free experience</b></li><li>AI Writing &amp; AI Chat</li><li>File uploads &amp; audio notes</li></ul><p>From $1.99/mo — cancel anytime.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Maybe Later</button>
+                    <button type="button" class="btn btn-primary" onclick="fnAdBlockerUpgrade()">Upgrade to Premium</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="modal" id="dialogModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body py-4">
+                <p id="dialogModalMessage" class="mb-0"></p>
+                <input type="text" class="form-control mt-3" id="dialogModalInput" style="display:none;" />
+            </div>
+            <div class="modal-footer py-2">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" id="dialogModalCancel"></button>
+                <button type="button" class="btn btn-primary" id="dialogModalConfirm"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>var Notepad = Notepad || {}; Notepad.Language = {"SiteJs.PaidContent.SaveNoteFirst":"Please save the note first before setting it as paid content.","SiteJs.AdBlocker.Title":"Ad blocker detected","SiteJs.AdBlocker.Body":"\u003Cp\u003EIt looks like you\u0027re using an ad blocker. Ads are what keep aNotepad free for everyone.\u003C/p\u003E\u003Cp\u003EPlease consider whitelisting \u003Cstrong\u003Eanotepad.com\u003C/strong\u003E in your ad blocker.\u003C/p\u003E\u003Cp\u003EOr upgrade to Premium for:\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cb\u003EAd-free experience\u003C/b\u003E\u003C/li\u003E\u003Cli\u003EAI Writing \u0026amp; AI Chat\u003C/li\u003E\u003Cli\u003EFile uploads \u0026amp; audio notes\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003EFrom $1.99/mo \u2014 cancel anytime.\u003C/p\u003E","SiteJs.AdBlocker.Upgrade":"Upgrade to Premium","SiteJs.AdBlocker.Dismiss":"Maybe Later","SiteJs.AddTask":"Add New Task Here","SiteJs.AiChat.Clear":"Clear Chat","SiteJs.AiChat.EmptyState":"Ask the AI assistant a question to get started.","SiteJs.AiChat.Error":"Something went wrong. Please try again.","SiteJs.AiChat.GuestPrompt":"Please \u003Ca href=\u0027/create_account\u0027\u003Elog in or create a free account\u003C/a\u003E to use AI Chat.","SiteJs.AiChat.IncludeNote":"Chat about this note","SiteJs.AiChat.NoteTooLong":"Note is too long for chat context","SiteJs.AiChat.Placeholder":"Ask me anything...","SiteJs.AiChat.RateLimit":"You\u0027ve reached the chat limit. Please try again later.","SiteJs.AiChat.UpgradePrompt":"You\u0027ve reached the chat limit.\u003Cbr\u003E\u003Cbr\u003EUpgrade to Plus:\u003Cbr\u003E\u2022 Higher daily AI chat limits\u003Cbr\u003E\u2022 Ad-free experience\u003Cbr\u003E\u2022 File uploads \u0026amp; audio notes\u003Cbr\u003E\u003Cbr\u003EFrom $1.99/mo \u2014 cancel anytime.\u003Cbr\u003E\u003Cbr\u003E\u003Ca href=\u0027/settings/membership\u0027 class=\u0027btn btn-primary btn-sm\u0027\u003EUpgrade to Plus\u003C/a\u003E","SiteJs.AiChat.DailyRateLimit":"Daily AI chat limit reached. Resets in 24 hours.","SiteJs.AiChat.DailyUpgradePrompt":"Daily AI chat limit reached. \u003Ca href=\u0027/settings/membership\u0027\u003EUpgrade to a higher tier\u003C/a\u003E for more daily usage.","SiteJs.AiChat.Send":"Send","SiteJs.AiChat.Thinking":"Thinking...","SiteJs.AiChat.Title":"AI Chat","SiteJs.AiWrite.Apply":"Apply","SiteJs.AiWrite.Copy":"Copy","SiteJs.AiWrite.Copied":"Copied!","SiteJs.AiWrite.Dismiss":"Dismiss","SiteJs.AiWrite.Error":"Something went wrong. Please try again.","SiteJs.AiWrite.Grammar":"Grammar","SiteJs.AiWrite.GuestPrompt":"Please \u003Ca href=\u0027/create_account\u0027\u003Elog in or create a free account\u003C/a\u003E to use AI Writing.","SiteJs.AiWrite.LangArabic":"Arabic","SiteJs.AiWrite.LangChinese":"Chinese","SiteJs.AiWrite.LangEnglish":"English","SiteJs.AiWrite.LangFrench":"French","SiteJs.AiWrite.LangGerman":"German","SiteJs.AiWrite.LangHindi":"Hindi","SiteJs.AiWrite.LangJapanese":"Japanese","SiteJs.AiWrite.LangKorean":"Korean","SiteJs.AiWrite.LangPortuguese":"Portuguese","SiteJs.AiWrite.LangRussian":"Russian","SiteJs.AiWrite.LangSpanish":"Spanish","SiteJs.AiWrite.LangVietnamese":"Vietnamese","SiteJs.AiWrite.RateLimit":"You\u0027ve reached the daily limit. Please try again tomorrow.","SiteJs.AiWrite.Rewrite":"Rewrite","SiteJs.AiWrite.Summarize":"Summarize","SiteJs.AiWrite.SummarizePreview":"This is a preview.","SiteJs.AiWrite.Tone":"Tone","SiteJs.AiWrite.ToneCasual":"Casual","SiteJs.AiWrite.ToneFormal":"Formal","SiteJs.AiWrite.ToneFriendly":"Friendly","SiteJs.AiWrite.ToneProfessional":"Professional","SiteJs.AiWrite.Translate":"Translate","SiteJs.AiWrite.Upgrade":"Upgrade for full access","SiteJs.AiWrite.UpgradeNow":"Upgrade Now","SiteJs.AiWrite.UpgradePrompt":"You\u0027ve reached your free AI limit.\u003Cbr\u003E\u003Cbr\u003EUpgrade to Plus:\u003Cbr\u003E\u2022 Higher daily AI limits\u003Cbr\u003E\u2022 Ad-free experience\u003Cbr\u003E\u2022 File uploads \u0026amp; audio notes\u003Cbr\u003E\u003Cbr\u003EFrom $1.99/mo \u2014 cancel anytime.","SiteJs.AiWrite.DailyRateLimit":"Daily AI limit reached. Resets in 24 hours.","SiteJs.AiWrite.DailyUpgradePrompt":"Daily AI limit reached. Upgrade to a higher tier for more daily usage.","SiteJs.Bookmark.Comment":"Comment (optional)","SiteJs.Bookmark.DeleteConfirm":"Are you sure you want to delete this bookmark?","SiteJs.Bookmark.TagFilter":"Filter by Tags","SiteJs.Bookmark.TagsPlaceholder":"Tags (comma separated, optional)","SiteJs.Bookmark.Title":"Title (optional)","SiteJs.Bookmark.Url":"URL","SiteJs.Bookmark.UrlRequired":"URL is required","SiteJs.CommentRequired":"Your name and comment are required","SiteJs.ReplyingTo":"Replying to","SiteJs.DeleteFileConfirm":"Do you want to delete this file?","SiteJs.DeleteFolderConfirm1":"Do you want to delete collection","SiteJs.DeleteFolderConfirm2":"Notes in that collection will NOT be deleted.","SiteJs.DeleteNoteConfirm":"Do you want to delete this note?","SiteJs.DialogCancel":"Cancel","SiteJs.DialogConfirm":"Confirm","SiteJs.DialogOk":"OK","SiteJs.EmptyRecycleBinConfirm":"Are you sure you want to empty the recycle bin?","SiteJs.NoteContentOverLimit":"Note not saved! The note content exceeds the 1MB limit. Please \u003Ca href=\u0022/settings/membership\u0022 target=\u0022_blank\u0022\u003Eupgrade your plan\u003C/a\u003E to save larger notes.","SiteJs.NoteContentOverLimitPaid":"Note not saved! The note content is too long (exceeds the 10MB limit).","SiteJs.NoteDeleted":"Note Deleted","SiteJs.NoteMoved":"Note Moved","SiteJs.NoteNotSaved":"Note Not Saved","SiteJs.NoteRestored":"Note Restored","SiteJs.NoteSaved":"Note Saved","SiteJs.PaidContent.AcceptTerms":"Please read and accept the terms before continuing.","SiteJs.PaidContent.CreateOrderFailed":"Failed to create order. Please try again.","SiteJs.PaidContent.InvalidPrice":"Price must be between $0.01 and $99.99.","SiteJs.PaidContent.InvalidTxHash":"Please enter a valid transaction hash.","SiteJs.PaidContent.InvalidWallet":"Invalid wallet address. Must be 0x followed by 40 hex characters.","SiteJs.PaidContent.OrderExpired":"This order has expired. Please start over.","SiteJs.PaidContent.PaymentVerified":"Payment verified! Reloading...","SiteJs.PaidContent.Processing":"Processing...","SiteJs.PaidContent.VerifyFailed":"Failed to verify payment. Please try again.","SiteJs.PlainTextNote":"Plain Text Note","SiteJs.RenameFolderPrompt":"Rename Collection","SiteJs.RichTextNote":"Rich Text Note","SiteJs.SaveFailed":"Failed to save","SiteJs.Saved":"Saved","SiteJs.Saving":"Saving...","SiteJs.TaskList":"Task List","SiteJs.LinkCopied":"Copied!","SiteJs.UnsavedChanges":"You might have unsaved changes. Do you want to leave this page?"};</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js" integrity="sha512-7Pi/otdlbbCR+LnW+F7PwFcSDJOuUJB3OxtEHbg4vSMvzvJjde4Po1v4BR9Gdc9aXNUNFVUY+SK51wWT8WF0Gg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdn.anotepad.com/js/site.min.js?v=2611260919" type="text/javascript"></script>
+
+    
+
+<script type="text/javascript">
+    var Notepad = Notepad || {};
+    Notepad.AutoSaveEnabled = true;
+    Notepad.NoteEditMode = "new";
+    Notepad.NoteTitleChanged = false;
+    Notepad.NoteContentChanged = false;
+    Notepad.NoteContentMaxLength = 1048576;
+</script>
+
+
+<script type="text/javascript">
+</script>
+<link href="https://cdn.anotepad.com/css/fileuploader.min.css?v=2611260919" rel="stylesheet" type="text/css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdn.anotepad.com/js/fileuploader.min.js?v=2611260919" type="text/javascript"></script>
+
+
+</body>
+</html>

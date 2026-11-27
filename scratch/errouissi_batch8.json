@@ -1,0 +1,23 @@
+[
+  {
+    "dir": "gravatar.com",
+    "url": "https://gravatar.com/impossiblyswimminged193419c3",
+    "category": "International Profile Platform DA 96",
+    "status": "live_published",
+    "notes": "Profil Gravatar DA 96 verifie HTTP 200 avec nom officiel, bio NAP complete, localisation Mohammedia et liens vers errouissi.ma et Google Maps."
+  },
+  {
+    "dir": "eventbrite.com",
+    "url": "https://www.eventbrite.com/o/cabinet-maitre-abderrazak-errouissi-122023041726",
+    "category": "International Profile & JSON-LD DA 94",
+    "status": "live_published",
+    "notes": "Page organisateur publique DA 94 verifiee HTTP 200 avec donnees structurees JSON-LD, localisation Mohammedia, lien errouissi.ma et bio NAP juridique."
+  },
+  {
+    "dir": "substack.com",
+    "url": "https://substack.com/@errouissi",
+    "category": "International Profile Platform DA 91",
+    "status": "live_published",
+    "notes": "Profil auteur public DA 91 verifie HTTP 200 sur https://substack.com/@errouissi avec bio NAP complete et lien errouissi.ma."
+  }
+]

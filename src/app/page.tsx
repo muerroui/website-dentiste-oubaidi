@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { buildPageMetadata } from "@/data/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
@@ -35,7 +36,7 @@ const HOME_FAQS = [
     number: "02",
     question: "Comment consulter le Dr Oubaidi dentiste Kénitra rapidement ?",
     answer:
-      "Pour fixer votre rendez-vous au cabinet dentaire, téléphonez au 05 30 59 48 00, envoyez un message WhatsApp au 06 61 48 20 90 ou complétez la demande en ligne.",
+      "Pour fixer votre rendez-vous au cabinet dentaire, téléphonez au 05 30 59 48 00, envoyez un message WhatsApp au 06 75 47 72 37 ou complétez la demande en ligne.",
     linkLabel: "Joindre la clinique Mimosa Smile",
     linkHref: "/contact-acces-kenitra",
   },
@@ -76,15 +77,29 @@ const HOME_FAQS = [
 ];
 
 export default function HomePage() {
+  const homeFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: HOME_FAQS.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
   return (
     <>
       <PageStylesheet href="/assets/caliora-page-index.css" />
+      <JsonLd data={homeFaqJsonLd} />
       <div className="page-wrapper">
         <Navbar variant="dark-hero" />
         <main className="main">
           <HeroPrimary
-            title="Votre sourire en confiance"
-            description="Clinique dentaire Kénitra du Dr. Oubaidi : soins dentaires sans douleur, prévention douce et esthétique du sourire au Quartier Mimosa."
+            title="Clinique Dentaire & Dentiste à Kénitra"
+            description="Votre sourire en confiance avec le Dr. Younes Oubaidi au Quartier Mimosa : soins dentaires sans douleur, implants 3D, facettes E-max et urgences jour même."
             imageSrc="/assets/mimosa-hero-kenitra.jpg"
             imageAlt="Clinique dentaire Mimosa Smile Dr. Oubaidi dentiste Kénitra"
             ctaLabel="Prendre rendez-vous"

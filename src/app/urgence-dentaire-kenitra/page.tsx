@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { buildPageMetadata } from "@/data/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
@@ -123,7 +124,7 @@ const URGENCE_FAQS = [
   {
     question: "Prenez-vous sans rendez-vous pour une urgence dentaire à Kénitra ?",
     answer:
-      "Des créneaux d’urgence sont réservés chaque jour au cabinet. Appelez le 05 30 59 48 00 ou écrivez sur WhatsApp avant de vous déplacer pour passer en priorité sans attente inutile.",
+      "Des créneaux d’urgence sont réservés chaque jour au cabinet. Appelez le 05 30 59 48 00 ou le 06 75 47 72 37 (téléphone / WhatsApp) avant de vous déplacer pour passer en priorité sans attente inutile.",
   },
   {
     question: "Quel est le coût d’une consultation d’urgence ?",
@@ -142,18 +143,18 @@ export default function UrgenceDentairePage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Dentist",
-        name: `${CLINIC_INFO.brandName} — ${CLINIC_INFO.doctorName}`,
+        "@type": ["MedicalProcedure", "Service"],
+        name: "Urgence Dentaire à Kénitra",
+        description:
+          "Prise en charge le jour même des urgences dentaires à Kénitra : rage de dents aiguë, abcès, dent cassée ou couronne descellée au cabinet Mimosa Smile (Dr. Younes Oubaidi).",
         url: `${CLINIC_INFO.siteUrl}/urgence-dentaire-kenitra`,
-        telephone: CLINIC_INFO.phoneHref.replace("tel:", ""),
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01",
-          addressLocality: "Kénitra",
-          postalCode: "14000",
-          addressCountry: "MA",
+        provider: {
+          "@id": `${CLINIC_INFO.siteUrl}/#clinic`,
         },
-        openingHours: ["Mo-Fr 09:00-19:30", "Sa 09:00-14:30"],
+        areaServed: {
+          "@type": "City",
+          name: "Kénitra",
+        },
       },
       {
         "@type": "FAQPage",
@@ -169,10 +170,7 @@ export default function UrgenceDentairePage() {
   return (
     <>
       <PageStylesheet href="/assets/caliora-page-contact.css" />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <div className="page-wrapper">
         <Navbar variant="light-hero" />
         <main className="main">
