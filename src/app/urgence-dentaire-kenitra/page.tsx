@@ -124,7 +124,7 @@ const URGENCE_FAQS = [
   {
     question: "Prenez-vous sans rendez-vous pour une urgence dentaire à Kénitra ?",
     answer:
-      "Des créneaux d’urgence sont réservés chaque jour au cabinet. Appelez le 05 30 59 48 00 ou le 06 75 47 72 37 (téléphone / WhatsApp) avant de vous déplacer pour passer en priorité sans attente inutile.",
+      "Des créneaux d’urgence sont réservés chaque jour au cabinet. Appelez le 05 30 59 48 00 ou le 07 87 43 05 42 (téléphone / WhatsApp) avant de vous déplacer pour passer en priorité sans attente inutile.",
   },
   {
     question: "Quel est le coût d’une consultation d’urgence ?",

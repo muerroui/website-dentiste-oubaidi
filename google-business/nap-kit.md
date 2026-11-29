@@ -4,7 +4,7 @@
 - **Adresse (A)** : `23 Avenue Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01`
 - **Ville / Code postal / Pays** : `Kénitra`, `14000`, `Maroc`
 - **Téléphone fixe (P)** : `+212 530 59 48 00` (`05 30 59 48 00`)
-- **WhatsApp / Mobile** : `+212 675 47 72 37` (`06 75 47 72 37`)
+- **WhatsApp / Mobile** : `+212 787 43 05 42` (`07 87 43 05 42`)
 - **Site web** : `https://mimosasmile.ma`
 - **E-mail d'inscription annuaires** : `dryounesoubaidi@gmail.com`
 - **E-mail public affiché** : `contact@mimosasmile.ma`

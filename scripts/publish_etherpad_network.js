@@ -18,7 +18,7 @@ const NAP_TEXT = [
   '- Praticien : Dr. Younes Oubaidi',
   '- Adresse : 23 Avenue Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, Maroc',
   '- Téléphone Fixe : +212 530 59 48 00 (05 30 59 48 00)',
-  '- Mobile / WhatsApp / Urgences : +212 675 47 72 37 (06 75 47 72 37)',
+  '- Mobile / WhatsApp / Urgences : +212 787 43 05 42 (07 87 43 05 42)',
   '- Email Contact : contact@mimosasmile.ma',
   '- Site Web Officiel : https://mimosasmile.ma/',
   '',

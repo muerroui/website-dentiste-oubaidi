@@ -36,7 +36,7 @@ const HOME_FAQS = [
     number: "02",
     question: "Comment consulter le Dr Oubaidi dentiste Kénitra rapidement ?",
     answer:
-      "Pour fixer votre rendez-vous au cabinet dentaire, téléphonez au 05 30 59 48 00, envoyez un message WhatsApp au 06 75 47 72 37 ou complétez la demande en ligne.",
+      "Pour fixer votre rendez-vous au cabinet dentaire, téléphonez au 05 30 59 48 00, envoyez un message WhatsApp au 07 87 43 05 42 ou complétez la demande en ligne.",
     linkLabel: "Joindre la clinique Mimosa Smile",
     linkHref: "/contact-acces-kenitra",
   },
