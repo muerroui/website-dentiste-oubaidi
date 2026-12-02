@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="forest" cx=".13" cy=".06" r="1">
+      <stop stop-color="#26604a"/>
+      <stop offset=".55" stop-color="#114232"/>
+      <stop offset="1" stop-color="#0b2d23"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#forest)" d="M0 0h800v800H0z"/>
+</svg>

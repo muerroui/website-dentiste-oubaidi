@@ -1,3 +1,102 @@
+/* Identité Mimosa Smile. Les feuilles de page utilisent les mêmes rôles de couleur. */
+html:root {
+  --mimosa-forest: #114232;
+  --mimosa-forest-deep: #0b2d23;
+  --mimosa-forest-raised: #1e5140;
+  --mimosa-ink: #172a21;
+  --mimosa-ink-soft: #46564a;
+  --mimosa-ivory: #f8f6ef;
+  --mimosa-paper: #fffdf7;
+  --mimosa-sage-wash: #eef0e8;
+  --mimosa-sage-card: #e5eade;
+  --mimosa-sage-light: #c7d8c5;
+  --mimosa-sage: #567361;
+
+  --_colors---brand-accent-primary--brand-accent-default: var(--mimosa-sage);
+  --_colors---brand-accent-primary--brand-accent-10: var(--mimosa-paper);
+  --_colors---brand-accent-primary--brand-accent-50: var(--mimosa-ivory);
+  --_colors---brand-accent-primary--brand-accent-100: var(--mimosa-sage-wash);
+  --_colors---brand-accent-primary--brand-accent-200: var(--mimosa-sage-card);
+  --_colors---brand-accent-primary--brand-accent-300: var(--mimosa-sage-light);
+  --_colors---brand-accent-primary--brand-accent-400: #b4c9b4;
+  --_colors---brand-accent-primary--brand-accent-700: var(--mimosa-forest);
+  --_colors---brand-accent-primary--brand-accent-800: var(--mimosa-ink-soft);
+  --_colors---brand-accent-primary--brand-accent-900: var(--mimosa-ink);
+  --_colors---accent-secondary--accent-secondary-default: var(--mimosa-forest);
+  --_colors---accent-secondary--accent-secondary-50: var(--mimosa-sage-wash);
+  --_colors---accent-secondary--accent-secondary-100: var(--mimosa-sage-card);
+  --_colors---accent-secondary--accent-secondary-700: var(--mimosa-forest-raised);
+  --_colors---accent-secondary--accent-secondary-800: var(--mimosa-forest);
+  --_colors---accent-secondary--accent-secondary-900: var(--mimosa-forest-deep);
+  --_colors---dark-opacity--primary-netrual-dark: var(--mimosa-forest-deep);
+  --background-colors--body-background: var(--mimosa-ivory);
+}
+
+/* Lora donne leur caractère aux titres. Geist reste la police de lecture et des commandes. */
+:is(h1, h2).heading, h2.heading-fluid, h2.book-visit-heading {
+  font-family: var(--font-mimosa-display), Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+.brand-name-text, .footer-brand-name-text {
+  font-family: var(--font-geist-sans), Geist, sans-serif;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.hero-primary .heading.is-hero-primary-title {
+  font-family: var(--font-mimosa-display), Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+@media screen and (max-width: 479px) {
+  .hero-primary .heading.is-hero-primary-title {
+    font-size: clamp(2.25rem, 11vw, 2.875rem);
+  }
+}
+
+.hero-primary .hero-primary-content {
+  text-shadow: 0 2px 16px rgb(11 45 35 / 42%);
+}
+
+.hero-primary .button, .hero-primary .button-explore,
+.hero-primary .button:hover, .hero-primary .button-explore:hover {
+  text-shadow: none;
+}
+
+.footer .footer-overlay {
+  opacity: 0.36;
+}
+
+.field-label.is-2nd {
+  color: var(--mimosa-ink);
+}
+
+.w-form-formradioinput--inputType-custom.w--redirected-checked,
+.w-checkbox-input--inputType-custom.w--redirected-checked {
+  border-color: var(--mimosa-forest);
+}
+
+.w-form-formradioinput--inputType-custom.w--redirected-focus,
+.w-checkbox-input--inputType-custom.w--redirected-focus {
+  box-shadow: 0 0 0 2px var(--mimosa-sage);
+}
+
+::selection {
+  color: var(--mimosa-paper);
+  background-color: var(--mimosa-forest);
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--mimosa-sage);
+  outline-offset: 3px;
+}
+
+:where(.hero-primary, .footer, .nav:not(.is-light-hero))
+  :where(a, button, input, select, textarea, summary):focus-visible {
+  outline-color: var(--mimosa-sage-light);
+}
+
 /* ==========================================================================
    MIMOSA SMILE — CALIORA COMPLEMENTARY STYLES (NO IX3 ANIMATION CONFLICTS)
    Webflow IX3 + GSAP 3.15 + SplitText + ScrollTrigger + Lenis gèrent toutes
@@ -28,7 +127,7 @@ body {
   height: 2.75rem;
 }
 
-/* Rendus 3D studio sur fond pierre Caliora (#d2cac4) pour les cartes Spécialités */
+/* Rendus 3D studio sur fond ivoire et sauge pour les cartes Spécialités */
 img[src*="mimosa-spec-"] {
   background: transparent !important;
 }
@@ -198,7 +297,7 @@ a.button.w-inline-block {
   position: fixed;
   inset: 0;
   z-index: 2000;
-  background-color: rgba(14, 18, 22, 0.9);
+  background-color: rgba(11, 45, 35, 0.9);
   align-items: center;
   justify-content: center;
   padding: 2rem;
@@ -220,7 +319,7 @@ a.button.w-inline-block {
   top: 1.5rem;
   right: 1.5rem;
   background: #ffffff;
-  color: #161616;
+  color: var(--mimosa-ink);
   border: 0;
   border-radius: 999rem;
   width: 44px;
@@ -316,7 +415,7 @@ a.button.w-inline-block {
   height: 1.1rem;
   border-radius: 4px;
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-500);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   flex-shrink: 0;
 }
 
@@ -414,7 +513,7 @@ a.button.w-inline-block {
   border: 0;
   border-radius: var(--_layout---radius--radius-large, 10px);
   display: block;
-  background-color: #ebe4dc;
+  background-color: var(--mimosa-sage-card);
   position: relative;
   z-index: 10;
 }
@@ -466,10 +565,10 @@ a.button.w-inline-block {
   max-width: 28rem;
   padding: 1.05rem 1.2rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background: rgba(255, 253, 249, 0.88);
+  background: rgba(255, 253, 247, 0.88);
   backdrop-filter: blur(8px);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 10px 28px rgba(35, 29, 24, 0.06);
+  box-shadow: 0 10px 28px rgba(11, 45, 35, 0.06);
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -484,7 +583,7 @@ a.button.w-inline-block {
 .access-route-tab {
   padding: 0.36rem 0.72rem;
   border-radius: 999rem;
-  border: 1px solid rgba(143, 120, 104, 0.25);
+  border: 1px solid rgba(86, 115, 97, 0.25);
   background-color: rgba(255, 255, 255, 0.75);
   color: var(--text-colors--secondary-text);
   font-size: 0.78rem;
@@ -565,7 +664,7 @@ a.button.w-inline-block {
   z-index: 2;
   padding: 0.22rem 0.6rem;
   border-radius: 999rem;
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-300);
   font-family: "Geist Mono", monospace;
   font-size: 0.72rem;
@@ -752,7 +851,7 @@ a.button.w-inline-block {
   border: 1px solid rgb(255 255 255 / 80%);
   border-radius: var(--layout-core-sizes--radius-default);
   background-color: var(--section-colors--light-base);
-  box-shadow: 0 1.5rem 4rem rgb(35 29 24 / 12%);
+  box-shadow: 0 1.5rem 4rem rgb(11 45 35 / 12%);
 }
 
 .before-after-slider {
@@ -767,7 +866,7 @@ a.button.w-inline-block {
   border: 1px solid rgb(255 255 255 / 80%);
   border-radius: var(--layout-core-sizes--radius-default);
   background-color: var(--section-colors--light-base);
-  box-shadow: 0 1.5rem 4rem rgb(35 29 24 / 12%);
+  box-shadow: 0 1.5rem 4rem rgb(11 45 35 / 12%);
 }
 
 .before-after-layer,
@@ -802,7 +901,7 @@ a.button.w-inline-block {
   width: 2px;
   transform: translateX(-1px);
   background: var(--section-colors--light-base);
-  box-shadow: 0 0 0 1px rgb(35 29 24 / 18%), 0 0 1rem rgb(35 29 24 / 22%);
+  box-shadow: 0 0 0 1px rgb(11 45 35 / 18%), 0 0 1rem rgb(11 45 35 / 22%);
   pointer-events: none;
 }
 
@@ -1120,7 +1219,7 @@ a.button.w-inline-block {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(24, 20, 17, 0.42);
+  background: rgba(11, 45, 35, 0.42);
   pointer-events: none;
   z-index: 10;
 }
@@ -1132,9 +1231,9 @@ a.button.w-inline-block {
   height: 100%;
   justify-content: space-between;
   max-width: 100% !important;
-  background-color: rgba(255, 252, 248, 0.94) !important;
+  background-color: rgba(255, 253, 247, 0.94) !important;
   backdrop-filter: blur(12px);
-  box-shadow: 0 12px 32px rgba(24, 20, 17, 0.16);
+  box-shadow: 0 12px 32px rgba(11, 45, 35, 0.16);
 }
 
 @media screen and (max-width: 767px) {
@@ -1765,7 +1864,7 @@ button.nav-link {
   padding-top: clamp(3.5rem, 7vw, 5.5rem);
   padding-bottom: 0 !important;
   background:
-    radial-gradient(circle at 50% 24%, rgba(255, 252, 248, 0.78) 0%, transparent 58%),
+    radial-gradient(circle at 50% 24%, rgba(255, 253, 247, 0.78) 0%, transparent 58%),
     linear-gradient(180deg, var(--section-colors--light-subtle) 0%, var(--section-colors--light-strong) 100%);
   overflow: hidden;
 }
@@ -1794,9 +1893,9 @@ button.nav-link {
   justify-content: center;
   padding: 0.45rem 1.15rem;
   border-radius: 999rem;
-  background-color: #fffdf9;
-  border: 1px solid rgba(143, 120, 104, 0.22);
-  box-shadow: 0 4px 14px rgba(35, 29, 24, 0.05);
+  background-color: var(--mimosa-paper);
+  border: 1px solid rgba(86, 115, 97, 0.22);
+  box-shadow: 0 4px 14px rgba(11, 45, 35, 0.05);
   color: var(--text-colors--primary-text);
   font-size: 0.84rem;
   font-weight: 500;
@@ -2221,7 +2320,7 @@ button.nav-link {
 
 .menu-3rd-links {
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(143, 120, 104, 0.22);
+  border-top: 1px solid rgba(86, 115, 97, 0.22);
 }
 
 .menu-3rd-hours {
@@ -2245,7 +2344,7 @@ button.nav-link {
     flex-wrap: wrap;
     gap: 1.5rem 3rem !important;
     padding-top: 1rem !important;
-    border-top: 1px solid rgba(143, 120, 104, 0.2);
+    border-top: 1px solid rgba(86, 115, 97, 0.2);
     width: 100%;
     order: 3;
   }
@@ -2349,9 +2448,9 @@ button.nav-link {
   gap: 1rem;
   padding: 1.05rem 1.45rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 2px 10px rgba(35, 29, 24, 0.03);
+  box-shadow: 0 2px 10px rgba(11, 45, 35, 0.03);
   transition: border-color 180ms ease, transform 180ms ease;
 }
 
@@ -2374,7 +2473,7 @@ button.nav-link {
 }
 
 .hours-row.is-closed {
-  background-color: rgba(255, 253, 249, 0.6);
+  background-color: rgba(255, 253, 247, 0.6);
 }
 
 .hours-row.is-closed .hours-day,
@@ -2404,9 +2503,9 @@ button.nav-link {
   margin-top: 0.5rem;
   padding: 1.15rem 1.35rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background: linear-gradient(180deg, #fffdf9 0%, #f6efe8 100%);
+  background: linear-gradient(180deg, var(--mimosa-paper) 0%, var(--mimosa-sage-wash) 100%);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 10px 30px rgba(35, 29, 24, 0.05);
+  box-shadow: 0 10px 30px rgba(11, 45, 35, 0.05);
   display: flex;
   flex-direction: column;
   transition: border-color 180ms ease, box-shadow 180ms ease;
@@ -2438,7 +2537,7 @@ button.nav-link {
   height: 2rem;
   border-radius: 50%;
   background-color: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(143, 120, 104, 0.24);
+  border: 1px solid rgba(86, 115, 97, 0.24);
   color: var(--text-colors--primary-text);
   flex-shrink: 0;
   transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -2517,7 +2616,7 @@ button.nav-link {
 .booking-hours-body {
   margin-top: 1rem;
   padding-top: 1rem;
-  border-top: 1px solid rgba(143, 120, 104, 0.2);
+  border-top: 1px solid rgba(86, 115, 97, 0.2);
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -2552,7 +2651,7 @@ button.nav-link {
   padding: 0.45rem 0.85rem;
   border-radius: 999rem;
   background-color: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(143, 120, 104, 0.22);
+  border: 1px solid rgba(86, 115, 97, 0.22);
 }
 
 .booking-hours-pulse {
@@ -2568,7 +2667,7 @@ button.nav-link {
 }
 
 .booking-hours-status.is-closed .booking-hours-pulse {
-  background-color: #9b775c;
+  background-color: var(--mimosa-sage);
 }
 
 .booking-hours-status-text {
@@ -2607,15 +2706,15 @@ button.nav-link {
 }
 
 .booking-hours-row:hover {
-  background-color: #fffdf9;
-  border-color: rgba(143, 120, 104, 0.25);
+  background-color: var(--mimosa-paper);
+  border-color: rgba(86, 115, 97, 0.25);
   transform: translateX(2px);
 }
 
 .booking-hours-row.is-today {
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border-color: var(--_colors---brand-accent-primary--brand-accent-400);
-  box-shadow: 0 4px 14px rgba(143, 120, 104, 0.12);
+  box-shadow: 0 4px 14px rgba(86, 115, 97, 0.12);
 }
 
 .booking-hours-day-col {
@@ -2646,7 +2745,7 @@ button.nav-link {
   position: relative;
   height: 6px;
   border-radius: 999rem;
-  background-color: rgba(143, 120, 104, 0.14);
+  background-color: rgba(86, 115, 97, 0.14);
   overflow: visible;
 }
 
@@ -2654,12 +2753,12 @@ button.nav-link {
   position: relative;
   height: 100%;
   border-radius: 999rem;
-  background: linear-gradient(90deg, #b89f8d 0%, #6d5747 100%);
+  background: linear-gradient(90deg, #aabcaa 0%, #526c58 100%);
   transition: width 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .booking-hours-row.is-today .booking-hours-fill {
-  background: linear-gradient(90deg, #9b7d67 0%, #3b2e25 100%);
+  background: linear-gradient(90deg, #63816b 0%, #163d2e 100%);
 }
 
 .booking-hours-now-dot {
@@ -2669,7 +2768,7 @@ button.nav-link {
   height: 11px;
   border-radius: 50%;
   background-color: #2d7a4d;
-  border: 2px solid #fffdf9;
+  border: 2px solid var(--mimosa-paper);
   box-shadow: 0 0 0 2px rgba(45, 122, 77, 0.3);
   transform: translate(-50%, -50%);
 }
@@ -2680,7 +2779,7 @@ button.nav-link {
   border-radius: 999rem;
   background: repeating-linear-gradient(
     90deg,
-    rgba(143, 120, 104, 0.24) 0 4px,
+    rgba(86, 115, 97, 0.24) 0 4px,
     transparent 4px 8px
   );
 }
@@ -2761,7 +2860,7 @@ button.nav-link {
 }
 
 .article-toc-link:hover {
-  background-color: rgba(143, 120, 104, 0.1);
+  background-color: rgba(86, 115, 97, 0.1);
   color: var(--text-colors--primary-text);
 }
 
@@ -2913,7 +3012,7 @@ button.nav-link {
   padding: 1.5rem 1.75rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
   background-color: var(--section-colors--light-subtle);
-  border-left: 3px solid var(--brand-accent--strong);
+  border: 1px solid var(--mimosa-sage-card);
 }
 
 .article-prose {
@@ -3051,8 +3150,10 @@ button.nav-link {
 
   .contact-buttons .contact-link {
     width: 100%;
+    min-height: 44px;
+    height: 100%;
     justify-content: center;
-    padding: 0.72rem 0.65rem !important;
+    padding: 0.62rem 0.5rem !important;
     gap: 0.42rem !important;
   }
 
@@ -3064,7 +3165,10 @@ button.nav-link {
 
   .contact-buttons .contact-link-text {
     font-size: 0.82rem !important;
-    white-space: nowrap;
+    min-width: 0;
+    white-space: normal;
+    text-wrap: balance;
+    line-height: 1.2;
     word-break: normal !important;
   }
 }
@@ -3202,9 +3306,9 @@ button.nav-link {
   margin-top: -8.5rem;
   padding: clamp(1.75rem, 3.5vw, 3rem);
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 18px 48px rgba(35, 29, 24, 0.08);
+  box-shadow: 0 18px 48px rgba(11, 45, 35, 0.08);
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -3235,7 +3339,7 @@ button.nav-link {
   align-items: center;
   gap: 1rem;
   padding-top: 0.75rem;
-  border-top: 1px solid rgba(143, 120, 104, 0.2);
+  border-top: 1px solid rgba(86, 115, 97, 0.2);
 }
 
 .mimosa-blog-author-link {
@@ -3318,10 +3422,9 @@ button.nav-link {
   margin: 1.5rem 0 2rem;
   padding: 1.5rem 1.75rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  border-left: 4px solid var(--_colors---brand-accent-primary--brand-accent-700);
-  box-shadow: 0 12px 32px rgba(35, 29, 24, 0.06);
+  box-shadow: 0 12px 32px rgba(11, 45, 35, 0.06);
   font-size: clamp(1.02rem, 1.35vw, 1.15rem);
   line-height: 1.6;
   font-weight: 500;
@@ -3354,9 +3457,9 @@ button.nav-link {
   margin-top: 2.25rem;
   padding: clamp(1.5rem, 3vw, 2.25rem);
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 10px 28px rgba(35, 29, 24, 0.04);
+  box-shadow: 0 10px 28px rgba(11, 45, 35, 0.04);
   display: grid;
   grid-template-columns: 5.5rem minmax(0, 1fr);
   gap: 1.5rem;
@@ -3418,9 +3521,9 @@ button.nav-link {
 .mimosa-sidebar-consult-card {
   padding: clamp(1.5rem, 2.8vw, 2rem);
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 16px 40px rgba(35, 29, 24, 0.07);
+  box-shadow: 0 16px 40px rgba(11, 45, 35, 0.07);
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -3464,7 +3567,7 @@ button.nav-link {
 
 .mimosa-sidebar-input:focus {
   border-color: var(--_colors---brand-accent-primary--brand-accent-700);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
 }
 
 .mimosa-sidebar-submit {
@@ -3493,7 +3596,7 @@ button.nav-link {
   left: 0;
   right: 0;
   height: 3px;
-  background-color: rgba(143, 120, 104, 0.14);
+  background-color: rgba(86, 115, 97, 0.14);
   z-index: 9999;
   pointer-events: none;
 }
@@ -3549,7 +3652,7 @@ button.nav-link {
   height: 0.48rem;
   border-radius: 50%;
   background-color: var(--_colors---brand-accent-primary--brand-accent-600);
-  box-shadow: 0 0 0 3px rgba(143, 120, 104, 0.18);
+  box-shadow: 0 0 0 3px rgba(86, 115, 97, 0.18);
 }
 
 .mimosa-inline-figure img {
@@ -3563,7 +3666,7 @@ button.nav-link {
 /* Anneau double doré sur le monogramme auteur */
 .mimosa-blog-author-avatar,
 .mimosa-author-card-avatar {
-  box-shadow: 0 0 0 3px #fffdf9, 0 0 0 4px rgba(143, 120, 104, 0.35);
+  box-shadow: 0 0 0 3px var(--mimosa-paper), 0 0 0 4px rgba(86, 115, 97, 0.35);
 }
 
 /* Passerelle discrète vers le soin associé */
@@ -3641,7 +3744,7 @@ button.nav-link {
   height: 100%;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
   overflow: hidden;
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
   text-decoration: none;
   transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -3651,7 +3754,7 @@ button.nav-link {
 .mimosa-latest-card:hover {
   transform: translateY(-5px);
   border-color: var(--_colors---brand-accent-primary--brand-accent-700);
-  box-shadow: 0 16px 36px rgba(35, 29, 24, 0.08);
+  box-shadow: 0 16px 36px rgba(11, 45, 35, 0.08);
 }
 
 .mimosa-latest-thumb-wrap {
@@ -3718,7 +3821,7 @@ button.nav-link {
   margin-top: auto;
   height: 1px;
   width: 100%;
-  background-color: rgba(143, 120, 104, 0.2);
+  background-color: rgba(86, 115, 97, 0.2);
 }
 
 .mimosa-latest-footer {
@@ -3905,7 +4008,7 @@ button.nav-link {
   border-radius: 999rem;
   border: 0;
   background-color: #b84a39;
-  color: #fffdf9;
+  color: var(--mimosa-paper);
   font-size: 0.96rem;
   font-weight: 600;
   text-decoration: none;
@@ -3949,7 +4052,7 @@ button.nav-link {
   padding: 0.9rem 1.35rem;
   border-radius: 999rem;
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-400);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   color: var(--text-colors--primary-text);
   font-size: 0.95rem;
   font-weight: 500;
@@ -3973,9 +4076,9 @@ button.nav-link {
 .urg-hero-card {
   padding: 1.5rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 14px 36px rgba(35, 29, 24, 0.06);
+  box-shadow: 0 14px 36px rgba(11, 45, 35, 0.06);
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -3992,7 +4095,7 @@ button.nav-link {
   flex-direction: column;
   gap: 0.15rem;
   padding-top: 0.75rem;
-  border-top: 1px solid rgba(143, 120, 104, 0.2);
+  border-top: 1px solid rgba(86, 115, 97, 0.2);
   font-size: 0.92rem;
   color: var(--text-colors--secondary-text);
 }
@@ -4018,7 +4121,7 @@ button.nav-link {
   height: 100%;
   padding: 1.35rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
   display: flex;
   align-items: flex-start;
@@ -4030,7 +4133,7 @@ button.nav-link {
 .urg-case-card:hover {
   transform: translateY(-4px);
   border-color: var(--_colors---brand-accent-primary--brand-accent-500);
-  box-shadow: 0 14px 30px rgba(35, 29, 24, 0.07);
+  box-shadow: 0 14px 30px rgba(11, 45, 35, 0.07);
 }
 
 .urg-case-icon {
@@ -4058,9 +4161,8 @@ button.nav-link {
   margin-top: 1.5rem;
   padding: 1.15rem 1.35rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid rgba(184, 74, 57, 0.28);
-  border-left: 4px solid #b84a39;
   display: flex;
   align-items: flex-start;
   gap: 0.85rem;
@@ -4140,9 +4242,9 @@ button.nav-link {
 .urg-access-card {
   padding: clamp(1.4rem, 3vw, 2rem);
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 12px 32px rgba(35, 29, 24, 0.05);
+  box-shadow: 0 12px 32px rgba(11, 45, 35, 0.05);
   display: flex;
   flex-direction: column;
   gap: 1.15rem;
@@ -4179,7 +4281,7 @@ button.nav-link {
 
 .urg-form-input:focus {
   border-color: var(--_colors---brand-accent-primary--brand-accent-700);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
 }
 
 .urg-access-list {
@@ -4309,9 +4411,9 @@ button.nav-link {
 .urg-live-panel {
   padding: 1.35rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background: linear-gradient(160deg, #fffdf9 0%, #f4ece3 100%);
+  background: linear-gradient(160deg, var(--mimosa-paper) 0%, var(--mimosa-sage-card) 100%);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 18px 42px rgba(35, 29, 24, 0.08);
+  box-shadow: 0 18px 42px rgba(11, 45, 35, 0.08);
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -4324,7 +4426,7 @@ button.nav-link {
   background: radial-gradient(
     circle at 50% 50%,
     rgba(184, 74, 57, 0.09) 0%,
-    rgba(143, 120, 104, 0.05) 55%,
+    rgba(86, 115, 97, 0.05) 55%,
     transparent 75%
   );
   display: grid;
@@ -4358,7 +4460,7 @@ button.nav-link {
   height: 4.1rem;
   border-radius: 50%;
   background-color: #b84a39;
-  color: #fffdf9;
+  color: var(--mimosa-paper);
   box-shadow: 0 10px 26px rgba(184, 74, 57, 0.32);
 }
 
@@ -4370,9 +4472,9 @@ button.nav-link {
   gap: 0.4rem;
   padding: 0.35rem 0.75rem;
   border-radius: 999rem;
-  background-color: rgba(255, 253, 249, 0.95);
+  background-color: rgba(255, 253, 247, 0.95);
   border: 1px solid var(--_colors---brand-accent-primary--brand-accent-200);
-  box-shadow: 0 6px 18px rgba(35, 29, 24, 0.08);
+  box-shadow: 0 6px 18px rgba(11, 45, 35, 0.08);
   font-size: 0.74rem;
   font-weight: 600;
   color: var(--text-colors--primary-text);
@@ -4399,7 +4501,7 @@ button.nav-link {
 
 .urg-live-status-box {
   padding-top: 0.85rem;
-  border-top: 1px solid rgba(143, 120, 104, 0.22);
+  border-top: 1px solid rgba(86, 115, 97, 0.22);
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
@@ -4416,7 +4518,7 @@ button.nav-link {
   height: 0.6rem;
   margin-top: 0.35rem;
   border-radius: 50%;
-  background-color: #9b775c;
+  background-color: var(--mimosa-sage);
   flex-shrink: 0;
 }
 
@@ -4489,7 +4591,7 @@ button.nav-link {
 .urg-case-card.is-selected .urg-case-icon {
   background-color: #b84a39;
   border-color: #b84a39;
-  color: #fffdf9;
+  color: var(--mimosa-paper);
 }
 
 .urg-case-body {
@@ -4525,9 +4627,9 @@ button.nav-link {
 .urg-triage-live-box {
   padding: 1.35rem 1.5rem;
   border-radius: var(--layout-core-sizes--radius-default, 10px);
-  background-color: #fffdf9;
+  background-color: var(--mimosa-paper);
   border: 1px solid rgba(184, 74, 57, 0.35);
-  box-shadow: 0 12px 30px rgba(35, 29, 24, 0.06);
+  box-shadow: 0 12px 30px rgba(11, 45, 35, 0.06);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;

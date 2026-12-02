@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Lora } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MotionProvider } from "@/components/layout/MotionProvider";
 import { getGlobalClinicSchema } from "@/data/seo";
@@ -15,6 +15,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   variable: "--font-geist-mono",
+  display: "swap",
+});
+
+const lora = Lora({
+  subsets: ["latin"],
+  variable: "--font-mimosa-display",
   display: "swap",
 });
 
@@ -41,7 +47,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr-MA"
-      className={`${geistSans.variable} ${geistMono.variable} w-mod-js`}
+      className={`${geistSans.variable} ${geistMono.variable} ${lora.variable} w-mod-js`}
     >
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -98,7 +98,7 @@ export default function ContactAccesPage() {
               </div>
               <img
                 loading="lazy"
-                src="/assets/caliora/69d91148a58b88b54b0d9c10_c870240ec4e17eaffbb204b160df727c_bg-mesh-gradient.avif"
+                src="/assets/mimosa-forest-background.svg"
                 alt=""
                 className="map-background"
               />

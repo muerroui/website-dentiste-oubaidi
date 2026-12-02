@@ -9,29 +9,29 @@ export function LocationPinIllustration() {
       >
         <defs>
           <radialGradient id="pinStoneBase" cx="50%" cy="35%" r="65%">
-            <stop offset="0%" stopColor="#fffdf9" />
-            <stop offset="65%" stopColor="#efe6dc" />
-            <stop offset="100%" stopColor="#d8c8b8" />
+            <stop offset="0%" stopColor="#fffdf7" />
+            <stop offset="65%" stopColor="#eef0e8" />
+            <stop offset="100%" stopColor="#d7dfd1" />
           </radialGradient>
           <linearGradient id="pinBodyLeft" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#fffdf9" />
-            <stop offset="60%" stopColor="#f2e8dd" />
-            <stop offset="100%" stopColor="#d6c3b0" />
+            <stop offset="0%" stopColor="#fffdf7" />
+            <stop offset="60%" stopColor="#eef0e8" />
+            <stop offset="100%" stopColor="#c7d8c5" />
           </linearGradient>
           <linearGradient id="pinBodyRight" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#cbb299" />
-            <stop offset="100%" stopColor="#8f7868" />
+            <stop offset="0%" stopColor="#a6baa7" />
+            <stop offset="100%" stopColor="#567361" />
           </linearGradient>
           <linearGradient id="pinGoldRim" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#e5c89e" />
-            <stop offset="100%" stopColor="#9c7c5b" />
+            <stop offset="0%" stopColor="#c7d8c5" />
+            <stop offset="100%" stopColor="#52765f" />
           </linearGradient>
           <filter id="pinSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
             <feDropShadow
               dx="0"
               dy="8"
               stdDeviation="6"
-              floodColor="#231d18"
+              floodColor="#0b2d23"
               floodOpacity="0.14"
             />
           </filter>
@@ -43,7 +43,7 @@ export function LocationPinIllustration() {
           cy="104"
           rx="92"
           ry="24"
-          stroke="#8f7868"
+          stroke="#567361"
           strokeOpacity="0.16"
           strokeWidth="1"
           strokeDasharray="4 5"
@@ -53,21 +53,21 @@ export function LocationPinIllustration() {
           cy="104"
           rx="74"
           ry="18"
-          stroke="#8f7868"
+          stroke="#567361"
           strokeOpacity="0.24"
           strokeWidth="1"
         />
 
         {/* Socle architectural en pierre naturelle (3D) */}
         <g filter="url(#pinSoftShadow)">
-          <ellipse cx="110" cy="108" rx="52" ry="13" fill="#c7b4a1" />
+          <ellipse cx="110" cy="108" rx="52" ry="13" fill="#a6baa7" />
           <ellipse
             cx="110"
             cy="103"
             rx="52"
             ry="13"
             fill="url(#pinStoneBase)"
-            stroke="#c9b6a3"
+            stroke="#acbfaa"
             strokeWidth="1"
           />
         </g>
@@ -78,7 +78,7 @@ export function LocationPinIllustration() {
           cy="102"
           rx="14"
           ry="4"
-          fill="#2b231d"
+          fill="#172a21"
           fillOpacity="0.18"
         />
 
@@ -97,7 +97,7 @@ export function LocationPinIllustration() {
           {/* Contour subtil */}
           <path
             d="M110 16C88.5 16 71 33.2 71 54.5C71 76.2 93.8 92.6 107.5 100.8C109 101.7 111 101.7 112.5 100.8C126.2 92.6 149 76.2 149 54.5C149 33.2 131.5 16 110 16Z"
-            stroke="#b89f87"
+            stroke="#94ae97"
             strokeWidth="1"
           />
 
@@ -106,7 +106,7 @@ export function LocationPinIllustration() {
             cx="110"
             cy="53"
             r="17"
-            fill="#2b231d"
+            fill="#172a21"
             stroke="url(#pinGoldRim)"
             strokeWidth="2.5"
           />
