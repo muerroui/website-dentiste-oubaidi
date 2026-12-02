@@ -1,18 +1,21 @@
 import { CLINIC_INFO } from "@/data/clinic-info";
 
-export function FloatingCTA() {
+import { getLocalizedWhatsapp, type SiteLanguage } from "@/data/locales";
+
+export function FloatingCTA({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const ar = language === "ar-MA";
   return (
     <div className="mobile-sticky-cta">
       <a href={CLINIC_INFO.phoneHref} className="mobile-sticky-btn is-call">
-        Appeler Cabinet
+        {ar ? "اتصل بالعيادة" : "Appeler Cabinet"}
       </a>
       <a
-        href={CLINIC_INFO.whatsappHref}
+        href={getLocalizedWhatsapp(language)}
         target="_blank"
         rel="noopener noreferrer"
         className="mobile-sticky-btn is-whatsapp"
       >
-        RDV WhatsApp
+        {ar ? "موعد عبر واتساب" : "RDV WhatsApp"}
       </a>
     </div>
   );

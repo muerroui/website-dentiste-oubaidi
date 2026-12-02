@@ -1,6 +1,9 @@
 import { CtaButton } from "@/components/ui/CtaButton";
 
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
+
 interface BookVisitCtaSectionProps {
+  language?: SiteLanguage;
   badge?: string;
   title?: string;
   description?: string;
@@ -9,10 +12,11 @@ interface BookVisitCtaSectionProps {
 }
 
 export function BookVisitCtaSection({
-  badge = "Réserver votre créneau",
-  title = "Planifier votre visite",
-  description = "Choisissez un horaire adapté via notre formulaire en ligne ou contactez directement notre secrétariat par téléphone ou WhatsApp.",
-  ctaLabel = "Prendre rendez-vous",
+  language = "fr-MA",
+  badge = language === "ar-MA" ? "احجز موعدك" : "Réserver votre créneau",
+  title = language === "ar-MA" ? "خطّط لزيارتك" : "Planifier votre visite",
+  description = language === "ar-MA" ? "اختر الموعد المناسب لك عبر الاستمارة، أو تواصل مع سكرتارية العيادة بالهاتف أو واتساب." : "Choisissez un horaire adapté via notre formulaire en ligne ou contactez directement notre secrétariat par téléphone ou WhatsApp.",
+  ctaLabel = language === "ar-MA" ? "حجز موعد" : "Prendre rendez-vous",
   ctaHref = "/contact-acces-kenitra",
 }: BookVisitCtaSectionProps) {
   return (
@@ -34,7 +38,7 @@ export function BookVisitCtaSection({
             <p className="book-visit-description">{description}</p>
 
             <div className="book-visit-actions">
-              <CtaButton label={ctaLabel} href={ctaHref} />
+              <CtaButton label={ctaLabel} href={getLocalizedPath(ctaHref, language)} />
             </div>
           </div>
 

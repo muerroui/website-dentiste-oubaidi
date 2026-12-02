@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 
 export interface BreadcrumbItem {
   label: string;
@@ -7,11 +8,12 @@ export interface BreadcrumbItem {
 
 interface BreadcrumbProps {
   items: BreadcrumbItem[];
+  language?: SiteLanguage;
 }
 
-export function Breadcrumb({ items }: BreadcrumbProps) {
+export function Breadcrumb({ items, language = "fr-MA" }: BreadcrumbProps) {
   return (
-    <nav aria-label="Fil d'Ariane" className="caliora-breadcrumb">
+    <nav aria-label={language === "ar-MA" ? "مسار التصفح" : "Fil d’Ariane"} className="caliora-breadcrumb">
       {items.map((item, idx) => {
         const isLast = idx === items.length - 1;
         return (
@@ -22,7 +24,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
               </span>
             )}
             {item.href && !isLast ? (
-              <Link href={item.href}>{item.label}</Link>
+              <Link href={getLocalizedPath(item.href, language)}>{item.label}</Link>
             ) : (
               <span aria-current={isLast ? "page" : undefined}>{item.label}</span>
             )}

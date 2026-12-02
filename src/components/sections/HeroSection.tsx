@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { CtaButton } from "@/components/ui/CtaButton";
 import { SocialProof } from "@/components/ui/SocialProof";
 
 interface HeroPrimaryProps {
   title: string;
+  language?: SiteLanguage;
   description: string;
   imageSrc: string;
   imageAlt: string;
@@ -18,6 +20,7 @@ interface HeroPrimaryProps {
 
 export function HeroPrimary({
   title,
+  language = "fr-MA",
   description,
   imageSrc,
   imageAlt,
@@ -29,11 +32,12 @@ export function HeroPrimary({
   fiveStars = true,
   variantClass = "",
 }: HeroPrimaryProps) {
+  const ar = language === "ar-MA";
   return (
     <div
       className={`hero-primary${variantClass ? ` ${variantClass}` : ""}`}
     >
-      <div aria-label="Image clinique" className="hero-primary-media">
+      <div aria-label={ar ? "صورة العيادة" : "Image clinique"} className="hero-primary-media">
         <div className="hero-primary-overlay"></div>
         <div className="hero-primary-bg">
           <img
@@ -57,7 +61,7 @@ export function HeroPrimary({
               fiveStars={fiveStars}
             />
           ) : (
-            <SocialProof />
+            <SocialProof label={ar ? "بتوصية من مرضانا في حي ميموزا" : undefined} />
           )}
         </div>
         <div className="hero-primary-about">
@@ -71,7 +75,7 @@ export function HeroPrimary({
                   <a
                     href={exploreHref}
                     className="button-explore w-inline-block"
-                    aria-label="Explorer nos soins"
+                    aria-label={ar ? "تصفّح علاجاتنا" : "Explorer nos soins"}
                   >
                     <img
                       loading="lazy"
@@ -83,7 +87,7 @@ export function HeroPrimary({
                 </div>
               )}
               {ctaLabel && ctaHref && (
-                <CtaButton label={ctaLabel} href={ctaHref} />
+                <CtaButton label={ctaLabel} href={getLocalizedPath(ctaHref, language)} />
               )}
             </div>
           )}
@@ -103,6 +107,7 @@ interface HeroStatsProps {
   badgeLeft: string;
   badgeRight: string;
   title: string;
+  language?: SiteLanguage;
   stats: HeroStatItem[];
   imageSrc: string;
   imageAlt: string;
@@ -112,10 +117,12 @@ export function HeroStats({
   badgeLeft,
   badgeRight,
   title,
+  language = "fr-MA",
   stats,
   imageSrc,
   imageAlt,
 }: HeroStatsProps) {
+  const ar = language === "ar-MA";
   return (
     <div className="hero-stats">
       <div className="hero-stats-layout">
@@ -174,6 +181,7 @@ interface HeroSplitProps {
   badgeLeft: string;
   badgeRight: string;
   title: string;
+  language?: SiteLanguage;
   summary: string;
   images: [string, string, string, string];
   ctaHref?: string;
@@ -183,10 +191,12 @@ export function HeroSplit({
   badgeLeft,
   badgeRight,
   title,
+  language = "fr-MA",
   summary,
   images,
   ctaHref = "/contact-acces-kenitra",
 }: HeroSplitProps) {
+  const ar = language === "ar-MA";
   return (
     <div className="hero-split">
       <div className="hero-split-layout">
@@ -208,14 +218,14 @@ export function HeroSplit({
           </div>
         </div>
         <div className="hero-split-media">
-          <div aria-label="Hero images" className="hero-split-images">
+          <div aria-label={ar ? "صور العلاج" : "Images du soin"} className="hero-split-images">
             {images.map((img, idx) => (
               <img
                 key={`${img}-${idx}`}
                 src={img}
                 loading={idx === 0 ? "eager" : "lazy"}
                 fetchPriority={idx === 0 || idx === 3 ? "high" : undefined}
-                alt={`${title} - Mimosa Smile Kénitra`}
+                alt={ar ? title + " · ميموزا سمايل القنيطرة" : title + " - Mimosa Smile Kénitra"}
                 className="hero-split-image"
               />
             ))}
@@ -228,7 +238,7 @@ export function HeroSplit({
               <a
                 href="#details"
                 className="button-explore w-inline-block"
-                aria-label="Voir les détails"
+                aria-label={ar ? "اطّلع على التفاصيل" : "Voir les détails"}
               >
                 <img
                   loading="lazy"
@@ -237,8 +247,8 @@ export function HeroSplit({
                   className="button-icon is-large"
                 />
               </a>
-              <Link href={ctaHref} className="button w-inline-block">
-                <div className="button-text">Prendre rendez-vous</div>
+              <Link href={getLocalizedPath(ctaHref, language)} className="button w-inline-block">
+                <div className="button-text">{ar ? "حجز موعد" : "Prendre rendez-vous"}</div>
                 <div className="button-icon-wrap">
                   <img
                     src="/assets/caliora/69dfdbea6df3e2a88f38ce35_arrow-brand-light.svg"

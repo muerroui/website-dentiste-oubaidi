@@ -1,3 +1,5 @@
+import type { SiteLanguage } from "@/data/locales";
+
 const APPROACH_IMAGES = [
   {
     src: "/assets/mimosa-soin-adapte.png",
@@ -37,18 +39,19 @@ const APPROACH_STATS = [
   },
 ];
 
-export function HumanApproachSection() {
+export function HumanApproachSection({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const ar = language === "ar-MA";
+  const t = (fr: string, arabic: string) => ar ? arabic : fr;
   return (
     <section id="notre-approche" className="section dark-subtle">
       <div className="container">
         <div className="primary-content-block w-variant-adbe5150-d616-cdde-dc48-8577423528b3">
           <div className="primary-content-title">
-            <h2 className="heading is-large">Soin tout en douceur</h2>
+            <h2 className="heading is-large">{t("Soin tout en douceur", "علاج يراعي راحتك")}</h2>
           </div>
           <div className="home-human-intro">
             <p className="paragraph is-large">
-              Au cabinet Mimosa Smile du Dr. Oubaidi à Kénitra, technologie 3D et
-              gestes adaptés accompagnent votre confort pendant les soins.
+              {t("Au cabinet Mimosa Smile du Dr. Oubaidi à Kénitra, technologie 3D et gestes adaptés accompagnent votre confort pendant les soins.", "في عيادة ميموزا سمايل للدكتور العبيدي بالقنيطرة، نستخدم التقنية ثلاثية الأبعاد ونكيّف خطوات العلاج لمراعاة راحتك.")}
             </p>
           </div>
           <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
@@ -57,7 +60,7 @@ export function HumanApproachSection() {
           <div className="stats-col">
             <div className="stats-cms-image-wrapper w-dyn-list">
               <div role="list" className="stats-cms-image-list w-dyn-items">
-                {APPROACH_IMAGES.map((img) => (
+                {APPROACH_IMAGES.map((img, index) => (
                   <div
                     key={img.src}
                     role="listitem"
@@ -66,7 +69,7 @@ export function HumanApproachSection() {
                     <img
                       src={img.src}
                       loading="lazy"
-                      alt={img.alt}
+                      alt={ar ? ["غرفة العلاج في عيادة ميموزا سمايل بالقنيطرة", "جهاز التعقيم وأدوات الأسنان في أغلفتها", "عرض سعر العلاج أثناء الاستشارة"][index] : img.alt}
                       className="cover-image fit-to-top"
                     />
                   </div>
@@ -78,7 +81,7 @@ export function HumanApproachSection() {
             <div className="stats-layout">
               <div className="stats-cms-wrapper w-dyn-list">
                 <div role="list" className="stats-cms-list w-dyn-items">
-                  {APPROACH_STATS.map((stat) => (
+                  {APPROACH_STATS.map((stat, index) => (
                     <div
                       key={stat.label}
                       role="listitem"
@@ -88,14 +91,14 @@ export function HumanApproachSection() {
                         <img
                           src={stat.icon}
                           loading="lazy"
-                          alt={stat.alt}
+                          alt=""
                           className="stat-logo-symbol engagement-icon"
                         />
-                        <div className="paragraph is-small">{stat.text}</div>
+                        <div className="paragraph is-small">{ar ? ["خطوات علاج ملائمة لكل مريض", "أدوات معقّمة في أغلفة محكمة", "خطة علاج وتكلفة مكتوبة"][index] : stat.text}</div>
                       </div>
                       <div className="stat-item-label">
-                        <div className="label-text">{stat.label}</div>
-                        <div className="large-number-text">{stat.value}</div>
+                        <div className="label-text">{ar ? ["الراحة", "التعقيم", "الشفافية"][index] : stat.label}</div>
+                        <div className="large-number-text">{ar ? ["علاج ملائم", "الفئة B", "عرض سعر مكتوب"][index] : stat.value}</div>
                       </div>
                     </div>
                   ))}

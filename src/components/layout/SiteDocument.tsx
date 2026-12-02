@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { SiteLanguage } from "@/data/locales";
-import { Geist, Geist_Mono, Lora } from "next/font/google";
+import { Geist, Geist_Mono, Lora, Noto_Sans_Arabic } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MotionProvider } from "@/components/layout/MotionProvider";
 import { getGlobalClinicSchema } from "@/data/seo";
@@ -23,6 +23,13 @@ const lora = Lora({
   subsets: ["latin"],
   variable: "--font-mimosa-display",
   display: "swap",
+});
+
+const arabic = Noto_Sans_Arabic({
+  subsets: ["arabic"],
+  variable: "--font-mimosa-arabic",
+  display: "swap",
+  preload: false,
 });
 
 export const siteMetadata: Metadata = {
@@ -51,7 +58,7 @@ export function SiteDocument({
     <html
       lang={language}
       dir={language === "ar-MA" ? "rtl" : "ltr"}
-      className={`${geistSans.variable} ${geistMono.variable} ${lora.variable} w-mod-js`}
+      className={`${geistSans.variable} ${geistMono.variable} ${lora.variable} ${language === "ar-MA" ? arabic.variable : ""} w-mod-js`}
     >
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -70,9 +77,10 @@ export function SiteDocument({
           precedence="shared"
         />
         <JsonLd data={getGlobalClinicSchema()} />
+        {language === "ar-MA" && <link rel="stylesheet" href="/assets/mimosa-rtl.css" precedence="rtl" />}
       </head>
       <body>
-        {language === "fr-MA" && <MotionProvider />}
+        <MotionProvider />
         {children}
       </body>
     </html>

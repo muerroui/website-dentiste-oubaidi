@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { SiteLanguage } from "@/data/locales";
 
 interface RouteOption {
   id: string;
@@ -34,17 +35,43 @@ const ROUTES: RouteOption[] = [
   },
 ];
 
-export function AccessRouteWidget() {
-  const [activeId, setActiveId] = useState<string>(ROUTES[0].id);
-  const activeRoute = ROUTES.find((r) => r.id === activeId) ?? ROUTES[0];
+const ROUTES_AR: RouteOption[] = [
+  {
+    id: "lgv",
+    label: "محطة البراق",
+    duration: "4 دقائق",
+    distance: "1.4 كم",
+    hint: "عبر شارع محمد الخامس ثم شارع شكيب أرسلان. موقف سيارات أمام المدخل.",
+  },
+  {
+    id: "centre",
+    label: "وسط المدينة",
+    duration: "6 دقائق",
+    distance: "2.1 كم",
+    hint: "في اتجاه حي ميموزا، إقامة خديجة أم المؤمنين.",
+  },
+  {
+    id: "mehdia",
+    label: "بئر الرامي / المهدية",
+    duration: "10 دقائق",
+    distance: "4.8 كم",
+    hint: "الوصول مباشرة عبر شارع شكيب أرسلان، المكتب 01، القنيطرة 14000.",
+  },
+];
+
+export function AccessRouteWidget({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
+  const routes = language === "ar-MA" ? ROUTES_AR : ROUTES;
+  const [activeId, setActiveId] = useState<string>(routes[0].id);
+  const activeRoute = routes.find((r) => r.id === activeId) ?? routes[0];
 
   return (
     <div
       className="access-route-card"
-      aria-label="Simulateur de trajet vers Mimosa Smile Kénitra"
+      aria-label={t("Simulateur de trajet vers Mimosa Smile Kénitra", "مسارات الوصول إلى عيادة ميموزا سمايل بالقنيطرة")}
     >
-      <div className="access-route-tabs" role="tablist" aria-label="Point de départ">
-        {ROUTES.map((route) => {
+      <div className="access-route-tabs" role="tablist" aria-label={t("Point de départ", "نقطة الانطلاق")}>
+        {routes.map((route) => {
           const isActive = route.id === activeId;
           return (
             <button
@@ -76,7 +103,7 @@ export function AccessRouteWidget() {
 
         <div className="access-route-node is-dest">
           <span className="access-route-beacon" aria-hidden="true" />
-          <span>Mimosa Smile</span>
+          <span>{t("Mimosa Smile", "ميموزا سمايل")}</span>
         </div>
       </div>
 

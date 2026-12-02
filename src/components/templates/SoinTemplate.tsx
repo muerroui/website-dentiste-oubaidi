@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { SoinData } from "@/data/soins";
 import { ARTICLES_DATA } from "@/data/articles";
+import { ARTICLES_DATA_AR } from "@/data/articles-ar";
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
@@ -10,22 +12,27 @@ import { BookVisitCtaSection } from "@/components/sections/BookVisitCtaSection";
 import { SoinsCompactSection } from "@/components/sections/SoinsGridSection";
 import { CalioraFaqList } from "@/components/ui/FaqAccordion";
 import { CtaButton } from "@/components/ui/CtaButton";
+import styles from "./soin-rtl.module.css";
 
 interface SoinTemplateProps {
   soin: SoinData;
+  language?: SiteLanguage;
 }
 
-export function SoinTemplate({ soin }: SoinTemplateProps) {
-  const relatedArticles = ARTICLES_DATA.filter((a) =>
+export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
+  const arabic = language === "ar-MA";
+  const pathname = getLocalizedPath(`/soins/${soin.slug}`, language);
+  const relatedArticles = (arabic ? ARTICLES_DATA_AR : ARTICLES_DATA).filter((a) =>
     soin.relatedArticleSlugs.includes(a.slug)
   );
 
   return (
-    <div className="page-wrapper">
+    <div className={arabic ? `page-wrapper ${styles.rtl}` : "page-wrapper"}>
       <Navbar variant="dark-hero" />
       <main className="main">
         <HeroSplit
-          badgeLeft="Mimosa Smile"
+          language={language}
+          badgeLeft={arabic ? "ميموزا سمايل" : "Mimosa Smile"}
           badgeRight={soin.title}
           title={soin.shortTitle}
           summary={soin.heroSummary}
@@ -35,9 +42,10 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
         <section id="details" className="section">
           <div className="container">
             <Breadcrumb
+              language={language}
               items={[
-                { label: "Accueil", href: "/" },
-                { label: "Spécialités", href: "/tarifs-mutuelles" },
+                { label: arabic ? "الرئيسية" : "Accueil", href: getLocalizedPath("/", language) },
+                { label: arabic ? "خدمات طب الأسنان" : "Spécialités", href: getLocalizedPath("/tarifs-mutuelles", language) },
                 { label: soin.title },
               ]}
             />
@@ -62,7 +70,7 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
                       </div>
                       {detail.featured ? (
                         <Link
-                          href={`/soins/${soin.slug}`}
+                          href={pathname}
                           aria-current="page"
                           className="label-text-link w-inline-block w--current"
                         >
@@ -154,7 +162,7 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
 
                   {soin.contentLinks && (
                     <>
-                      <h3>Préparer votre consultation</h3>
+                      <h3>{arabic ? "الاستعداد لموعد الفحص" : "Préparer votre consultation"}</h3>
                       <ul>
                         {soin.contentLinks.map((link) => (
                           <li key={link.href}>
@@ -166,7 +174,7 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
                   )}
                   {soin.sources && (
                     <>
-                      <h3>Sources médicales</h3>
+                      <h3>{arabic ? "المراجع الطبية" : "Sources médicales"}</h3>
                       <ul>
                         {soin.sources.map((source) => (
                           <li key={source.href}>
@@ -181,30 +189,32 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
                   {relatedArticles.length > 0 && (
                     <div className="soin-related-articles">
                       <span className="label-text">
-                        Pour approfondir avant votre consultation
+                        {arabic ? "للمزيد من المعلومات قبل موعدك" : "Pour approfondir avant votre consultation"}
                       </span>
                       <h3>
-                        {relatedArticles.length > 1
-                          ? "Guides cliniques associés à ce soin"
-                          : "Guide clinique associé à ce soin"}
+                        {arabic
+                          ? "أدلة عن هذا العلاج"
+                          : relatedArticles.length > 1
+                            ? "Guides cliniques associés à ce soin"
+                            : "Guide clinique associé à ce soin"}
                       </h3>
                       <div className="soin-related-articles-list">
                         {relatedArticles.map((art) => (
                           <Link
                             key={art.slug}
-                            href={`/blog/${art.slug}`}
+                            href={getLocalizedPath(`/blog/${art.slug}`, language)}
                             className="soin-related-article-card"
                           >
                             <div className="soin-related-article-meta">
                               <span className="label-text">{art.category}</span>
                               <span className="label-text with-opacity">
-                                Lecture {art.readingTime}
+                                {arabic ? "مدة القراءة:" : "Lecture"} {art.readingTime}
                               </span>
                             </div>
                             <h4 className="heading is-xsmall">{art.title}</h4>
                             <p className="paragraph is-small">{art.excerpt}</p>
                             <span className="soin-related-article-cta">
-                              Lire le guide complet <span aria-hidden="true">↗</span>
+                              {arabic ? "اقرأ الدليل كاملاً" : "Lire le guide complet"} <span aria-hidden="true">{arabic ? "↖" : "↗"}</span>
                             </span>
                           </Link>
                         ))}
@@ -224,18 +234,18 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
               style={{ marginBottom: "2.5rem" }}
             >
               <h2 className="heading is-medium">
-                Questions fréquentes — {soin.title}
+                {arabic ? "أسئلة شائعة" : "Questions fréquentes"} — {soin.title}
               </h2>
             </div>
             <CalioraFaqList items={soin.faq} />
           </div>
         </section>
 
-        <SoinsCompactSection excludeSlug={soin.slug} />
-        <BookVisitCtaSection />
-        <Footer />
+        <SoinsCompactSection excludeSlug={soin.slug} language={language} />
+        <BookVisitCtaSection language={language} />
+        <Footer language={language} pathname={pathname} />
       </main>
-      <FloatingCTA />
+      <FloatingCTA language={language} />
     </div>
   );
 }

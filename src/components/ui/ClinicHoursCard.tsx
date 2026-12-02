@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import type { SiteLanguage } from "@/data/locales";
 
 interface DaySchedule {
   dayIndex: number; // 0 = Dimanche, 1 = Lundi ... 6 = Samedi
@@ -21,6 +22,15 @@ const WEEK_SCHEDULE: DaySchedule[] = [
   { dayIndex: 0, day: "Dimanche", shortHours: "Fermé", openMin: 0, closeMin: 0, barWidthPercent: 0 },
 ];
 
+const WEEK_SCHEDULE_AR: DaySchedule[] = [
+  { dayIndex: 1, day: "الاثنين", shortHours: "09:00–19:30", openMin: 540, closeMin: 1170, barWidthPercent: 100 },
+  { dayIndex: 2, day: "الثلاثاء", shortHours: "09:00–19:30", openMin: 540, closeMin: 1170, barWidthPercent: 100 },
+  { dayIndex: 3, day: "الأربعاء", shortHours: "09:00–19:30", openMin: 540, closeMin: 1170, barWidthPercent: 100 },
+  { dayIndex: 4, day: "الخميس", shortHours: "09:00–19:30", openMin: 540, closeMin: 1170, barWidthPercent: 100 },
+  { dayIndex: 5, day: "الجمعة", shortHours: "09:00–19:30", openMin: 540, closeMin: 1170, barWidthPercent: 100 },
+  { dayIndex: 6, day: "السبت", shortHours: "09:00–14:30", openMin: 540, closeMin: 870, barWidthPercent: 52 },
+  { dayIndex: 0, day: "الأحد", shortHours: "مغلقة", openMin: 0, closeMin: 0, barWidthPercent: 0 },
+];
 interface MoroccoTimeState {
   dayIndex: number;
   minutesNow: number;
@@ -29,7 +39,8 @@ interface MoroccoTimeState {
   statusSub: string;
 }
 
-function getMoroccoTimeState(): MoroccoTimeState {
+function getMoroccoTimeState(language: SiteLanguage): MoroccoTimeState {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   const now = new Date();
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "Africa/Casablanca",
@@ -63,43 +74,44 @@ function getMoroccoTimeState(): MoroccoTimeState {
       dayIndex,
       minutesNow,
       isOpen: true,
-      statusLabel: "Ouvert maintenant",
-      statusSub: `Ferme à ${closeH}h${closeM}`,
+      statusLabel: t("Ouvert maintenant", "العيادة مفتوحة الآن"),
+      statusSub: t(`Ferme à ${closeH}h${closeM}`, `تغلق الساعة ${closeH}:${closeM}`),
     };
   }
 
-  let nextSub = "Ouvre à 09h00";
+  let nextSub = t("Ouvre à 09h00", "تفتح الساعة 09:00");
   if (dayIndex === 0 || (dayIndex === 6 && minutesNow >= 870)) {
-    nextSub = "Ouvre lundi à 09h00";
+    nextSub = t("Ouvre lundi à 09h00", "تفتح الاثنين الساعة 09:00");
   } else if (today && today.closeMin > 0 && minutesNow >= today.closeMin) {
-    nextSub = "Ouvre demain à 09h00";
+    nextSub = t("Ouvre demain à 09h00", "تفتح غداً الساعة 09:00");
   }
 
   return {
     dayIndex,
     minutesNow,
     isOpen: false,
-    statusLabel: "Actuellement fermé",
+    statusLabel: t("Actuellement fermé", "العيادة مغلقة حالياً"),
     statusSub: nextSub,
   };
 }
 
-export function ClinicHoursCard() {
+export function ClinicHoursCard({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   const [timeState, setTimeState] = useState<MoroccoTimeState | null>(null);
   const [expanded, setExpanded] = useState(false);
 
   useEffect(() => {
-    setTimeState(getMoroccoTimeState());
+    setTimeState(getMoroccoTimeState(language));
     const id = setInterval(() => {
-      setTimeState(getMoroccoTimeState());
+      setTimeState(getMoroccoTimeState(language));
     }, 60_000);
     return () => clearInterval(id);
-  }, []);
+  }, [language]);
 
   return (
     <div
       className={`booking-hours-card${expanded ? " is-expanded" : ""}`}
-      aria-label="Horaires d'ouverture du cabinet"
+      aria-label={t("Horaires d'ouverture du cabinet", "أوقات عمل العيادة")}
     >
       <button
         type="button"
@@ -108,8 +120,8 @@ export function ClinicHoursCard() {
         onClick={() => setExpanded((prev) => !prev)}
       >
         <div className="booking-hours-title-group">
-          <span className="label-text">Horaires du cabinet</span>
-          <h3 className="heading is-xsmall">Disponibilités à Kénitra</h3>
+          <span className="label-text">{t("Horaires du cabinet", "أوقات عمل العيادة")}</span>
+          <h3 className="heading is-xsmall">{t("Disponibilités à Kénitra", "المواعيد المتاحة بالقنيطرة")}</h3>
         </div>
 
         <span className="booking-hours-chevron-btn" aria-hidden="true">
@@ -148,7 +160,7 @@ export function ClinicHoursCard() {
         <div className="booking-hours-collapse-inner">
           <div className="booking-hours-body">
             <div className="booking-hours-list" role="list">
-        {WEEK_SCHEDULE.map((item) => {
+        {(language === "ar-MA" ? WEEK_SCHEDULE_AR : WEEK_SCHEDULE).map((item) => {
           const isToday = timeState?.dayIndex === item.dayIndex;
           const isClosedDay = item.closeMin === 0;
 
@@ -172,7 +184,7 @@ export function ClinicHoursCard() {
               <div className="booking-hours-day-col">
                 <span className="booking-hours-day">{item.day}</span>
                 {isToday && (
-                  <span className="booking-hours-today-pill">Aujourd’hui</span>
+                  <span className="booking-hours-today-pill">{t("Aujourd’hui", "اليوم")}</span>
                 )}
               </div>
 
@@ -185,7 +197,7 @@ export function ClinicHoursCard() {
                     {isToday && timeState?.isOpen && (
                       <span
                         className="booking-hours-now-dot"
-                        style={{ left: `${progressPercent}%` }}
+                        style={{ insetInlineStart: `${progressPercent}%` }}
                       />
                     )}
                   </div>
@@ -194,7 +206,7 @@ export function ClinicHoursCard() {
                 )}
               </div>
 
-              <span className="booking-hours-time">{item.shortHours}</span>
+              <span className="booking-hours-time"><bdi dir={isClosedDay ? "auto" : "ltr"}>{item.shortHours}</bdi></span>
             </div>
           );
         })}
@@ -202,7 +214,7 @@ export function ClinicHoursCard() {
 
             <div className="booking-hours-footer">
               <span className="booking-hours-footer-dot" aria-hidden="true"></span>
-              <span>Urgences dentaires reçues le jour même · Quartier Mimosa</span>
+              <span>{t("Urgences dentaires reçues le jour même · Quartier Mimosa", "طوارئ الأسنان حسب المواعيد المتاحة · حي ميموزا")}</span>
             </div>
           </div>
         </div>

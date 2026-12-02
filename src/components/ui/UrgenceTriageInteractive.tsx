@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { SiteLanguage } from "@/data/locales";
 import { CLINIC_INFO } from "@/data/clinic-info";
 
 interface TriageCase {
@@ -55,6 +56,50 @@ const TRIAGE_CASES: TriageCase[] = [
   },
 ];
 
+const TRIAGE_CASES_AR: TriageCase[] = [
+  {
+    id: "rage",
+    title: "ألم شديد في الأسنان",
+    desc: "ألم نابض أو حاد يوقظك ليلاً، أو حساسية تجاه المشروبات الساخنة والباردة.",
+    immediateTip:
+      "تجنب ما يثير الألم من حرارة أو برودة، ولا تضع الأسبرين مباشرة على اللثة. بعد الفحص يحدد الطبيب ما إذا كانت ضمادة مهدئة أو معالجة عصب السن مناسبة.",
+  },
+  {
+    id: "abces",
+    title: "خراج وتورّم",
+    desc: "تورم الخد أو اللثة، أو كتلة مؤلمة أو إحساس بالضغط.",
+    immediateTip:
+      "ضع كمادة باردة على الخد من الخارج لعشر دقائق. تجنب ثقب اللثة، واطلب فحصاً سريعاً ليقيّم الطبيب الحاجة إلى تصريف الخراج.",
+  },
+  {
+    id: "cassee",
+    title: "سن مكسور أو مخلوع بسبب صدمة",
+    desc: "إصابة أو سقوط أو كسر في السن يتطلب تقييماً سريعاً.",
+    immediateTip:
+      "إذا خرج سن دائم من مكانه، أمسكه من التاج واحفظه في الحليب أو محلول ملحي دون فرك الجذر. اتصل فوراً بطبيب أسنان.",
+  },
+  {
+    id: "saignement",
+    title: "نزيف مستمر",
+    desc: "نزيف غزير من اللثة أو نزيف يصعب إيقافه بعد العلاج.",
+    immediateTip:
+      "اضغط على شاش معقّم نظيف بالعض لمدة 15 إلى 20 دقيقة وتجنب المضمضة القوية. إذا كان النزيف غزيراً ولا يتوقف، اطلب المساعدة فوراً.",
+  },
+  {
+    id: "couronne",
+    title: "سقوط تاج أو حشوة",
+    desc: "انفصال تركيبة أو قشرة تجميلية أو سقوط حشوة.",
+    immediateTip:
+      "احفظ التاج نظيفاً في علبة وتجنب استعمال الغراء المنزلي. يفحص الطبيب السن ويقرر إن كان تثبيت التاج من جديد ممكناً.",
+  },
+  {
+    id: "extraction",
+    title: "ألم بعد خلع السن",
+    desc: "ألم مستمر أو التهاب السنخ بعد أيام من خلع السن.",
+    immediateTip:
+      "تجنب التدخين وغسول الفم المهيّج. بعد التقييم، قد يضع الطبيب ضمادة مهدئة في موضع الخلع.",
+  },
+];
 function renderCaseIcon(id: string) {
   switch (id) {
     case "rage":
@@ -100,19 +145,21 @@ function renderCaseIcon(id: string) {
   }
 }
 
-export function UrgenceTriageInteractive() {
-  const [selectedId, setSelectedId] = useState<string>(TRIAGE_CASES[0].id);
+export function UrgenceTriageInteractive({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
+  const cases = language === "ar-MA" ? TRIAGE_CASES_AR : TRIAGE_CASES;
+  const [selectedId, setSelectedId] = useState<string>(cases[0].id);
   const selected =
-    TRIAGE_CASES.find((c) => c.id === selectedId) ?? TRIAGE_CASES[0];
+    cases.find((c) => c.id === selectedId) ?? cases[0];
 
   const waHref = `https://wa.me/${CLINIC_INFO.whatsappNumber}?text=${encodeURIComponent(
-    `Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra), j'ai une urgence : ${selected.title}. Pouvez-vous me recevoir aujourd'hui ?`
+    t(`Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra), j'ai une urgence : ${selected.title}. Pouvez-vous me recevoir aujourd'hui ?`, `مرحباً، عيادة ميموزا سمايل (الدكتور العبيدي، القنيطرة). لدي حالة طارئة: ${selected.title}. ما أقرب موعد متاح؟`)
   )}`;
 
   return (
     <div className="urg-triage-wrap">
-      <div className="urg-cases-grid" role="tablist" aria-label="Motifs d'urgence">
-        {TRIAGE_CASES.map((item, idx) => {
+      <div className="urg-cases-grid" role="tablist" aria-label={t("Motifs d'urgence", "أسباب طوارئ الأسنان")}>
+        {cases.map((item, idx) => {
           const isSelected = item.id === selectedId;
           return (
             <button
@@ -134,7 +181,7 @@ export function UrgenceTriageInteractive() {
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   {isSelected && (
-                    <span className="urg-case-active-tag">Sélectionné</span>
+                    <span className="urg-case-active-tag">{t("Sélectionné", "محدد")}</span>
                   )}
                 </div>
                 <h3 className="heading is-xsmall" style={{ margin: "0.2rem 0 0.3rem" }}>
@@ -152,7 +199,7 @@ export function UrgenceTriageInteractive() {
       {/* Panneau dynamique réagissant au motif sélectionné */}
       <div className="urg-triage-live-box" key={selected.id}>
         <div className="urg-triage-live-info">
-          <span className="label-text">Conseil immédiat · {selected.title}</span>
+          <span className="label-text">{t("Conseil immédiat", "ماذا تفعل الآن؟")} · {selected.title}</span>
           <p className="paragraph" style={{ margin: "0.35rem 0 0" }}>
             {selected.immediateTip}
           </p>
@@ -164,7 +211,7 @@ export function UrgenceTriageInteractive() {
             rel="noopener noreferrer"
             className="urg-btn-primary"
           >
-            WhatsApp : {selected.title} ↗
+            {t("WhatsApp :", "واتساب:")} {selected.title} ↗
           </a>
         </div>
       </div>

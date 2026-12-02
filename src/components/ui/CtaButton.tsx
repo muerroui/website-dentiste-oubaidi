@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CLINIC_INFO } from "@/data/clinic-info";
+import { getLocalizedWhatsapp, type SiteLanguage } from "@/data/locales";
 
 interface CtaButtonProps {
   label: string;
@@ -52,11 +53,11 @@ export function CtaButton({
   );
 }
 
-export function ContactQuickButtons() {
+export function ContactQuickButtons({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
   return (
     <div className="contact-buttons">
       <a
-        href={CLINIC_INFO.whatsappHref}
+        href={getLocalizedWhatsapp(language)}
         target="_blank"
         rel="noopener noreferrer"
         className="contact-link w-inline-block"
@@ -74,7 +75,7 @@ export function ContactQuickButtons() {
           <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
         </svg>
         <p className="contact-link-text">
-          WhatsApp · {CLINIC_INFO.mobileDisplay}
+          {language === "ar-MA" ? "واتساب" : "WhatsApp"} · <bdi dir="ltr">{CLINIC_INFO.mobileDisplay}</bdi>
         </p>
         <div className="contact-bg"></div>
       </a>
@@ -85,7 +86,7 @@ export function ContactQuickButtons() {
           alt=""
           className="contact-icon"
         />
-        <p className="contact-link-text">{CLINIC_INFO.phoneDisplay}</p>
+        <p className="contact-link-text"><bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi></p>
         <div className="contact-bg"></div>
       </a>
     </div>

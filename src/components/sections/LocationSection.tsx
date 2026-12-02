@@ -1,11 +1,18 @@
+import type { SiteLanguage } from "@/data/locales";
 import Link from "next/link";
+import { getArabicPath } from "@/data/locales";
+import { CLINIC_INFO_AR } from "@/data/clinic-info-ar";
 import { CLINIC_INFO } from "@/data/clinic-info";
 
 interface LocationSectionProps {
   variant?: "home" | "row";
+  language?: SiteLanguage;
 }
 
-export function LocationSection({ variant = "home" }: LocationSectionProps) {
+export function LocationSection({ variant = "home", language = "fr-MA" }: LocationSectionProps) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
+  const ar = language === "ar-MA";
+  const clinic = ar ? CLINIC_INFO_AR : CLINIC_INFO;
   if (variant === "row") {
     return (
       <section className="section no-paddings">
@@ -22,18 +29,18 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                       <img
                         src="/assets/mimosa-banner-location-1.png"
                         loading="eager"
-                        alt="Clinique Mimosa Smile Quartier Mimosa Kénitra"
+                        alt={t("Clinique Mimosa Smile Quartier Mimosa Kénitra", "عيادة ميموزا سمايل في حي ميموزا بالقنيطرة")}
                         className="parallax-image"
                       />
                     </div>
                   </div>
                   <Link
-                    href="/contact-acces-kenitra"
+                    href={ar ? getArabicPath("/contact-acces-kenitra") : "/contact-acces-kenitra"}
                     className="location-link-block is-2nd w-inline-block"
                   >
                     <div className="location-title">
                       <h2 className="heading is-small">
-                        Mimosa — Clinique à Kénitra
+                        {t("Mimosa — Clinique à Kénitra", "ميموزا سمايل — عيادة الأسنان بالقنيطرة")}
                       </h2>
                       <img
                         loading="lazy"
@@ -45,18 +52,18 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                     <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                     <div className="location-address">
                       <p className="paragraph is-medium">
-                        {CLINIC_INFO.address.full}
+                        {clinic.address.full}
                       </p>
                       <p className="paragraph is-medium">
-                        Tél : {CLINIC_INFO.phoneDisplay}
+                        {t("Tél :", "الهاتف:")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>
                       </p>
                     </div>
                     <div className="location-opening">
                       <p className="paragraph is-small">
-                        {CLINIC_INFO.hours.weekdays}
+                        {clinic.hours.weekdays}
                       </p>
                       <p className="paragraph is-small">
-                        {CLINIC_INFO.hours.saturday}
+                        {clinic.hours.saturday}
                       </p>
                     </div>
                   </Link>
@@ -71,18 +78,18 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                       <img
                         src="/assets/mimosa-clinic-reception.jpg"
                         loading="eager"
-                        alt="Urgences dentaires et accès Gare LGV Kénitra"
+                        alt={t("Urgences dentaires et accès Gare LGV Kénitra", "طوارئ الأسنان والوصول من محطة البراق بالقنيطرة")}
                         className="parallax-image"
                       />
                     </div>
                   </div>
                   <Link
-                    href="/urgence-dentaire-kenitra"
+                    href={ar ? getArabicPath("/urgence-dentaire-kenitra") : "/urgence-dentaire-kenitra"}
                     className="location-link-block is-2nd w-inline-block"
                   >
                     <div className="location-title">
                       <h2 className="heading is-small">
-                        Accès Gare LGV &amp; Urgences
+                        {t("Accès Gare LGV & Urgences", "الوصول من محطة البراق وطوارئ الأسنان")}
                       </h2>
                       <img
                         loading="lazy"
@@ -94,18 +101,18 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                     <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                     <div className="location-address">
                       <p className="paragraph is-medium">
-                        À 4 min de la Gare LGV Al Boraq
+                        {t("À 4 min de la Gare LGV Al Boraq", "على بعد 4 دقائق من محطة البراق")}
                       </p>
                       <p className="paragraph is-medium">
-                        Parking facile devant la clinique
+                        {t("Parking facile devant la clinique", "موقف سيارات أمام العيادة")}
                       </p>
                     </div>
                     <div className="location-opening">
                       <p className="paragraph is-small">
-                        Urgence dentaire Kénitra jour même
+                        {t("Urgence dentaire Kénitra jour même", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
                       </p>
                       <p className="paragraph is-small">
-                        WhatsApp : {CLINIC_INFO.whatsappDisplay}
+                        {t("WhatsApp :", "واتساب:")} <bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
                       </p>
                     </div>
                   </Link>
@@ -126,12 +133,12 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
             <div role="list" className="locations-list w-dyn-items">
               <div role="listitem" className="location-item w-dyn-item">
                 <Link
-                  href="/contact-acces-kenitra"
+                  href={ar ? getArabicPath("/contact-acces-kenitra") : "/contact-acces-kenitra"}
                   className="location-link-block w-inline-block"
                 >
                   <div className="location-title">
                     <h2 className="heading is-small">
-                      Mimosa — Clinique à Kénitra
+                      {t("Mimosa — Clinique à Kénitra", "ميموزا سمايل — عيادة الأسنان بالقنيطرة")}
                     </h2>
                     <img
                       loading="lazy"
@@ -143,30 +150,30 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                   <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                   <div className="location-address">
                     <p className="paragraph is-medium">
-                      {CLINIC_INFO.address.full}
+                      {clinic.address.full}
                     </p>
                     <p className="paragraph is-medium">
-                      Tél : {CLINIC_INFO.phoneDisplay}
+                      {t("Tél :", "الهاتف:")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>
                     </p>
                   </div>
                   <div className="location-opening">
                     <p className="paragraph is-small">
-                      {CLINIC_INFO.hours.weekdays}
+                      {clinic.hours.weekdays}
                     </p>
                     <p className="paragraph is-small">
-                      {CLINIC_INFO.hours.saturday}
+                      {clinic.hours.saturday}
                     </p>
                   </div>
                 </Link>
               </div>
               <div role="listitem" className="location-item w-dyn-item">
                 <Link
-                  href="/urgence-dentaire-kenitra"
+                  href={ar ? getArabicPath("/urgence-dentaire-kenitra") : "/urgence-dentaire-kenitra"}
                   className="location-link-block w-inline-block"
                 >
                   <div className="location-title">
                     <h2 className="heading is-small">
-                      Accès Gare LGV &amp; Urgences
+                      {t("Accès Gare LGV & Urgences", "الوصول من محطة البراق وطوارئ الأسنان")}
                     </h2>
                     <img
                       loading="lazy"
@@ -178,18 +185,18 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
                   <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                   <div className="location-address">
                     <p className="paragraph is-medium">
-                      À 4 min de la Gare LGV Kénitra
+                      {t("À 4 min de la Gare LGV Kénitra", "على بعد 4 دقائق من محطة البراق بالقنيطرة")}
                     </p>
                     <p className="paragraph is-medium">
-                      Parking facile · WhatsApp {CLINIC_INFO.whatsappDisplay}
+                      {t("Parking facile · WhatsApp", "موقف سيارات متاح · واتساب")} <bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
                     </p>
                   </div>
                   <div className="location-opening">
                     <p className="paragraph is-small">
-                      Urgence dentaire Kénitra jour même
+                      {t("Urgence dentaire Kénitra jour même", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
                     </p>
                     <p className="paragraph is-small">
-                      Devis dentaire écrit avant chaque soin
+                      {t("Devis dentaire écrit avant chaque soin", "عرض سعر مكتوب قبل كل علاج")}
                     </p>
                   </div>
                 </Link>
@@ -203,7 +210,7 @@ export function LocationSection({ variant = "home" }: LocationSectionProps) {
             <img
               src="/assets/mimosa-clinic-reception.jpg"
               loading="lazy"
-              alt="Intérieur architectural et réception lumineuse de la clinique Mimosa Smile Dentiste à Kénitra"
+              alt={t("Intérieur architectural et réception lumineuse de la clinique Mimosa Smile Dentiste à Kénitra", "فضاء الاستقبال بعيادة ميموزا سمايل لطب الأسنان بالقنيطرة")}
               className="parallax-image"
             />
           </div>

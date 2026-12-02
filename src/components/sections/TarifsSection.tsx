@@ -1,7 +1,10 @@
 "use client";
 
+import type { SiteLanguage } from "@/data/locales";
+
 import { useState } from "react";
 import Link from "next/link";
+import { getArabicPath } from "@/data/locales";
 import { CtaButton } from "@/components/ui/CtaButton";
 
 const TREATMENT_CARDS = [
@@ -63,6 +66,65 @@ const TREATMENT_CARDS = [
   },
 ];
 
+const TREATMENT_CARDS_AR = [
+  {
+    tag: "الطوارئ بعد الاتصال",
+    title: "طوارئ الأسنان بالقنيطرة",
+    description:
+      "اتصل إذا كنت تعاني من ألم شديد في الأسنان أو خراج أو كسر في السن للاستفسار عن المواعيد المتاحة وتكلفة الاستشارة.",
+    image: "/assets/caliora/69e0c6cccc3d18982bbe1100_dentique-15.avif",
+    alt: "استشارة طوارئ الأسنان بالقنيطرة",
+    href: "/urgence-dentaire-kenitra",
+    metrics: [
+      { label: "الموعد", value: "بعد الاتصال" },
+      { label: "الراحة", value: "تخدير مناسب" },
+      { label: "التكلفة", value: "تؤكدها العيادة" },
+    ],
+  },
+  {
+    tag: "زراعة بتخطيط ثلاثي الأبعاد",
+    title: "زراعة الأسنان وتيجان الزيركون",
+    description:
+      "خطة علاج مكتوبة تبيّن التصوير المقطعي ثلاثي الأبعاد، وزرعة التيتانيوم المطابقة لمعايير CE، وتاج الزيركون الثابت.",
+    image: "/assets/mimosa-soin-detartrage.jpg",
+    alt: "زراعة الأسنان وتاج الزيركون بالقنيطرة",
+    href: "/soins/implantologie-3d-kenitra",
+    metrics: [
+      { label: "التصوير", value: "تصوير مقطعي ثلاثي الأبعاد" },
+      { label: "الزرعة", value: "تيتانيوم بمعيار CE" },
+      { label: "الدفع", value: "على دفعات" },
+    ],
+  },
+  {
+    tag: "ابتسامة بقشور E-max",
+    title: "قشور الأسنان والتبييض",
+    description:
+      "معاينة بنموذج تجريبي في الفم وعرض سعر مفصل قبل تثبيت قشور E-max أو التبييض الطبي.",
+    image: "/assets/mimosa-soin-facettes.jpg",
+    alt: "قشور الأسنان E-max بالقنيطرة",
+    href: "/soins/facettes-esthetique-kenitra",
+    metrics: [
+      { label: "الخزف", value: "قشور E-max رقيقة" },
+      { label: "المعاينة", value: "نموذج تجريبي" },
+      { label: "الزيارات", value: "جلستان إلى ثلاث" },
+    ],
+  },
+  {
+    tag: "تقويم ثلاثي الأبعاد",
+    title: "قوالب التقويم الشفاف",
+    description:
+      "قوالب شفافة قابلة للإزالة ومتابعة لتقويم الأسنان اعتماداً على بصمة رقمية ضوئية من دون عجينة.",
+    image: "/assets/mimosa-spec-orthodontie.jpg",
+    alt: "أجهزة تقويم الأسنان الشفافة بالقنيطرة",
+    href: "/soins/orthodontie-aligneurs-kenitra",
+    metrics: [
+      { label: "البصمة", value: "ضوئية ثلاثية الأبعاد" },
+      { label: "المرضى", value: "البالغون والمراهقون" },
+      { label: "الدفع", value: "نصف سنوي" },
+    ],
+  },
+];
+
 type FeeCategory = "tous" | "bilan" | "prothese" | "esthetique" | "orthodontie";
 
 const FEE_FILTERS: { id: FeeCategory; label: string }[] = [
@@ -71,6 +133,14 @@ const FEE_FILTERS: { id: FeeCategory; label: string }[] = [
   { id: "prothese", label: "Implants & Zircone" },
   { id: "esthetique", label: "Facettes & Éclat" },
   { id: "orthodontie", label: "Aligneurs 3D" },
+];
+
+const FEE_FILTERS_AR: { id: FeeCategory; label: string }[] = [
+  { id: "tous", label: "جميع العلاجات" },
+  { id: "bilan", label: "الفحص وإزالة الجير" },
+  { id: "prothese", label: "الزراعة والزيركون" },
+  { id: "esthetique", label: "القشور والتبييض" },
+  { id: "orthodontie", label: "التقويم الشفاف" },
 ];
 
 const FEE_ROWS: {
@@ -129,13 +199,70 @@ const FEE_ROWS: {
   },
 ];
 
-export function TarifsTreatmentsGridSection() {
+const FEE_ROWS_AR: {
+  category: Exclude<FeeCategory, "tous">;
+  act: string;
+  protocol: string;
+  modality: string;
+}[] = [
+  {
+    category: "bilan",
+    act: "الاستشارة وفحص الأسنان",
+    protocol:
+      "فحص الأسنان واللثة. قد يطلب الطبيب صورة بالأشعة بعد الفحص.",
+    modality: "اسأل عن تكلفة الفحص وعما إذا كانت الأشعة مشمولة عند الحاجة إليها.",
+  },
+  {
+    category: "bilan",
+    act: "إزالة الجير وعلاج اللثة",
+    protocol:
+      "إزالة الجير وتلميع الأسنان بحسب حالة الأسنان واللثة.",
+    modality: "يعتمد السعر على العلاج اللازم وعدد الجلسات المحتملة.",
+  },
+  {
+    category: "bilan",
+    act: "استشارة طارئة",
+    protocol: "فحص المشكلة وتصوير بالأشعة إذا اقتضت الحالة.",
+    modality: "تأكد من سعر الاستشارة عبر الهاتف. تُحسب تكلفة أي علاجات إضافية بشكل منفصل.",
+  },
+  {
+    category: "prothese",
+    act: "زرعة تيتانيوم وتاج زيركون",
+    protocol:
+      "تخطيط بالتصوير المقطعي ثلاثي الأبعاد وتركيب زرعة تيتانيوم بمعيار CE وتاج زيركون دائم.",
+    modality: "يفصل عرض السعر بين الفحص ووضع الزرعة وتركيب التاج. استفسر عما تشمله كل مرحلة.",
+  },
+  {
+    category: "prothese",
+    act: "تاج زيركون أو حشوة خزفية مصنّعة",
+    protocol:
+      "بصمة ضوئية ثلاثية الأبعاد من دون عجينة وتركيبة خزفية مصنّعة على المقاس.",
+    modality: "تختلف التكلفة وفق نوع الترميم والمواد المستعملة وعدد الأسنان.",
+  },
+  {
+    category: "esthetique",
+    act: "قشور الأسنان E-max",
+    protocol:
+      "تقييم تجميلي وتجربة نموذج في الفم قبل تثبيت قشور E-max الرقيقة.",
+    modality: "عرض سعر حسب عدد الأسنان التي يشملها العلاج.",
+  },
+  {
+    category: "orthodontie",
+    act: "تقويم الأسنان الشفاف",
+    protocol:
+      "مسح ضوئي ثلاثي الأبعاد وسلسلة من القوالب الشفافة ومراجعات دورية.",
+    modality: "تعتمد التكلفة على خطة العلاج والمتابعة. اسأل إن كانت المراجعات ومثبّت التقويم مشمولة.",
+  },
+];
+
+export function TarifsTreatmentsGridSection({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   return (
     <section id="treatments" className="section dark-base">
       <div className="container">
         <div className="treatments-grid-wrap w-dyn-list">
           <div role="list" className="treatments-grid-list is-fullview w-dyn-items">
-            {TREATMENT_CARDS.map((card) => (
+            {(language === "ar-MA" ? TREATMENT_CARDS_AR : TREATMENT_CARDS).map((card) => (
               <div
                 key={card.title}
                 role="listitem"
@@ -169,8 +296,8 @@ export function TarifsTreatmentsGridSection() {
                     </div>
                     <div className="treatment-card-action">
                       <CtaButton
-                        label="Voir le soin"
-                        href={card.href}
+                        label={t("Voir le soin", "تفاصيل العلاج")}
+                        href={language === "ar-MA" ? getArabicPath(card.href) : card.href}
                         variant="secondary"
                       />
                     </div>
@@ -194,13 +321,15 @@ export function TarifsTreatmentsGridSection() {
   );
 }
 
-export function TarifsTableSection() {
+export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   const [activeCategory, setActiveCategory] = useState<FeeCategory>("tous");
 
+  const rows = language === "ar-MA" ? FEE_ROWS_AR : FEE_ROWS;
   const visibleRows =
     activeCategory === "tous"
-      ? FEE_ROWS
-      : FEE_ROWS.filter((r) => r.category === activeCategory);
+      ? rows
+      : rows.filter((r) => r.category === activeCategory);
 
   return (
     <section className="section" id="tableau-honoraires">
@@ -208,17 +337,14 @@ export function TarifsTableSection() {
         <div className="primary-content-block">
           <div className="primary-content-title">
             <h2 className="heading is-medium">
-              Ce qui détermine le prix des soins
+              {t("Ce qui détermine le prix des soins", "ما الذي يحدد تكلفة علاج الأسنان؟")}
             </h2>
           </div>
           <p
             className="paragraph is-large"
             style={{ marginTop: "0.75rem", marginBottom: "2rem" }}
           >
-            Le cabinet confirme le tarif de consultation sur demande. Pour les
-            soins proposés après le bilan, le devis écrit précise les actes et
-            ce qu’ils comprennent. Demandez les justificatifs nécessaires à
-            votre dossier et vérifiez les conditions auprès de votre organisme.
+            {t("Le cabinet confirme le tarif de consultation sur demande. Pour les soins proposés après le bilan, le devis écrit précise les actes et ce qu’ils comprennent. Demandez les justificatifs nécessaires à votre dossier et vérifiez les conditions auprès de votre organisme.", "تؤكد العيادة سعر الاستشارة عند الطلب. بعد الفحص، يبيّن عرض السعر المكتوب العلاج المقترح وما يشمله. اطلب الوثائق اللازمة لملفك وتحقق من شروط التعويض لدى جهة التغطية الصحية.")}
           </p>
         </div>
 
@@ -226,9 +352,9 @@ export function TarifsTableSection() {
           <div
             className="caliora-fee-pills"
             role="group"
-            aria-label="Filtrer par catégorie de soin"
+            aria-label={t("Filtrer par catégorie de soin", "تصفية حسب نوع العلاج")}
           >
-            {FEE_FILTERS.map((f) => {
+            {(language === "ar-MA" ? FEE_FILTERS_AR : FEE_FILTERS).map((f) => {
               const active = activeCategory === f.id;
               return (
                 <button
@@ -245,7 +371,7 @@ export function TarifsTableSection() {
           </div>
           <span id="feeFilterStatus" className="label-text" aria-live="polite">
             {visibleRows.length}{" "}
-            {visibleRows.length > 1 ? "actes affichés" : "acte affiché"}
+            {language === "ar-MA" ? "نتائج" : visibleRows.length > 1 ? "actes affichés" : "acte affiché"}
           </span>
         </div>
 
@@ -253,9 +379,9 @@ export function TarifsTableSection() {
           <table className="caliora-fee-table">
             <thead>
               <tr>
-                <th>Acte ou Spécialité</th>
-                <th>Ce que le soin peut comprendre</th>
-                <th>Ce qui fait varier le devis</th>
+                <th>{t("Acte ou Spécialité", "العلاج أو التخصص")}</th>
+                <th>{t("Ce que le soin peut comprendre", "ما يمكن أن يشمله العلاج")}</th>
+                <th>{t("Ce qui fait varier le devis", "ما الذي يؤثر في عرض السعر؟")}</th>
               </tr>
             </thead>
             <tbody>
@@ -272,12 +398,12 @@ export function TarifsTableSection() {
           </table>
         </div>
         <p className="paragraph" style={{ marginTop: "1.5rem" }}>
-          <Link href="/soins/protheses-dentaires-kenitra" style={{ textDecoration: "underline" }}>
-            Comparer les options de prothèse dentaire
+          <Link href={language === "ar-MA" ? getArabicPath("/soins/protheses-dentaires-kenitra") : "/soins/protheses-dentaires-kenitra"} style={{ textDecoration: "underline" }}>
+            {t("Comparer les options de prothèse dentaire", "مقارنة خيارات تركيبات الأسنان")}
           </Link>
           {" · "}
-          <Link href="/contact-acces-kenitra" style={{ textDecoration: "underline" }}>
-            Demander le tarif d’une consultation
+          <Link href={language === "ar-MA" ? getArabicPath("/contact-acces-kenitra") : "/contact-acces-kenitra"} style={{ textDecoration: "underline" }}>
+            {t("Demander le tarif d’une consultation", "الاستفسار عن سعر الاستشارة")}
           </Link>
         </p>
       </div>

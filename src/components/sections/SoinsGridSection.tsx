@@ -1,13 +1,17 @@
 import Link from "next/link";
 import { SOINS_DATA } from "@/data/soins";
+import { SOINS_DATA_AR } from "@/data/soins-ar";
+import type { SiteLanguage } from "@/data/locales";
 import { SoinCard } from "@/components/ui/SoinCard";
 
-export function SoinsGridSection() {
+export function SoinsGridSection({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const items = language === "ar-MA" ? SOINS_DATA_AR : SOINS_DATA;
+
   return (
     <section id="explore" className="section no-paddings">
       <div className="condition-wrap w-dyn-list">
         <div role="list" className="condition-listing w-dyn-items">
-          {SOINS_DATA.filter((soin) => soin.slug !== "protheses-dentaires-kenitra").map((soin) => (
+          {items.filter((soin) => soin.slug !== "protheses-dentaires-kenitra").map((soin) => (
             <SoinCard key={soin.slug} soin={soin} />
           ))}
         </div>
@@ -16,10 +20,10 @@ export function SoinsGridSection() {
   );
 }
 
-export function SoinsCompactSection({ excludeSlug }: { excludeSlug?: string } = {}) {
-  const items = excludeSlug
-    ? SOINS_DATA.filter((s) => s.slug !== excludeSlug)
-    : SOINS_DATA;
+export function SoinsCompactSection({ excludeSlug, language = "fr-MA" }: { excludeSlug?: string; language?: SiteLanguage } = {}) {
+  const arabic = language === "ar-MA";
+
+  const items = (arabic ? SOINS_DATA_AR : SOINS_DATA).filter((soin) => soin.slug !== excludeSlug);
 
   return (
     <section className="section dark-subtle">
@@ -27,9 +31,9 @@ export function SoinsCompactSection({ excludeSlug }: { excludeSlug?: string } = 
         <div className="primary-content-block w-variant-adbe5150-d616-cdde-dc48-8577423528b3">
           <div className="primary-content-title">
             <h2 className="heading is-large">
-              {excludeSlug
-                ? "Nos autres pôles d’expertise à Kénitra"
-                : "Nos pôles d’expertise à Kénitra"}
+              {arabic
+                ? excludeSlug ? "خدماتنا الأخرى لطب الأسنان بالقنيطرة" : "خدماتنا لطب الأسنان بالقنيطرة"
+                : excludeSlug ? "Nos autres pôles d’expertise à Kénitra" : "Nos pôles d’expertise à Kénitra"}
             </h2>
           </div>
           <div className="spacing"></div>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ARTICLES_DATA, type ArticleData } from "@/data/articles";
+import { ARTICLES_DATA_AR } from "@/data/articles-ar";
 import { CLINIC_INFO } from "@/data/clinic-info";
+import { getLocalizedPath, getLocalizedWhatsapp, type SiteLanguage } from "@/data/locales";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
@@ -11,10 +13,53 @@ import { ArticleSidebarForm } from "@/components/ui/ArticleSidebarForm";
 import { ReadingProgressBar } from "@/components/ui/ReadingProgressBar";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
-function formatFrenchMonthYear(isoDate: string): string {
+const articleLabels = {
+  "fr-MA": {
+    home: "Accueil",
+    blog: "Blog & Conseils",
+    authorSubtitle: "Dr. Oubaidi · Chirurgien-dentiste",
+    clinicSubtitle: "Mimosa Smile · Guide patient",
+    imageCaption: "Illustration · Mimosa Smile, Kénitra",
+    faq: "Questions fréquentes",
+    prepare: "Préparer votre consultation",
+    sources: "Sources médicales",
+    information: "Informations pratiques",
+    treatment: "Soin associé au cabinet",
+    author: "Le Dr Oubaidi",
+    role: "Chirurgien-Dentiste · Mimosa Smile Kénitra",
+    about: "Prise en charge douce et précise au Quartier Mimosa à Kénitra : soins conservateurs, prothèse céramique, implantologie 3D et esthétique du sourire.",
+    whatsapp: "Contacter sur WhatsApp",
+    call: "Appeler le cabinet",
+    readAlso: "À lire aussi",
+    all: "Tous les articles",
+    read: "Lire l’article",
+  },
+  "ar-MA": {
+    home: "الرئيسية",
+    blog: "المقالات والنصائح",
+    authorSubtitle: "الدكتور العبيدي · طبيب أسنان",
+    clinicSubtitle: "ميموزا سمايل · دليل المريض",
+    imageCaption: "صورة توضيحية · ميموزا سمايل، القنيطرة",
+    faq: "أسئلة شائعة",
+    prepare: "الاستعداد للاستشارة",
+    sources: "المصادر الطبية",
+    information: "معلومات عملية",
+    treatment: "العلاج المرتبط بالمقال",
+    author: "الدكتور يونس العبيدي",
+    role: "طبيب أسنان · ميموزا سمايل بالقنيطرة",
+    about: "عناية دقيقة ولطيفة في حي ميموزا بالقنيطرة، تشمل العلاجات المحافظة على الأسنان، والتركيبات الخزفية، والزراعة الموجهة ثلاثية الأبعاد، وتجميل الابتسامة.",
+    whatsapp: "تواصل عبر واتساب",
+    call: "اتصل بالعيادة",
+    readAlso: "اقرأ أيضًا",
+    all: "جميع المقالات",
+    read: "اقرأ المقال",
+  },
+} as const;
+
+function formatMonthYear(isoDate: string, language: SiteLanguage): string {
   const date = new Date(isoDate);
   if (Number.isNaN(date.getTime())) return isoDate;
-  return new Intl.DateTimeFormat("fr-MA", {
+  return new Intl.DateTimeFormat(language, {
     month: "long",
     year: "numeric",
   }).format(date);
@@ -22,10 +67,14 @@ function formatFrenchMonthYear(isoDate: string): string {
 
 interface ArticleTemplateProps {
   article: ArticleData;
+  language?: SiteLanguage;
 }
 
-export function ArticleTemplate({ article }: ArticleTemplateProps) {
-  const relatedArticles = ARTICLES_DATA.filter(
+export function ArticleTemplate({ article, language = "fr-MA" }: ArticleTemplateProps) {
+  const copy = articleLabels[language];
+  const localize = (path: string) => getLocalizedPath(path, language);
+  const pathname = localize(`/blog/${article.slug}`);
+  const relatedArticles = (language === "ar-MA" ? ARTICLES_DATA_AR : ARTICLES_DATA).filter(
     (item) => item.slug !== article.slug
   )
     .sort((first, second) => {
@@ -34,7 +83,8 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
       return secondSameCategory - firstSameCategory || second.publishedAt.localeCompare(first.publishedAt);
     })
     .slice(0, 3);
-  const authorHref = article.byClinic ? "/contact-acces-kenitra" : "/contact-acces-kenitra#dr-oubaidi";
+  const doctorHref = localize("/contact-acces-kenitra#dr-oubaidi");
+  const authorHref = article.byClinic ? localize("/contact-acces-kenitra") : doctorHref;
 
   return (
     <div className="page-wrapper">
@@ -48,9 +98,10 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
           <div className="container mimosa-blog-container">
             <div className="mimosa-blog-breadcrumb">
               <Breadcrumb
+                language={language}
                 items={[
-                  { label: "Accueil", href: "/" },
-                  { label: "Blog & Conseils", href: "/blog" },
+                  { label: copy.home, href: localize("/") },
+                  { label: copy.blog, href: localize("/blog") },
                   { label: article.title },
                 ]}
               />
@@ -70,7 +121,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     className="label-text"
                     style={{ textTransform: "capitalize" }}
                   >
-                    {formatFrenchMonthYear(article.updatedAt)}
+                    {formatMonthYear(article.updatedAt, language)}
                   </span>
                   <span aria-hidden="true">·</span>
                   <span className="label-text">{article.readingTime}</span>
@@ -93,7 +144,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                       {article.byClinic ? "MS" : "DO"}
                     </span>
                     <span className="mimosa-blog-author-name">
-                      {article.byClinic ? "Mimosa Smile · Guide patient" : "Dr. Oubaidi · Chirurgien-dentiste"}
+                      {article.byClinic ? copy.clinicSubtitle : copy.authorSubtitle}
                     </span>
                   </Link>
 
@@ -159,7 +210,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                               loading="lazy"
                             />
                             <figcaption>
-                              Illustration · Mimosa Smile, Kénitra
+                              {copy.imageCaption}
                             </figcaption>
                           </figure>
                         )}
@@ -167,7 +218,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     ))}
                     {article.faq && (
                       <>
-                        <h2>Questions fréquentes</h2>
+                        <h2>{copy.faq}</h2>
                         {article.faq.map((item) => (
                           <div key={item.question}>
                             <h3>{item.question}</h3>
@@ -178,7 +229,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     )}
                     {article.relatedLinks && (
                       <>
-                        <h2>Préparer votre consultation</h2>
+                        <h2>{copy.prepare}</h2>
                         <ul>
                           {article.relatedLinks.map((link) => (
                             <li key={link.href}>
@@ -190,7 +241,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     )}
                     {article.sources && (
                       <>
-                        <h2>Sources médicales</h2>
+                        <h2>{copy.sources}</h2>
                         <ul>
                           {article.sources.map((source) => (
                             <li key={source.href}>
@@ -207,7 +258,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                 <ScrollReveal delayMs={40}>
                   <div className="mimosa-related-soin-banner">
                     <div className="mimosa-related-soin-text">
-                      <span className="label-text">{article.byClinic ? "Informations pratiques" : "Soin associé au cabinet"}</span>
+                      <span className="label-text">{article.byClinic ? copy.information : copy.treatment}</span>
                       <h3 className="heading is-xsmall" style={{ margin: "0.25rem 0 0.35rem" }}>
                         {article.relatedSoin.title}
                       </h3>
@@ -232,23 +283,21 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     </div>
                     <div className="mimosa-author-card-body">
                       <h2 className="heading is-small" style={{ margin: 0 }}>
-                        <Link href="/contact-acces-kenitra#dr-oubaidi" style={{ color: "inherit" }}>Le Dr Oubaidi</Link>
+                        <Link href={doctorHref} style={{ color: "inherit" }}>{copy.author}</Link>
                       </h2>
                       <div className="mimosa-author-card-role">
-                        Chirurgien-Dentiste · Mimosa Smile Kénitra
+                        {copy.role}
                       </div>
                       <p className="paragraph" style={{ margin: "0.65rem 0 0" }}>
-                        Prise en charge douce et précise au Quartier Mimosa à
-                        Kénitra : soins conservateurs, prothèse céramique,
-                        implantologie 3D et esthétique du sourire.
+                        {copy.about}
                       </p>
                       <div className="mimosa-author-card-actions">
                         <a
-                          href={CLINIC_INFO.whatsappHref}
+                          href={getLocalizedWhatsapp(language)}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="mimosa-author-icon-btn"
-                          aria-label="Contacter sur WhatsApp"
+                          aria-label={copy.whatsapp}
                         >
                           <svg
                             width="18"
@@ -267,7 +316,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                         <a
                           href={CLINIC_INFO.phoneHref}
                           className="mimosa-author-icon-btn"
-                          aria-label="Appeler le cabinet"
+                          aria-label={copy.call}
                         >
                           <svg
                             width="18"
@@ -292,7 +341,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
               {/* Barre latérale droite sticky : carte consultation rapide */}
               <aside className="mimosa-blog-sidebar">
                 <div className="mimosa-blog-sidebar-sticky">
-                  <ArticleSidebarForm articleTitle={article.title} />
+                  <ArticleSidebarForm articleTitle={article.title} language={language} />
                 </div>
               </aside>
             </div>
@@ -305,16 +354,16 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
             <div className="container">
               <div className="mimosa-latest-header">
                 <h2 className="heading is-medium" style={{ margin: 0 }}>
-                  À lire aussi
+                  {copy.readAlso}
                 </h2>
-                <CtaButton label="Tous les articles" href="/blog" />
+                <CtaButton label={copy.all} href={localize("/blog")} />
               </div>
 
               <div className="mimosa-latest-grid">
                 {relatedArticles.map((item, idx) => (
                   <ScrollReveal key={item.slug} delayMs={idx * 70}>
                     <Link
-                      href={`/blog/${item.slug}`}
+                      href={localize(`/blog/${item.slug}`)}
                       className="mimosa-latest-card"
                     >
                       <div className="mimosa-latest-thumb-wrap">
@@ -338,10 +387,10 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                             className="label-text"
                             style={{ textTransform: "capitalize" }}
                           >
-                            {formatFrenchMonthYear(item.updatedAt)}
+                            {formatMonthYear(item.updatedAt, language)}
                           </span>
                           <span className="mimosa-read-more">
-                            <span>Lire l’article</span>
+                            <span>{copy.read}</span>
                             <span
                               className="mimosa-read-more-line"
                               aria-hidden="true"
@@ -357,9 +406,9 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
           </section>
         )}
 
-        <Footer />
+        <Footer language={language} pathname={pathname} />
       </main>
-      <FloatingCTA />
+      <FloatingCTA language={language} />
     </div>
   );
 }

@@ -2,12 +2,52 @@
 
 import { useState } from "react";
 import { CLINIC_INFO } from "@/data/clinic-info";
+import type { SiteLanguage } from "@/data/locales";
+
+const labels = {
+  "fr-MA": {
+    heading: "Demander un avis clinique",
+    intro: "Une question suite à cet article ? Écrivez directement au cabinet du Dr. Oubaidi à Kénitra.",
+    name: "Nom complet",
+    phone: "Téléphone",
+    phoneExample: "Téléphone (ex. 06 61 ...)",
+    need: "Soin souhaité",
+    needExample: "Ex. Couronne zircone, bilan...",
+    send: "Contacter sur WhatsApp",
+    call: "Ou appeler :",
+    reassurance: "Réponse le jour même · Quartier Mimosa, Kénitra",
+    greeting: "Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),",
+    subject: (title: string) => `Suite à votre article « ${title} », je souhaite un rendez-vous :`,
+    defaultName: "Patient",
+    nameField: "Nom",
+    needField: "Besoin",
+  },
+  "ar-MA": {
+    heading: "اطلب رأي طبيب الأسنان",
+    intro: "هل لديك سؤال بعد قراءة المقال؟ راسل عيادة الدكتور العبيدي بالقنيطرة مباشرة.",
+    name: "الاسم الكامل",
+    phone: "الهاتف",
+    phoneExample: "رقم الهاتف",
+    need: "العلاج المطلوب",
+    needExample: "مثلاً: تاج زيركون أو فحص",
+    send: "تواصل عبر واتساب",
+    call: "أو اتصل على",
+    reassurance: "التواصل خلال أوقات العمل · حي ميموزا، القنيطرة",
+    greeting: "مرحبًا بعيادة ميموزا سمايل (الدكتور العبيدي، القنيطرة)،",
+    subject: (title: string) => `بعد قراءتي لمقالكم «${title}»، أود حجز موعد:`,
+    defaultName: "مريض",
+    nameField: "الاسم",
+    needField: "الطلب",
+  },
+} as const;
 
 interface ArticleSidebarFormProps {
   articleTitle: string;
+  language?: SiteLanguage;
 }
 
-export function ArticleSidebarForm({ articleTitle }: ArticleSidebarFormProps) {
+export function ArticleSidebarForm({ articleTitle, language = "fr-MA" }: ArticleSidebarFormProps) {
+  const copy = labels[language];
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [need, setNeed] = useState("");
@@ -15,12 +55,12 @@ export function ArticleSidebarForm({ articleTitle }: ArticleSidebarFormProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const lines = [
-      "Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),",
-      `Suite à votre article « ${articleTitle} », je souhaite un rendez-vous :`,
-      `- Nom : ${name.trim() || "Patient"}`,
+      copy.greeting,
+      copy.subject(articleTitle),
+      `- ${copy.nameField} : ${name.trim() || copy.defaultName}`,
     ];
-    if (phone.trim()) lines.push(`- Téléphone : ${phone.trim()}`);
-    if (need.trim()) lines.push(`- Besoin : ${need.trim()}`);
+    if (phone.trim()) lines.push(`- ${copy.phone} : ${phone.trim()}`);
+    if (need.trim()) lines.push(`- ${copy.needField} : ${need.trim()}`);
 
     const url = `https://wa.me/${CLINIC_INFO.whatsappNumber}?text=${encodeURIComponent(
       lines.join("\n")
@@ -46,19 +86,18 @@ export function ArticleSidebarForm({ articleTitle }: ArticleSidebarFormProps) {
       </div>
 
       <h2 className="heading is-small" style={{ margin: 0 }}>
-        Demander un avis clinique
+        {copy.heading}
       </h2>
       <p className="paragraph mimosa-sidebar-sub">
-        Une question suite à cet article ? Écrivez directement au cabinet du Dr.
-        Oubaidi à Kénitra.
+        {copy.intro}
       </p>
 
       <form onSubmit={handleSubmit} className="mimosa-sidebar-form">
         <input
           type="text"
           className="mimosa-sidebar-input"
-          placeholder="Nom complet"
-          aria-label="Nom complet"
+          placeholder={copy.name}
+          aria-label={copy.name}
           value={name}
           onChange={(e) => setName(e.target.value)}
           required
@@ -66,27 +105,28 @@ export function ArticleSidebarForm({ articleTitle }: ArticleSidebarFormProps) {
         <input
           type="tel"
           className="mimosa-sidebar-input"
-          placeholder="Téléphone (ex. 06 61 ...)"
-          aria-label="Téléphone"
+          placeholder={copy.phoneExample}
+          aria-label={copy.phone}
+          dir="ltr"
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
         />
         <input
           type="text"
           className="mimosa-sidebar-input"
-          placeholder="Ex. Couronne zircone, bilan..."
-          aria-label="Soin souhaité"
+          placeholder={copy.needExample}
+          aria-label={copy.need}
           value={need}
           onChange={(e) => setNeed(e.target.value)}
         />
         <button type="submit" className="mimosa-sidebar-submit">
-          Contacter sur WhatsApp
+          {copy.send}
         </button>
         <a href={CLINIC_INFO.phoneHref} className="mimosa-sidebar-call-link">
-          Ou appeler : {CLINIC_INFO.phoneDisplay}
+          {copy.call} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>
         </a>
         <div className="mimosa-sidebar-reassurance">
-          Réponse le jour même · Quartier Mimosa, Kénitra
+          {copy.reassurance}
         </div>
       </form>
     </div>

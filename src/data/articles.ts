@@ -3,7 +3,12 @@ export type ArticleCategory =
   | "Prévention & Hygiène"
   | "Esthétique dentaire"
   | "Orthodontie"
-  | "Urgences & Douleurs";
+  | "Urgences & Douleurs"
+  | "تركيبات وزراعة الأسنان"
+  | "الوقاية ونظافة الفم"
+  | "تجميل الأسنان"
+  | "تقويم الأسنان"
+  | "الطوارئ وآلام الأسنان";
 
 export interface ArticleSection {
   h2: string;

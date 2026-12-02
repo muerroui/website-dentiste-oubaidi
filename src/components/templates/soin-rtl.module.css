@@ -1,0 +1,12 @@
+.rtl :global(.sidebar-detail) {
+  text-align: end;
+}
+
+.rtl :global(.sidebar-detail .sibebar-label) {
+  text-align: start;
+}
+
+.rtl :global(.w-richtext ul) {
+  padding-inline-start: 1.5rem;
+  padding-inline-end: 0;
+}

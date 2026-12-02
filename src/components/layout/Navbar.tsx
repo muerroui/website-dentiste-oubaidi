@@ -4,11 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { CLINIC_INFO } from "@/data/clinic-info";
-import { getArabicPath } from "@/data/locales";
+import { getArabicPath, getFrenchPath, getLocalizedWhatsapp, isArabicPath } from "@/data/locales";
 import {
   NAV_PAGES,
+  NAV_PAGES_AR,
   NAV_QUICK_ACTIONS,
   NAV_SOINS,
+  NAV_SOINS_AR,
 } from "@/data/navigation";
 
 interface NavbarProps {
@@ -17,6 +19,11 @@ interface NavbarProps {
 
 export function Navbar({ variant = "dark-hero" }: NavbarProps) {
   const pathname = usePathname();
+  const ar = isArabicPath(pathname);
+  const t = (fr: string, arabic: string) => ar ? arabic : fr;
+  const localize = (path: string) => ar ? getArabicPath(path) : path;
+  const pages = NAV_PAGES.map((item, index) => ({ href: localize(item.href), label: t(item.label, NAV_PAGES_AR[index]) }));
+  const soins = NAV_SOINS.map((item, index) => ({ ...(ar ? { ...item, ...NAV_SOINS_AR[index] } : item), href: localize(item.href) }));
   const [openMega, setOpenMega] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -45,16 +52,16 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
 
   return (
     <nav className={`nav${isLightHero ? " is-light-hero" : ""}`}>
-      <Link href="/" className="logo-link w-inline-block">
+      <Link href={localize("/")} className="logo-link w-inline-block">
         <img
           src={logoSrc}
           loading="eager"
-          alt="Logo Mimosa Smile Kénitra"
+          alt={t("Logo Mimosa Smile Kénitra", "شعار ميموزا سمايل بالقنيطرة")}
           className="brand-logo-image"
         />
         <div className="logo-name">
-          <div className="brand-name-text">{CLINIC_INFO.brandName}</div>
-          <div className="brand-slogan">{CLINIC_INFO.shortSubtitle}</div>
+          <div className="brand-name-text">{t(CLINIC_INFO.brandName, "ميموزا سمايل")}</div>
+          <div className="brand-slogan">{t(CLINIC_INFO.shortSubtitle, "د. العبيدي · القنيطرة")}</div>
         </div>
       </Link>
 
@@ -75,7 +82,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
                 setOpenMega((prev) => (prev === "pages" ? null : "pages"))
               }
             >
-              <div className="nav-text">Pages</div>
+              <div className="nav-text">{t("Pages", "الصفحات")}</div>
               <div className="nav-icon-wrap">
                 <img
                   src="/assets/caliora/69e272697fdc6cdab5865880_angle-small-down.svg"
@@ -88,7 +95,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
             <div className="mega-menu-trigger">
               <div className="mega-menu-layout">
                 <div className="mega-menu-actions">
-                  {NAV_PAGES.map((item) => {
+                  {pages.map((item) => {
                     const isCurrent = pathname === item.href;
                     return (
                       <Link
@@ -128,11 +135,11 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
             onMouseLeave={() => setOpenMega(null)}
           >
             <Link
-              href="/soins/facettes-esthetique-kenitra"
+              href={localize("/soins/facettes-esthetique-kenitra")}
               className="nav-link w-inline-block"
               aria-expanded={openMega === "soins"}
             >
-              <div className="nav-text">Spécialités</div>
+              <div className="nav-text">{t("Spécialités", "التخصصات")}</div>
               <div className="nav-icon-wrap">
                 <img
                   src="/assets/caliora/69e272697fdc6cdab5865880_angle-small-down.svg"
@@ -145,7 +152,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
             <div className="mega-menu-trigger">
               <div className="mega-menu-layout w-dyn-list">
                 <div role="list" className="mega-menu-actions is-2nd w-dyn-items">
-                  {NAV_SOINS.map((soin) => {
+                  {soins.map((soin) => {
                     const isCurrent = pathname === soin.href;
                     return (
                       <div
@@ -210,7 +217,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
                 setOpenMega((prev) => (prev === "quick" ? null : "quick"))
               }
             >
-              <div className="nav-text">Technologies</div>
+              <div className="nav-text">{t("Technologies", "التقنيات")}</div>
               <div className="nav-icon-wrap">
                 <img
                   src="/assets/caliora/69e272697fdc6cdab5865880_angle-small-down.svg"
@@ -260,20 +267,20 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
 
       <div className="nav-actions">
         <Link
-          href={getArabicPath(pathname)}
+          href={ar ? getFrenchPath(pathname) : getArabicPath(pathname)}
           className="nav-language"
-          lang="ar"
-          hrefLang="ar-MA"
-          aria-label="Afficher le site en arabe"
+          lang={ar ? "fr" : "ar"}
+          hrefLang={ar ? "fr-MA" : "ar-MA"}
+          aria-label={t("Afficher le site en arabe", "عرض الموقع بالفرنسية")}
         >
-          العربية
+          {t("العربية", "Français")}
         </Link>
       {/* Burger Menu Button */}
       <div
         className="burger-menu"
         role="button"
         tabIndex={0}
-        aria-label={mobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+        aria-label={mobileMenuOpen ? t("Fermer le menu", "إغلاق القائمة") : t("Ouvrir le menu", "فتح القائمة")}
         aria-expanded={mobileMenuOpen}
         onClick={() => setMobileMenuOpen((prev) => !prev)}
         onKeyDown={(e) => {
@@ -287,7 +294,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
           <div className="burger-menu-line"></div>
           <div className="burger-menu-line"></div>
         </div>
-        <div className="nav-text">{mobileMenuOpen ? "Fermer" : "Menu"}</div>
+        <div className="nav-text">{mobileMenuOpen ? t("Fermer", "إغلاق") : t("Menu", "القائمة")}</div>
       </div>
       </div>
 
@@ -302,7 +309,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
               <img
                 src="/assets/caliora/69dfc37c79510df5326455e1_7366eecc3d0968f50b7264fd87e7f7b2_asterisk-dark-1.svg"
                 loading="lazy"
-                alt="Mimosa Smile"
+                alt={t("Mimosa Smile", "ميموزا سمايل")}
                 className="menu-visual-image"
               />
               <div className="menu-links-wrap">
@@ -310,39 +317,39 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
                 <div className="menu-2nd-links">
                   <div className="menu-2nd-wrap">
                     <div className="label-text with-margin">
-                      Contact &amp; RDV
+                      {t("Contact & RDV", "التواصل والمواعيد")}
                     </div>
                     <a href={CLINIC_INFO.phoneHref} className="menu-2nd-link">
-                      Tél : {CLINIC_INFO.phoneDisplay}
+                      {t("Tél : ", "الهاتف: ")}<bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>
                     </a>
                     <a
-                      href={CLINIC_INFO.whatsappHref}
+                      href={getLocalizedWhatsapp(ar ? "ar-MA" : "fr-MA")}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="menu-2nd-link"
                     >
-                      WhatsApp : {CLINIC_INFO.whatsappDisplay}
+                      {t("WhatsApp : ", "واتساب: ")}<bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
                     </a>
                   </div>
                   <div className="menu-2nd-wrap">
-                    <div className="label-text with-margin">Localisation</div>
+                    <div className="label-text with-margin">{t("Localisation", "العنوان")}</div>
                     <Link
-                      href="/contact-acces-kenitra"
+                      href={localize("/contact-acces-kenitra")}
                       className="menu-2nd-link"
                       onClick={() => setMobileMenuOpen(false)}
                     >
-                      {CLINIC_INFO.address.district} · {CLINIC_INFO.address.city}
+                      {ar ? "حي ميموزا · القنيطرة" : CLINIC_INFO.address.district + " · " + CLINIC_INFO.address.city}
                     </Link>
                     <p className="menu-meta-note">
-                      23 Av. Chakib Arslan · À 4 min Gare LGV
+                      {t("23 Av. Chakib Arslan · À 4 min Gare LGV", "23 شارع شكيب أرسلان · على بُعد 4 دقائق من محطة البراق")}
                     </p>
                   </div>
                 </div>
 
                 {/* Colonne 2 : Spécialités (4 soins) */}
                 <div className="menu-1st-links">
-                  <div className="label-text with-margin">Spécialités</div>
-                  {NAV_SOINS.map((soin) => {
+                  <div className="label-text with-margin">{t("Spécialités", "التخصصات")}</div>
+                  {soins.map((soin) => {
                     const isCurrent = pathname === soin.href;
                     return (
                       <Link
@@ -362,8 +369,8 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
 
                 {/* Colonne 3 : Pages principales (5 pages) */}
                 <div className="menu-1st-links">
-                  <div className="label-text with-margin">Navigation</div>
-                  {NAV_PAGES.map((item) => {
+                  <div className="label-text with-margin">{t("Navigation", "تصفّح الموقع")}</div>
+                  {pages.map((item) => {
                     const isCurrent = pathname === item.href;
                     return (
                       <Link
@@ -386,11 +393,11 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
             <div className="menu-3rd-links">
               <div className="menu-3rd-links-wrap">
                 <Link
-                  href="/contact-acces-kenitra"
+                  href={localize("/contact-acces-kenitra")}
                   className="menu-3rd-link"
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  Prendre rendez-vous ↗
+                  {t("Prendre rendez-vous ↗", "حجز موعد ↖")}
                 </Link>
               </div>
             </div>

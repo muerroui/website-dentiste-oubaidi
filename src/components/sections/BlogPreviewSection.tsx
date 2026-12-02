@@ -1,9 +1,13 @@
 import Link from "next/link";
 import { ARTICLES_DATA } from "@/data/articles";
+import { ARTICLES_DATA_AR } from "@/data/articles-ar";
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { ArticleCard } from "@/components/ui/ArticleCard";
 
-export function BlogPreviewSection() {
-  const [featured, ...others] = ARTICLES_DATA;
+export function BlogPreviewSection({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const ar = language === "ar-MA";
+  const t = (fr: string, arabic: string) => ar ? arabic : fr;
+  const [featured, ...others] = ar ? ARTICLES_DATA_AR : ARTICLES_DATA;
 
   return (
     <section className="section light-strong">
@@ -17,9 +21,9 @@ export function BlogPreviewSection() {
             gap: "1rem",
           }}
         >
-          <h2 className="heading">Articles &amp; conseils dentaires</h2>
-          <Link href="/blog" className="large-link-block w-inline-block">
-            <div className="large-link-text">Lire tous les guides</div>
+          <h2 className="heading">{t("Articles & conseils dentaires", "مقالات ونصائح حول صحة الأسنان")}</h2>
+          <Link href={getLocalizedPath("/blog", language)} className="large-link-block w-inline-block">
+            <div className="large-link-text">{t("Lire tous les guides", "اقرأ جميع الأدلة")}</div>
             <img
               loading="lazy"
               src="/assets/caliora/69d91148a58b88b54b0d9a1f_arrow-dark-5.svg"
@@ -33,7 +37,7 @@ export function BlogPreviewSection() {
         <div className="featured-blog-wrap">
           <div className="featured-blog-card w-dyn-list">
             <div role="list" className="featured-blog-card-list w-dyn-items">
-              {featured && <ArticleCard article={featured} variant="featured" />}
+              {featured && <ArticleCard article={featured} language={language} variant="featured" />}
             </div>
           </div>
           <div className="featured-blog-list">
@@ -43,6 +47,7 @@ export function BlogPreviewSection() {
                   <ArticleCard
                     key={article.slug}
                     article={article}
+                    language={language}
                     variant="small"
                   />
                 ))}

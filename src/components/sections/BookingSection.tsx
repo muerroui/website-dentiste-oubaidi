@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { SiteLanguage } from "@/data/locales";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { ContactQuickButtons } from "@/components/ui/CtaButton";
 import { ClinicHoursCard } from "@/components/ui/ClinicHoursCard";
@@ -12,11 +13,25 @@ const CARE_OPTIONS = [
   "Implant Dentaire 3D",
 ];
 
+const CARE_OPTIONS_AR = [
+  "فحص ومراجعة الأسنان",
+  "إزالة الجير",
+  "قشور E-max",
+  "زراعة الأسنان بتخطيط ثلاثي الأبعاد",
+];
+
 const TIME_OPTIONS = [
   { value: "Dès que possible (urgence)", label: "Dès que possible" },
   { value: "Matinée (09h00 – 13h00)", label: "Matinée (09h–13h)" },
   { value: "Après-midi / Fin de journée", label: "Après-midi / Soir" },
   { value: "Samedi matin (09h00 – 14h30)", label: "Samedi matin" },
+];
+
+const TIME_OPTIONS_AR = [
+  { value: "في أقرب وقت ممكن (حالة طارئة)", label: "في أقرب وقت ممكن" },
+  { value: "صباحاً (09:00–13:00)", label: "صباحاً (09:00–13:00)" },
+  { value: "بعد الظهر أو آخر النهار", label: "بعد الظهر أو مساءً" },
+  { value: "صباح السبت (09:00–14:30)", label: "صباح السبت" },
 ];
 
 const PRIORITY_OPTIONS = [
@@ -26,18 +41,30 @@ const PRIORITY_OPTIONS = [
   "Devis écrit avant traitement planifié",
 ];
 
+const PRIORITY_OPTIONS_AR = [
+  "ألم شديد أو حالة طارئة",
+  "تبييض الابتسامة أو قشور E-max",
+  "فحص كامل وإزالة الجير",
+  "عرض سعر مكتوب قبل العلاج المبرمج",
+];
 interface BookingSectionProps {
   showHours?: boolean;
+  language?: SiteLanguage;
 }
 
-export function BookingSection({ showHours = false }: BookingSectionProps) {
+export function BookingSection({ showHours = false, language = "fr-MA" }: BookingSectionProps) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
+  const ar = language === "ar-MA";
+  const careOptions = ar ? CARE_OPTIONS_AR : CARE_OPTIONS;
+  const timeOptions = ar ? TIME_OPTIONS_AR : TIME_OPTIONS;
+  const priorityOptions = ar ? PRIORITY_OPTIONS_AR : PRIORITY_OPTIONS;
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [phoneStatus, setPhoneStatus] = useState<"idle" | "ok" | "error">("idle");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [selectedCare, setSelectedCare] = useState(CARE_OPTIONS[0]);
-  const [selectedTime, setSelectedTime] = useState(TIME_OPTIONS[0].value);
+  const [selectedCare, setSelectedCare] = useState(careOptions[0]);
+  const [selectedTime, setSelectedTime] = useState(timeOptions[0].value);
   const [priorities, setPriorities] = useState<string[]>([]);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -45,7 +72,7 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
   const [focusedField, setFocusedField] = useState<string | null>(null);
 
   const validateMaPhone = (raw: string): boolean => {
-    const trimmed = raw.trim();
+    const trimmed = raw.trim().replace(/[٠-٩۰-۹]/g, (digit) => String(digit.charCodeAt(0) & 15));
     if (!trimmed) {
       setPhoneStatus("idle");
       return true;
@@ -67,16 +94,16 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
     if (!validateMaPhone(phone)) return;
 
     const lines = [
-      "Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),",
-      "Je souhaite demander un rendez-vous :",
-      `- Patient : ${name.trim() || "Patient"}`,
-      `- Soin souhaité : ${selectedCare}`,
-      `- Disponibilité : ${selectedTime}`,
+      t("Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),", "مرحباً، عيادة ميموزا سمايل (الدكتور العبيدي، القنيطرة)،"),
+      t("Je souhaite demander un rendez-vous :", "أود طلب موعد:"),
+      `- ${t("Patient :", "الاسم:")} ${name.trim() || t("Patient", "المريض")}`,
+      `- ${t("Soin souhaité :", "العلاج المطلوب:")} ${selectedCare}`,
+      `- ${t("Disponibilité :", "الموعد المفضل:")} ${selectedTime}`,
     ];
-    if (priorities.length) lines.push(`- Priorité : ${priorities.join(", ")}`);
-    if (phone.trim()) lines.push(`- Téléphone : ${phone.trim()}`);
-    if (email.trim()) lines.push(`- Email : ${email.trim()}`);
-    if (message.trim()) lines.push(`- Motif : ${message.trim()}`);
+    if (priorities.length) lines.push(`- ${t("Priorité :", "الأولوية:")} ${priorities.join(ar ? "، " : ", ")}`);
+    if (phone.trim()) lines.push(`- ${t("Téléphone :", "الهاتف:")} ${phone.trim()}`);
+    if (email.trim()) lines.push(`- ${t("Email :", "البريد الإلكتروني:")} ${email.trim()}`);
+    if (message.trim()) lines.push(`- ${t("Motif :", "سبب الاستشارة:")} ${message.trim()}`);
 
     setSubmitted(true);
     const waUrl = `https://wa.me/${CLINIC_INFO.whatsappNumber}?text=${encodeURIComponent(
@@ -91,9 +118,9 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
         <div id="form-section" className="flex-wrap">
           <div className="col-2">
             <div className="contact-cta-wrap">
-              <h2 className="heading is-large">Réserver votre créneau</h2>
-              <ContactQuickButtons />
-              {showHours && <ClinicHoursCard />}
+              <h2 className="heading is-large">{t("Réserver votre créneau", "حجز موعد عند طبيب الأسنان")}</h2>
+              <ContactQuickButtons language={language} />
+              {showHours && <ClinicHoursCard language={language} />}
             </div>
           </div>
 
@@ -112,7 +139,7 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                     }${name.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Name" className="field-label">
-                      Nom complet
+                      {t("Nom complet", "الاسم الكامل")}
                     </label>
                     <input
                       className="field w-input"
@@ -134,13 +161,14 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                     }${phone.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Phone" className="field-label">
-                      Téléphone
+                      {t("Téléphone", "رقم الهاتف")}
                     </label>
                     <input
                       className="field w-input"
                       maxLength={256}
                       name="Phone"
                       type="tel"
+                      dir="ltr"
                       id="Phone"
                       value={phone}
                       onChange={(e) => {
@@ -167,9 +195,9 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                       aria-live="polite"
                     >
                       {phoneStatus === "error"
-                        ? "Format attendu : 10 chiffres marocains (ex. 06 12 34 56 78)."
+                        ? t("Format attendu : 10 chiffres marocains (ex. 06 12 34 56 78).", "أدخل رقم هاتف مغربياً من 10 أرقام، مثل 06 12 34 56 78.")
                         : phoneStatus === "ok"
-                        ? "Numéro valide pour le rappel du secrétariat."
+                        ? t("Numéro valide pour le rappel du secrétariat.", "رقم صالح لتواصل فريق الاستقبال معك.")
                         : ""}
                     </div>
                   </div>
@@ -180,13 +208,14 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                     }${email.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Email-3" className="field-label">
-                      E-mail (optionnel)
+                      {t("E-mail (optionnel)", "البريد الإلكتروني (اختياري)")}
                     </label>
                     <input
                       className="field w-input"
                       maxLength={256}
                       name="Email"
                       type="email"
+                      dir="ltr"
                       id="Email-3"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
@@ -201,7 +230,7 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                     }${message.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Message" className="field-label">
-                      Motif de la consultation
+                      {t("Motif de la consultation", "سبب الاستشارة")}
                     </label>
                     <textarea
                       className="field message w-input"
@@ -217,10 +246,10 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
 
                   <div className="form-field-wrap is-radio">
                     <label className="field-label is-2nd">
-                      Type de soin souhaité
+                      {t("Type de soin souhaité", "العلاج المطلوب")}
                     </label>
                     <div className="tab-form-wrap">
-                      {CARE_OPTIONS.map((option) => {
+                      {careOptions.map((option) => {
                         const checked = selectedCare === option;
                         return (
                           <label
@@ -257,10 +286,10 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
 
                   <div className="form-field-wrap is-radio">
                     <label className="field-label is-2nd">
-                      Quand souhaitez-vous consulter ?
+                      {t("Quand souhaitez-vous consulter ?", "متى ترغب في زيارة العيادة؟")}
                     </label>
                     <div className="radio_wrap">
-                      {TIME_OPTIONS.map((opt) => {
+                      {timeOptions.map((opt) => {
                         const checked = selectedTime === opt.value;
                         return (
                           <label
@@ -300,14 +329,14 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                       <button
                         type="button"
                         className="field-dropdown w-dropdown-toggle"
-                        style={{ width: "100%", textAlign: "left" }}
+                        style={{ width: "100%", textAlign: "start" }}
                         aria-expanded={dropdownOpen}
                         onClick={() => setDropdownOpen((prev) => !prev)}
                       >
                         <div className="form-span">
                           {priorities.length
-                            ? `${priorities.length} priorité(s) sélectionnée(s)`
-                            : "Quelle est votre priorité ?"}
+                            ? (ar ? `الأولويات المحددة: ${priorities.length}` : `${priorities.length} priorité(s) sélectionnée(s)`)
+                            : t("Quelle est votre priorité ?", "ما أولويتك؟")}
                         </div>
                         <img
                           src="/assets/caliora/69e272697fdc6cdab5865880_angle-small-down.svg"
@@ -321,7 +350,7 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                           dropdownOpen ? " is-open" : ""
                         }`}
                       >
-                        {PRIORITY_OPTIONS.map((p) => {
+                        {priorityOptions.map((p) => {
                           const checked = priorities.includes(p);
                           return (
                             <label key={p} className="w-checkbox checkbox-wrap">
@@ -351,20 +380,20 @@ export function BookingSection({ showHours = false }: BookingSectionProps) {
                   <div className="button-form-wrap">
                     <input
                       type="submit"
-                      value="Envoyer sur WhatsApp"
+                      value={t("Envoyer sur WhatsApp", "الإرسال عبر واتساب")}
                       className="form-submit-button w-button"
                     />
                     <div className="submit-button-infotext">
-                      Réponse directe le jour même au {CLINIC_INFO.phoneDisplay}.
+                      {t("Réponse directe le jour même au", "للاستفسار عن طلبك، اتصل بالعيادة على")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>.
                     </div>
                   </div>
                 </form>
                 {submitted && (
                   <div className="success-message w-form-done" style={{ display: "block" }}>
                     <div className="label-text">
-                      Merci ! Votre récapitulatif est prêt sur WhatsApp.
+                      {t("Merci ! Votre récapitulatif est prêt sur WhatsApp.", "شكراً لك. ملخص طلبك جاهز على واتساب.")}
                       <br />
-                      Notre secrétariat vous répond rapidement.
+                      {t("Notre secrétariat vous répond rapidement.", "سيرد عليك فريق الاستقبال في أقرب وقت.")}
                     </div>
                   </div>
                 )}

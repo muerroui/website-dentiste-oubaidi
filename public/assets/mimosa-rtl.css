@@ -1,0 +1,125 @@
+html[dir="rtl"] {
+  --typography--primary: var(--font-mimosa-arabic), Tahoma, sans-serif;
+  --typography--label: var(--font-mimosa-arabic), Tahoma, sans-serif;
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] :is(.heading, .heading-fluid, .hero-primary .is-hero-primary-title, .book-visit-heading, .large-number-text, .label-text, .nav-text, .brand-name-text, .footer-brand-name-text, .nav-language, input, textarea, select, button) {
+  font-family: var(--font-mimosa-arabic), Tahoma, sans-serif;
+  letter-spacing: normal;
+}
+
+html[dir="rtl"] :is(.heading, .heading-fluid, .hero-primary .is-hero-primary-title, .book-visit-heading) {
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+html[dir="rtl"] :is(.paragraph, .label-text, .button-text, .brand-slogan, .footer-brand-slogan) {
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+
+html[dir="rtl"] :is(.caliora-fee-table, .accordion-toggle, .booking-hours-toggle, .urg-case-card.is-interactive) {
+  text-align: start;
+}
+
+html[dir="rtl"] .nav .logo-link {
+  left: auto;
+  right: var(--layout-core-sizes--nav-gap);
+}
+
+html[dir="rtl"] .hero-primary-about {
+  text-align: end;
+}
+
+html[dir="rtl"] :is(.button-icon-wrap .button-icon, .large-link-icon, .menu-icon-wrap .nav-link-icon, .location-icon) {
+  scale: -1 1;
+}
+
+html[dir="rtl"] .form-field-wrap .field-label:not(.is-radio):not(.is-2nd) {
+  transform-origin: right top;
+}
+
+html[dir="rtl"] .dropdown-list.w-dropdown-list.is-open {
+  position: static;
+}
+
+html[dir="rtl"] :is(.checkbox-icon, .radio-button) {
+  float: none;
+  margin-inline: 0;
+}
+
+html[dir="rtl"] .booking-hours-now-dot {
+  transform: translate(50%, -50%);
+}
+
+html[dir="rtl"] .before-after-divider {
+  left: auto;
+  right: var(--compare-position, 50%);
+  transform: translateX(1px);
+}
+
+html[dir="rtl"] .home-faq-answer {
+  margin-left: 0;
+  margin-right: 3.65rem;
+  padding-inline: 0 2rem;
+}
+
+html[dir="rtl"] .menu-links-wrap {
+  margin-left: 0;
+  margin-inline-start: auto;
+}
+
+html[dir="rtl"] .menu-meta-note {
+  line-height: 1.65;
+}
+
+html[dir="rtl"] .caliora-breadcrumb {
+  flex-wrap: wrap;
+  font-family: var(--font-mimosa-arabic), Tahoma, sans-serif;
+  letter-spacing: normal;
+  line-height: 1.55;
+}
+
+html[dir="rtl"] .contact-link-text bdi {
+  white-space: nowrap;
+}
+
+@media (max-width: 991px) {
+  html[dir="rtl"] .nav .logo-link {
+    right: 0;
+  }
+
+  html[dir="rtl"] .hero-primary-about {
+    text-align: start;
+  }
+
+  html[dir="rtl"] .menu-links-wrap {
+    margin-inline-start: 0;
+  }
+}
+
+@media (max-width: 479px) {
+  html[dir="rtl"] .hero-primary .heading.is-hero-primary-title {
+    font-size: clamp(1.95rem, 9vw, 2.6rem);
+  }
+
+  html[dir="rtl"] .home-faq-answer {
+    margin-right: 2.65rem;
+    padding-inline-end: 0.5rem;
+  }
+
+  html[dir="rtl"] .menu-1st-link {
+    min-height: 44px;
+    align-content: center;
+  }
+
+  html[dir="rtl"] :is(.access-route-tab, .caliora-fee-pill) {
+    min-height: 44px;
+  }
+
+  html[dir="rtl"] .access-route-tab {
+    font-size: 0.875rem;
+    white-space: normal;
+  }
+}

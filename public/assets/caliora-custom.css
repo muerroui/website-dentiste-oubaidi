@@ -3673,7 +3673,7 @@ button.nav-link {
 
 .mimosa-blog-richtext ul {
   list-style: none !important;
-  padding-left: 0 !important;
+  padding-inline-start: 0 !important;
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
@@ -3682,14 +3682,14 @@ button.nav-link {
 
 .mimosa-blog-richtext ul li {
   position: relative;
-  padding-left: 1.45rem !important;
+  padding-inline-start: 1.45rem !important;
   background-image: none !important;
 }
 
 .mimosa-blog-richtext ul li::before {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.62em;
   width: 0.48rem;
   height: 0.48rem;
@@ -3821,7 +3821,7 @@ button.nav-link {
 
 .mimosa-latest-cat-badge {
   position: absolute;
-  right: 0.85rem;
+  inset-inline-end: 0.85rem;
   bottom: 0.85rem;
   padding: 0.32rem 0.78rem;
   border-radius: 999rem;

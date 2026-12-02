@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import type { SiteLanguage } from "@/data/locales";
 import { CLINIC_INFO } from "@/data/clinic-info";
 
-function getMoroccoOpenStatus(): { isOpen: boolean; label: string; sub: string } {
+function getMoroccoOpenStatus(language: SiteLanguage): { isOpen: boolean; label: string; sub: string } {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   const now = new Date();
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "Africa/Casablanca",
@@ -21,26 +23,27 @@ function getMoroccoOpenStatus(): { isOpen: boolean; label: string; sub: string }
   if (weekday === "Sun") {
     return {
       isOpen: false,
-      label: "Cabinet fermé le dimanche",
-      sub: "Contactez-nous pendant les horaires d’ouverture",
+      label: t("Cabinet fermé le dimanche", "العيادة مغلقة يوم الأحد"),
+      sub: t("Contactez-nous pendant les horaires d’ouverture", "تواصل معنا خلال أوقات العمل"),
     };
   }
   const closeMin = weekday === "Sat" ? 870 : 1170;
   if (mins >= 540 && mins < closeMin) {
     return {
       isOpen: true,
-      label: "Dans les horaires d’ouverture",
-      sub: "Appelez pour confirmer un créneau",
+      label: t("Dans les horaires d’ouverture", "العيادة ضمن أوقات العمل"),
+      sub: t("Appelez pour confirmer un créneau", "اتصل لتأكيد الموعد"),
     };
   }
   return {
     isOpen: false,
-    label: "Hors horaires d’ouverture",
-    sub: "Consultez les horaires avant de vous déplacer",
+    label: t("Hors horaires d’ouverture", "خارج أوقات العمل"),
+    sub: t("Consultez les horaires avant de vous déplacer", "تحقق من أوقات العمل قبل التوجه إلى العيادة"),
   };
 }
 
-export function UrgenceHeroLiveVisual() {
+export function UrgenceHeroLiveVisual({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {
+  const t = (fr: string, ar: string) => language === "ar-MA" ? ar : fr;
   const [status, setStatus] = useState<{
     isOpen: boolean;
     label: string;
@@ -48,10 +51,10 @@ export function UrgenceHeroLiveVisual() {
   } | null>(null);
 
   useEffect(() => {
-    setStatus(getMoroccoOpenStatus());
-    const id = setInterval(() => setStatus(getMoroccoOpenStatus()), 60_000);
+    setStatus(getMoroccoOpenStatus(language));
+    const id = setInterval(() => setStatus(getMoroccoOpenStatus(language)), 60_000);
     return () => clearInterval(id);
-  }, []);
+  }, [language]);
 
   return (
     <aside className="urg-live-panel mimosa-hero-enter is-delayed">
@@ -77,10 +80,10 @@ export function UrgenceHeroLiveVisual() {
 
         <div className="urg-floating-chip is-top">
           <span className="urg-chip-dot" />
-          <span>Créneaux sur appel</span>
+          <span>{t("Créneaux sur appel", "المواعيد بعد الاتصال")}</span>
         </div>
         <div className="urg-floating-chip is-bottom">
-          <span>Gare LGV · 4 min</span>
+          <span>{t("Gare LGV · 4 min", "محطة البراق · 4 دقائق")}</span>
         </div>
       </div>
 
@@ -92,19 +95,19 @@ export function UrgenceHeroLiveVisual() {
           />
           <div>
             <div className="urg-live-status-title">
-              {status ? status.label : "Accueil prioritaire · Dr. Oubaidi"}
+              {status ? status.label : t("Accueil prioritaire · Dr. Oubaidi", "استقبال الحالات الطارئة · الدكتور العبيدي")}
             </div>
             <div className="urg-live-status-sub">
               {status
                 ? status.sub
-                : "23 Av. Chakib Arslan, Quartier Mimosa, Kénitra"}
+                : t("23 Av. Chakib Arslan, Quartier Mimosa, Kénitra", "23 شارع شكيب أرسلان، حي ميموزا، القنيطرة")}
             </div>
           </div>
         </div>
         <div className="urg-live-meta">
-          <span>{CLINIC_INFO.address.district}</span>
+          <span>{t(CLINIC_INFO.address.district, "حي ميموزا")}</span>
           <span aria-hidden="true">·</span>
-          <span>Parking devant l’entrée</span>
+          <span>{t("Parking devant l’entrée", "موقف سيارات أمام المدخل")}</span>
         </div>
       </div>
     </aside>

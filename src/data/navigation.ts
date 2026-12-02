@@ -98,3 +98,19 @@ export const FOOTER_LINK_GROUPS: { title: string; links: NavLinkItem[] }[] = [
 export const FOOTER_LINK_COLUMNS: NavLinkItem[][] = FOOTER_LINK_GROUPS.map(
   (g) => g.links
 );
+
+export const NAV_PAGES_AR = [
+  "الرئيسية",
+  "طوارئ الأسنان",
+  "الأسعار والتغطية الصحية",
+  "المقالات والنصائح",
+  "التواصل والوصول",
+];
+
+export const NAV_SOINS_AR = [
+  { title: "تجميل الأسنان والفينير", description: "تبييض الأسنان وقشور إي ماكس المصممة لكل حالة." },
+  { title: "العلاج والوقاية", description: "علاج التسوس، وإزالة الجير، وعلاج عصب الأسنان." },
+  { title: "زراعة الأسنان والزيركون", description: "زرعات تيتانيوم وتيجان من الزيركون." },
+  { title: "تقويم الأسنان الشفاف", description: "قوالب شفافة وتقويم حسب احتياجات كل حالة." },
+  { title: "تركيبات الأسنان", description: "تيجان وجسور وتقييم خيارات تعويض الأسنان المفقودة." },
+];

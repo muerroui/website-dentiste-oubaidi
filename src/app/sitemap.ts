@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { SOINS_DATA } from "@/data/soins";
 import { ARTICLES_DATA } from "@/data/articles";
-import { ARABIC_PATHS, getLanguageAlternates } from "@/data/locales";
+import { getArabicPath, getLanguageAlternates } from "@/data/locales";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CLINIC_INFO.siteUrl;
@@ -55,12 +55,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  const arabicRoutes = ARABIC_PATHS.map((path) => ({
-    url: `${baseUrl}${path}`,
+  const frenchRoutes = [...staticRoutes, ...soinRoutes, ...articleRoutes];
+  const arabicRoutes = frenchRoutes.map((route) => ({
+    url: `${baseUrl}${getArabicPath(new URL(route.url).pathname)}`,
     lastModified: updated,
   }));
 
-  return [...staticRoutes, ...soinRoutes, ...articleRoutes, ...arabicRoutes].map((route) => {
+  return [...frenchRoutes, ...arabicRoutes].map((route) => {
     const languages = getLanguageAlternates(new URL(route.url).pathname);
     return languages ? { ...route, alternates: { languages } } : route;
   });
