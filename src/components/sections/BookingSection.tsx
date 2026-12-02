@@ -22,7 +22,7 @@ const TIME_OPTIONS = [
 const PRIORITY_OPTIONS = [
   "Douleur aiguë ou urgence dentaire",
   "Éclat du sourire et esthétique E-max",
-  "Bilan complet et détartrage sans douleur",
+  "Bilan complet et détartrage",
   "Devis écrit avant traitement planifié",
 ];
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { SiteLanguage } from "@/data/locales";
 import { Geist, Geist_Mono, Lora } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MotionProvider } from "@/components/layout/MotionProvider";
@@ -24,7 +25,7 @@ const lora = Lora({
   display: "swap",
 });
 
-export const metadata: Metadata = {
+export const siteMetadata: Metadata = {
   metadataBase: new URL("https://mimosasmile.ma"),
   robots: {
     index: true,
@@ -39,14 +40,17 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export function SiteDocument({
   children,
+  language,
 }: Readonly<{
   children: React.ReactNode;
+  language: SiteLanguage;
 }>) {
   return (
     <html
-      lang="fr-MA"
+      lang={language}
+      dir={language === "ar-MA" ? "rtl" : "ltr"}
       className={`${geistSans.variable} ${geistMono.variable} ${lora.variable} w-mod-js`}
     >
       <head>
@@ -68,7 +72,7 @@ export default function RootLayout({
         <JsonLd data={getGlobalClinicSchema()} />
       </head>
       <body>
-        <MotionProvider />
+        {language === "fr-MA" && <MotionProvider />}
         {children}
       </body>
     </html>

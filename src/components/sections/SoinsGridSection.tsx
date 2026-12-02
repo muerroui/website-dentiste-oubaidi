@@ -7,7 +7,7 @@ export function SoinsGridSection() {
     <section id="explore" className="section no-paddings">
       <div className="condition-wrap w-dyn-list">
         <div role="list" className="condition-listing w-dyn-items">
-          {SOINS_DATA.map((soin) => (
+          {SOINS_DATA.filter((soin) => soin.slug !== "protheses-dentaires-kenitra").map((soin) => (
             <SoinCard key={soin.slug} soin={soin} />
           ))}
         </div>

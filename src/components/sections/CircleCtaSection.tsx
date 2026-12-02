@@ -47,10 +47,10 @@ export function CircleCtaSection() {
           <div className="cta-content">
             <h2 className="heading-fluid">Excellence médicale. Douceur.</h2>
             <Link
-              href="/tarifs-mutuelles"
+              href="#notre-approche"
               className="large-link-block w-inline-block"
             >
-              <div className="large-link-text">Voir notre charte clinique</div>
+              <div className="large-link-text">Découvrir notre approche des soins</div>
               <img
                 loading="lazy"
                 src="/assets/caliora/69d91148a58b88b54b0d9a1f_arrow-dark-5.svg"

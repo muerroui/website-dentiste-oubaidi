@@ -62,6 +62,9 @@ export function Footer() {
                 >
                   {CLINIC_INFO.address.full}
                 </Link>
+                  <Link href="/ar" className="footer-link-medium" lang="ar" hrefLang="ar-MA">
+                    العربية
+                  </Link>
               </div>
             </div>
 

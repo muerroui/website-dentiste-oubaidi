@@ -46,6 +46,8 @@ export interface SoinData {
   bulletGroup2: string[];
   closingParagraph: string;
   relatedArticleSlugs: string[];
+  contentLinks?: Pick<SoinRelatedLink, "label" | "href">[];
+  sources?: Pick<SoinRelatedLink, "label" | "href">[];
   associatedCard: {
     tag: string;
     title: string;
@@ -63,14 +65,14 @@ export const SOINS_DATA: SoinData[] = [
   {
     slug: "facettes-esthetique-kenitra",
     title: "Esthétique & Facettes",
-    shortTitle: "Facettes & Sourire",
+    shortTitle: "Facettes et blanchiment dentaire à Kénitra",
     accroche: "Blanchiment dentaire et facette E-max sur mesure.",
     heroSummary:
-      "Facettes dentaires Kénitra en céramique E-max fine et blanchiment dentaire médical sans tailler l’émail, validés directement par essai en bouche à Mimosa Smile.",
+      "Comparez les facettes dentaires et le blanchiment médical au cabinet Mimosa Smile à Kénitra. Le bilan permet de choisir l’option adaptée à vos dents et à votre objectif.",
     seoTitle:
-      "Facettes Dentaires Kénitra & Blanchiment Médical E-max | Mimosa Smile",
+      "Facettes et blanchiment dentaire à Kénitra | Mimosa Smile",
     seoDescription:
-      "Esthétique du sourire à Kénitra : facette céramique E-max Maroc, Hollywood Smile sans tailler et éclaircissement dentaire médical avec le Dr. Oubaidi au Quartier Mimosa.",
+      "Facettes E-max, composite et blanchiment dentaire à Kénitra. Découvrez les différences, le bilan esthétique et le devis avec le Dr. Oubaidi.",
     procedureType: "Cosmetic Dental Procedure",
     cardImage: "/assets/mimosa-spec-facettes.jpg",
     heroImages: [
@@ -102,11 +104,11 @@ export const SOINS_DATA: SoinData[] = [
         value: "2 à 3 séances dédiées",
       },
     ],
-    contentTitle: "Sublimer l’esthétique du sourire à Kénitra sans abîmer votre émail",
+    contentTitle: "Choisir entre facettes et blanchiment dentaire",
     leadParagraph:
-      "Chaque projet d’esthétique du sourire à Kénitra débute par une simulation en bouche (mock-up) pour valider la forme, l’équilibre et la teinte avant fabrication.",
+      "Le blanchiment agit sur la teinte des dents naturelles. Une facette recouvre la face visible d’une dent et peut modifier sa forme ou son aspect. Le choix se fait après un examen des dents et des gencives.",
     introParagraph:
-      "Au cabinet du Dr. Oubaidi au Quartier Mimosa, nous choisissons toujours la voie la plus respectueuse pour vos dents : blanchiment dentaire Kénitra sous contrôle médical, composite sculpté pour réparer un bord ébréché, ou facette céramique E-max Maroc pour un Hollywood Smile sans tailler.",
+      "Pour un bord ébréché, une restauration en composite peut aussi être discutée. Lorsqu’un projet de facettes est retenu, un essai en bouche peut aider à choisir la forme et la teinte.",
     section1Title: "Indications esthétiques & avantages des facettes E-max",
     bulletGroup1: [
       "Empreinte optique numérique et simulation du sourire avant tout acte",
@@ -134,10 +136,10 @@ export const SOINS_DATA: SoinData[] = [
           "Scellement micrométrique des facettes céramiques E-max ou séance d’éclaircissement médical au fauteuil, suivi d’un contrôle d’occlusion.",
       },
     ],
-    section2Title: "Préservation de l’émail naturel & longévité du collage",
+    section2Title: "Préparation de l’émail et devis des facettes",
     middleParagraphs: [
       "Lors de votre bilan initial à Kénitra, le Dr. Oubaidi contrôle la vitalité des dents et la santé des gencives avant de lancer le protocole esthétique.",
-      "Après validation du mock-up en bouche, le collage sous champ isolé assure une adaptation précise, naturelle et durable dans le temps.",
+      "Avant la pose, le dentiste précise si l’émail doit être préparé. Demandez ce que le devis prévoit pour l’essayage, le collage et le suivi.",
     ],
     bulletGroup2: [
       "Rendu lumineux et nuancé respectant la texture naturelle de l’émail",
@@ -145,7 +147,8 @@ export const SOINS_DATA: SoinData[] = [
       "Devis détaillé remis par écrit avec conseils d’entretien personnalisés",
     ],
     closingParagraph:
-      "Vous obtenez un plan de soin transparent avant de vous engager, pour un sourire harmonieux parfaitement adapté aux traits de votre visage.",
+      "Le plan de soin précise la préparation, le nombre de dents concernées et les conseils d’entretien.",
+    contentLinks: [{ label: "Devis pour les facettes et le blanchiment", href: "/tarifs-mutuelles#tableau-honoraires" }],
     relatedArticleSlugs: ["facettes-emax-ou-composite-esthetique"],
     associatedCard: {
       tag: "Esthétique à Kénitra",
@@ -168,8 +171,8 @@ export const SOINS_DATA: SoinData[] = [
         icon: "/assets/caliora/69de0ffe702ebed50fb9d927_tooth-icon.svg",
       },
       {
-        label: "Facette E-max sans tailler",
-        href: "/soins/facettes-esthetique-kenitra",
+        label: "Comparatif facette E-max et composite",
+        href: "/blog/facettes-emax-ou-composite-esthetique",
         icon: "/assets/caliora/69de0ff783da4e834d3bd900_gum.svg",
       },
       {
@@ -180,9 +183,9 @@ export const SOINS_DATA: SoinData[] = [
     ],
     faq: [
       {
-        question: "Un Hollywood Smile sans tailler les dents est-il possible à Kénitra ?",
+        question: "Une facette peut-elle être posée sans tailler la dent ?",
         answer:
-          "Oui. Selon l’alignement initial de vos dents, la facette céramique E-max Maroc pelliculaire se pose avec un simple polissage de surface (0,2 à 0,4 mm) ou sans aucune taille de l’émail sain.",
+          "La préparation nécessaire dépend de la forme, de l’alignement et de l’état de la dent. Le bilan permet de préciser ce qui est possible avant de décider.",
       },
       {
         question: "Peut-on prévisualiser le résultat des facettes dentaires avant la pose ?",
@@ -190,23 +193,23 @@ export const SOINS_DATA: SoinData[] = [
           "Tout à fait. Le Dr. Oubaidi applique une maquette provisoire (mock-up) directement sur vos dents afin de valider avec vous la longueur, la teinte et le rendu du sourire avant fabrication.",
       },
       {
-        question: "Le blanchiment dentaire Kénitra fragilise-t-il l’émail des dents ?",
+        question: "Que vérifie-t-on avant un blanchiment dentaire ?",
         answer:
-          "Non. Réalisé au fauteuil après un bilan et un détartrage doux, avec protection gingivale et gel dosé médicalement, l’éclaircissement dentaire médical respecte totalement la structure de l’émail.",
+          "Le dentiste examine les dents et les gencives et vérifie si l’éclaircissement est adapté. Il vous explique le résultat réaliste et les effets indésirables possibles, dont une sensibilité temporaire.",
       },
     ],
   },
   {
     slug: "soins-conservateurs-kenitra",
     title: "Soins & Prévention",
-    shortTitle: "Soins & Détartrage",
-    accroche: "Soin carie, détartrage sans douleur et endodontie.",
+    shortTitle: "Détartrage et soins des caries à Kénitra",
+    accroche: "Détartrage, soin des caries et traitement des canaux.",
     heroSummary:
-      "Soin carie dentaire Kénitra, détartrage dentaire sans douleur aux ultrasons tièdes, composite dentaire esthétique et dévitalisation endodontie mécanisée.",
+      "Détartrage, soin des caries et traitement des canaux à Kénitra. Le rendez-vous débute par un examen pour déterminer le soin nécessaire et adapter le confort à votre sensibilité.",
     seoTitle:
-      "Soin Carie Dentaire Kénitra, Détartrage & Endodontie | Mimosa Smile",
+      "Détartrage et soins des caries à Kénitra | Mimosa Smile",
     seoDescription:
-      "Détartrage dentaire sans douleur, soin des gencives Kénitra, composite dentaire esthétique et traitement canal dentaire par endodontie mécanisée avec le Dr. Oubaidi.",
+      "Détartrage et soin des gencives à Kénitra, soins des caries et traitement des canaux. Découvrez le déroulement du rendez-vous et les modalités du devis.",
     procedureType: "Restorative and Preventive Dental Care",
     cardImage: "/assets/mimosa-spec-soins.jpg",
     heroImages: [
@@ -238,14 +241,14 @@ export const SOINS_DATA: SoinData[] = [
         value: "Stérilisation Classe B",
       },
     ],
-    contentTitle: "Soigner vos dents naturelles en douceur au cœur du Quartier Mimosa",
+    contentTitle: "Comment se déroule un rendez-vous de détartrage ?",
     leadParagraph:
-      "Au cabinet Mimosa Smile à Kénitra, notre priorité est de conserver chaque dent naturelle vivante grâce au dépistage précoce et aux restaurations adhésives.",
+      "Le dentiste examine les dents et les gencives avant le nettoyage. Signalez si vos dents sont sensibles ou si vos gencives saignent au brossage, afin que le soin soit adapté.",
     introParagraph:
-      "Du détartrage dentaire sans douleur au soin carie dentaire Kénitra par composite dentaire esthétique, jusqu’au traitement canal dentaire en dévitalisation endodontie mécanisée, tous nos gestes s’effectuent sous anesthésie locale progressive.",
+      "Le détartrage enlève la plaque et le tartre. Selon le bilan, un polissage ou un suivi des gencives peut être proposé. Si le rendez-vous concerne une carie ou une douleur, le dentiste vous explique le soin indiqué et les modalités du devis.",
     section1Title: "Traitements conservateurs & prophylaxie gingivale",
     bulletGroup1: [
-      "Détartrage dentaire sans douleur à eau tiède et polissage anti-taches",
+      "Détartrage et polissage selon l’examen des dents et des gencives",
       "Soin des caries par composite dentaire esthétique invisible, sans mercure",
       "Dévitalisation par endodontie mécanisée sous digue et contrôle radio",
     ],
@@ -261,7 +264,7 @@ export const SOINS_DATA: SoinData[] = [
         number: "02",
         title: "Anesthésie locale douce & Champ opératoire isolé",
         description:
-          "Gel pré-anesthésique puis anesthésie progressive sans douleur et pose d’une digue protectrice garantissant une étanchéité optimale.",
+          "Selon le soin, le dentiste peut adapter l’anesthésie locale et isoler la dent avec une digue.",
       },
       {
         number: "03",
@@ -281,16 +284,18 @@ export const SOINS_DATA: SoinData[] = [
       "Devis écrit précis remis avant chaque soin conservateur ou prothèse",
     ],
     closingParagraph:
-      "Une visite préventive tous les 6 à 12 mois à Kénitra suffit bien souvent à éviter les douleurs aiguës et les soins complexes.",
+      "La fréquence des contrôles dépend de l’état de vos dents et de vos gencives. Demandez lors du bilan quand revenir et ce que comprend le rendez-vous de suivi.",
+    contentLinks: [{ label: "Devis de bilan et détartrage", href: "/tarifs-mutuelles#tableau-honoraires" }],
     relatedArticleSlugs: [
       "couronne-zircone-ou-inlay-ceramique",
       "saignements-gencives-quand-consulter",
+      "dents-de-sagesse-kenitra",
     ],
     associatedCard: {
       tag: "Soin des Gencives",
       title: "Bilan & Détartrage Doux",
       description:
-        "Découvrez notre protocole de bilan bucco-dentaire complet, détartrage dentaire sans douleur et soin des caries avec devis écrit.",
+        "Découvrez ce qui est vérifié au bilan et comment demander un devis pour un détartrage ou un soin de carie.",
       image: "/assets/mimosa-soin-detartrage.jpg",
       metrics: [
         { label: "Durée", value: "45 min au cabinet" },
@@ -302,8 +307,8 @@ export const SOINS_DATA: SoinData[] = [
     },
     relatedLinks: [
       {
-        label: "Détartrage & Caries",
-        href: "/soins/soins-conservateurs-kenitra",
+        label: "Détartrage et modalités du devis",
+        href: "/tarifs-mutuelles#tableau-honoraires",
         icon: "/assets/caliora/69de103275ea304932a1e4a0_mouth-mirror.svg",
       },
       {
@@ -319,9 +324,9 @@ export const SOINS_DATA: SoinData[] = [
     ],
     faq: [
       {
-        question: "Comment se déroule un détartrage dentaire sans douleur à Kénitra ?",
+        question: "Un détartrage peut-il provoquer une sensibilité ?",
         answer:
-          "Nous employons des ultrasons à fréquence douce irrigués à l’eau tiède, complétés par un polissage délicat qui élimine plaque et taches sans irriter les gencives sensibles.",
+          "La sensibilité varie selon les personnes et l’état des gencives. Signalez-la avant la séance pour que le dentiste adapte le soin.",
       },
       {
         question: "Pourquoi utiliser la dévitalisation par endodontie mécanisée ?",
@@ -338,14 +343,14 @@ export const SOINS_DATA: SoinData[] = [
   {
     slug: "implantologie-3d-kenitra",
     title: "Implants & Zircone",
-    shortTitle: "Implants Dentaires",
+    shortTitle: "Implants dentaires à Kénitra",
     accroche: "Implant dentaire 3D titane et couronne en zircone.",
     heroSummary:
-      "Remplacer une dent manquante Kénitra grâce à l’implantologie 3D Cone Beam : implant dentaire en titane certifié CE et couronne zircone sur implant sur mesure.",
+      "Un bilan avec le Dr Oubaidi permet d’évaluer si un implant dentaire peut remplacer la racine d’une dent manquante, puis de préparer la couronne et le devis par étape.",
     seoTitle:
-      "Implant Dentaire Kénitra, Cone Beam 3D & Couronne Zircone | Mimosa Smile",
+      "Implant dentaire à Kénitra : bilan et devis | Mimosa Smile",
     seoDescription:
-      "Implant dentaire Kénitra et couronne zircone sur implant avec le Dr. Oubaidi. Étude d’implantologie 3D Cone Beam et transparence sur le prix implant dentaire Maroc.",
+      "Implant dentaire à Kénitra : bilan, imagerie si indiquée, pose, couronne et devis. Le Dr Oubaidi vous aide à comprendre les étapes et les options selon votre situation.",
     procedureType: "Dental Implant Surgery",
     cardImage: "/assets/mimosa-spec-implants.jpg",
     heroImages: [
@@ -377,30 +382,30 @@ export const SOINS_DATA: SoinData[] = [
         value: "Devis écrit échelonné",
       },
     ],
-    contentTitle: "Remplacer une dent manquante à Kénitra par un implant stable et fixe",
+    contentTitle: "Implant dentaire : du bilan à la couronne",
     leadParagraph:
-      "Chaque implant dentaire à Kénitra chez le Dr. Oubaidi s’appuie sur une étude d’implantologie 3D Cone Beam afin d’évaluer l’os au millimètre et sécuriser la pose.",
+      "Le bilan évalue vos antécédents, l’état des gencives, l’espace disponible et le volume d’os. Le dentiste vous indique si une imagerie 3D est utile et si l’implant est une option adaptée.",
     introParagraph:
-      "Pour remplacer une dent manquante Kénitra sans toucher aux dents adjacentes saines, l’implant joue le rôle d’une racine artificielle. Une fois intégré à l’os, une empreinte 3D permet de fixer une couronne zircone sur implant naturelle et robuste.",
-    section1Title: "Sécurité chirurgicale 3D & traçabilité de l’implant en titane CE",
+      "L’implant joue le rôle de racine artificielle. La couronne est la partie visible : elle est posée à une étape distincte de la chirurgie. Ces étapes font l’objet d’un plan expliqué avant le soin.",
+    section1Title: "Les points à vérifier au bilan implantaire",
     bulletGroup1: [
-      "Bilan en implantologie 3D Cone Beam mesurant hauteur et densité osseuses",
-      "Implant dentaire en titane pur accompagné de son passeport de traçabilité CE",
-      "Protocole chirurgical aseptique réalisé sous anesthésie locale douce",
+      "Volume osseux et position des structures voisines, évalués par imagerie si nécessaire",
+      "Choix de l’implant et informations sur sa traçabilité",
+      "Évaluation des soins préalables et des alternatives à l’implant",
     ],
     clinicalStepsTitle: "Protocole implantaire 3D en 3 étapes maîtrisées",
     clinicalSteps: [
       {
         number: "01",
-        title: "Bilan Cone Beam 3D & Devis échelonné",
+        title: "Bilan implantaire et devis",
         description:
-          "Analyse tridimensionnelle du volume osseux, choix de la dimension exacte de l’implant titane CE et remise du plan financier par étape.",
+          "Examen, imagerie si elle est indiquée et présentation du plan de traitement avec un devis par étape.",
       },
       {
         number: "02",
-        title: "Pose de l’implant sous anesthésie locale douce",
+        title: "Pose de l’implant et cicatrisation",
         description:
-          "Intervention atraumatique sous asepsie stricte au cabinet, suivie d’une période d’ostéo-intégration de 8 à 12 semaines.",
+          "La pose et la cicatrisation forment une étape distincte de celle de la couronne. Le calendrier se précise selon le bilan et l’évolution de la cicatrisation.",
       },
       {
         number: "03",
@@ -409,10 +414,10 @@ export const SOINS_DATA: SoinData[] = [
           "Empreinte numérique sans pâte et fixation de la couronne zircone sur implant, ajustée à la teinte et à la mastication naturelles.",
       },
     ],
-    section2Title: "Prothèse sur couronne zircone & transparence des honoraires",
+    section2Title: "Que comprend le devis ? Quand envisager une greffe osseuse ?",
     middleParagraphs: [
-      "Selon le secteur concerné (dent unitaire, molaires ou réhabilitation étendue), un guide de chirurgie 3D ou une dent provisoire esthétique peut être prévu.",
-      "Concernant le prix implant dentaire Maroc, notre devis écrit distingue clairement l’acte chirurgical puis l’étape prothétique pour un règlement échelonné.",
+      "Si le volume d’os est insuffisant, une greffe osseuse peut être envisagée. Ce n’est pas une étape systématique. Le dentiste explique l’indication, les étapes supplémentaires et, le cas échéant, l’orientation vers un autre praticien.",
+      "Le devis écrit distingue la pose de l’implant et la phase prothétique. Vérifiez avec le cabinet si le bilan, l’imagerie, le pilier, la couronne, le provisoire et les actes complémentaires sont inclus ou facturés séparément.",
     ],
     bulletGroup2: [
       "Couronne zircone sur implant sans armature métallique ni ombre grise",
@@ -425,9 +430,16 @@ export const SOINS_DATA: SoinData[] = [
       "bilan-implant-dentaire-3d-kenitra",
       "couronne-zircone-ou-inlay-ceramique",
     ],
+    contentLinks: [
+      { label: "Comparer implant, couronne et bridge dentaire", href: "/soins/protheses-dentaires-kenitra" },
+      { label: "Modalités du devis implantaire", href: "/tarifs-mutuelles#tableau-honoraires" },
+    ],
+    sources: [
+      { label: "Mayo Clinic — Chirurgie implantaire et greffe osseuse", href: "https://www.mayoclinic.org/tests-procedures/dental-implant-surgery/about/pac-20384622" },
+    ],
     associatedCard: {
       tag: "Implantologie Cone Beam",
-      title: "Forfait Implant & Zircone",
+      title: "Devis implant et couronne",
       description:
         "Découvrez le déroulé clinique et les modalités de règlement par étape pour un implant dentaire et sa couronne en zircone.",
       image: "/assets/mimosa-soin-couronnes.jpg",
@@ -441,8 +453,8 @@ export const SOINS_DATA: SoinData[] = [
     },
     relatedLinks: [
       {
-        label: "Couronne zircone & Inlays",
-        href: "/soins/implantologie-3d-kenitra",
+        label: "Prothèses, couronnes et bridges",
+        href: "/soins/protheses-dentaires-kenitra",
         icon: "/assets/caliora/69de10396b8587204d65b53d_crown.svg",
       },
       {
@@ -458,33 +470,33 @@ export const SOINS_DATA: SoinData[] = [
     ],
     faq: [
       {
-        question: "Quel est le prix implant dentaire Maroc et comment se règle-t-il ?",
+        question: "De quoi dépend le prix d’un implant dentaire à Kénitra ?",
         answer:
-          "Au cabinet Mimosa Smile, le tarif dépend du bilan osseux 3D et du type de couronne zircone sur implant. Vous recevez un devis écrit complet avec règlement réparti entre la pose chirurgicale et la couronne.",
+          "Le budget dépend du nombre d’implants, de la couronne retenue et des actes nécessaires au bilan. Le devis écrit précise les étapes, les éléments inclus et les modalités de règlement.",
       },
       {
         question: "La pose d’un implant dentaire Kénitra est-elle douloureuse ?",
         answer:
-          "Non. Grâce à l’anesthésie locale progressive et à la planification en implantologie 3D Cone Beam, l’acte est précis, rapide et indolore, avec des suites simples calmées par antalgiques usuels.",
+          "L’anesthésie locale est utilisée pour limiter la douleur pendant la pose. La gêne après l’intervention varie selon les patients et le praticien explique les consignes adaptées au cas.",
       },
       {
         question: "Combien de semaines faut-il pour remplacer une dent manquante Kénitra ?",
         answer:
-          "La cicatrisation osseuse autour de l’implant demande généralement 8 à 12 semaines. Sur les dents visibles devant, une solution provisoire esthétique est posée dès le début.",
+          "Le délai dépend de la cicatrisation et des étapes nécessaires. Le praticien vous indique au bilan si un provisoire est possible et à quel moment la couronne pourra être posée.",
       },
     ],
   },
   {
     slug: "orthodontie-aligneurs-kenitra",
-    title: "Aligneurs & Orthodontie",
-    shortTitle: "Aligneurs Invisibles",
+    title: "Orthodontie & Aligneurs",
+    shortTitle: "Orthodontie et aligneurs à Kénitra",
     accroche: "Aligneurs invisibles 3D et orthodontie sur mesure.",
     heroSummary:
-      "Aligneurs invisibles Kénitra et gouttière dentaire transparente Maroc sur empreinte optique 3D : orthodontie adulte et ado Kénitra sans pâte ni métal visible.",
+      "À Kénitra, le bilan orthodontique permet de comparer les gouttières transparentes et les appareils fixes selon l’alignement des dents et les besoins de l’adulte ou de l’adolescent.",
     seoTitle:
-      "Aligneurs Invisibles Kénitra & Orthodontie Adulte Ado | Mimosa Smile",
+      "Orthodontie à Kénitra : aligneurs et appareils dentaires | Mimosa Smile",
     seoDescription:
-      "Orthodontie adulte et ado Kénitra par gouttière dentaire transparente Maroc et appareil dentaire invisible sans bagues. Scan optique 3D au cabinet du Dr. Oubaidi.",
+      "Orthodontie pour adultes et adolescents à Kénitra. Comparez aligneurs transparents et appareils dentaires fixes, puis découvrez le bilan, le suivi et les modalités du devis.",
     procedureType: "Orthodontic Treatment",
     cardImage: "/assets/mimosa-spec-orthodontie.jpg",
     heroImages: [
@@ -516,11 +528,11 @@ export const SOINS_DATA: SoinData[] = [
         value: "Contention sur mesure",
       },
     ],
-    contentTitle: "Réaligner votre sourire à Kénitra avec un appareil dentaire invisible",
+    contentTitle: "Gouttières transparentes ou appareil fixe : comment choisir ?",
     leadParagraph:
-      "Sans empreinte à la pâte : dès le premier bilan, notre scanner optique 3D modélise vos dents et simule chaque étape de votre traitement orthodontique.",
+      "Le bilan porte sur l’alignement des dents, les contacts à la fermeture et la santé des gencives. Une empreinte optique peut aider à préparer le traitement.",
     introParagraph:
-      "Pensée pour l’orthodontie adulte et ado Kénitra, notre approche s’appuie sur des aligneurs invisibles Kénitra (gouttière dentaire transparente Maroc amovible) ou sur des bagues esthétiques en céramique pour un appareil dentaire invisible sans bagues métalliques.",
+      "Les aligneurs sont des gouttières amovibles. Les bagues céramiques sont fixées aux dents pendant le traitement. L’indication, la durée, les contrôles et le coût dépendent des mouvements à réaliser et de l’état des dents et des gencives.",
     section1Title: "Liberté au quotidien & modélisation orthodontique 3D",
     bulletGroup1: [
       "Gouttière dentaire transparente amovible pour manger et brosser sans gêne",
@@ -539,7 +551,7 @@ export const SOINS_DATA: SoinData[] = [
         number: "02",
         title: "Port des gouttières transparentes & Suivi régulier",
         description:
-          "Remise de votre série d’aligneurs sur mesure (portés 22h/24 et retirés aux repas) avec contrôle rapide toutes les 6 à 8 semaines.",
+          "Si des aligneurs sont retenus, le dentiste précise la durée de port, le rythme de changement et les contrôles. Avec un appareil fixe, il explique l’entretien et les rendez-vous d’ajustement.",
       },
       {
         number: "03",
@@ -556,16 +568,17 @@ export const SOINS_DATA: SoinData[] = [
     bulletGroup2: [
       "Contrôle systématique des gencives et des caries avant la mise en place",
       "Forfait semestriel ou global présenté par écrit dès la consultation",
-      "Réactivité immédiate au cabinet en cas d’attache ou de gouttière perdue",
+      "Consignes du cabinet en cas d’attache décollée ou de gouttière perdue",
     ],
     closingParagraph:
       "Prenez rendez-vous au Quartier Mimosa à Kénitra pour réaliser votre bilan optique 3D et choisir la solution d’alignement la plus adaptée.",
+    contentLinks: [{ label: "Modalités du devis orthodontique", href: "/tarifs-mutuelles#tableau-honoraires" }],
     relatedArticleSlugs: ["aligneurs-invisibles-ou-appareil-discret"],
     associatedCard: {
       tag: "Aligneurs & Orthodontie",
-      title: "Devis Aligneurs Invisibles",
+      title: "Devis d’orthodontie",
       description:
-        "Consultez nos modalités de suivi par gouttière dentaire transparente et forfaits semestriels avec devis écrit préalable.",
+        "Au bilan, demandez ce que comprend le devis : appareil choisi, contrôles et contention après le traitement.",
       image: "/assets/mimosa-spec-orthodontie.jpg",
       metrics: [
         { label: "Scan", value: "Optique 3D" },
@@ -594,20 +607,104 @@ export const SOINS_DATA: SoinData[] = [
     ],
     faq: [
       {
-        question: "Combien de mois faut-il porter des aligneurs invisibles Kénitra ?",
+        question: "Combien de temps faut-il porter des aligneurs ?",
         answer:
-          "Selon l’encombrement dentaire initial, la durée moyenne avec une gouttière dentaire transparente Maroc se situe entre 6 et 18 mois, avec des visites espacées de 6 à 8 semaines.",
+          "La durée dépend des mouvements à réaliser et de la régularité du port. Le calendrier et la fréquence des contrôles sont précisés au bilan.",
       },
       {
-        question: "L’orthodontie adulte et ado Kénitra est-elle possible à tout âge ?",
+        question: "Un adulte peut-il commencer un traitement orthodontique ?",
         answer:
-          "Oui, il n’y a aucune limite d’âge dès lors que les gencives et le support osseux sont sains. L’appareil dentaire invisible sans bagues reste très prisé des adultes en activité.",
+          "Oui, selon l’état des dents, des gencives et de l’os qui les soutient. Le bilan permet d’identifier les options envisageables.",
       },
       {
         question: "Une gouttière dentaire transparente modifie-t-elle la façon de parler ?",
         answer:
-          "Un léger temps d’adaptation de 24 à 48 heures suffit dans la quasi-totalité des cas. Épousant le contour des dents au micron près, la gouttière reste très confortable.",
+          "Une gêne pour prononcer certains sons peut apparaître au début. La durée d’adaptation varie selon les personnes.",
       },
+    ],
+  },
+  {
+    slug: "protheses-dentaires-kenitra",
+    title: "Prothèses dentaires",
+    shortTitle: "Prothèses dentaires à Kénitra",
+    accroche: "Couronnes, bridges et autres solutions expliquées au bilan.",
+    heroSummary:
+      "Une dent fragilisée ou manquante ? Comparez couronne, bridge et implant lors d’un bilan au cabinet Mimosa Smile, au Quartier Mimosa.",
+    seoTitle: "Prothèses dentaires à Kénitra : couronnes et bridges | Mimosa Smile",
+    seoDescription:
+      "Couronne en zircone, bridge ou implant à Kénitra : comprendre les différences, préparer le bilan prothétique et savoir ce que précise le devis.",
+    procedureType: "Dental Prosthetic Assessment",
+    cardImage: "/assets/mimosa-soin-couronnes.jpg",
+    heroImages: [
+      "/assets/mimosa-soin-couronnes.jpg",
+      "/assets/mimosa-blog-couronne-zircone-inlay.jpg",
+      "/assets/mimosa-implants-conebeam-3d.jpg",
+      "/assets/mimosa-soins-composite-3d.jpg",
+    ],
+    sidebarDetails: [
+      {
+        icon: "/assets/caliora/69de10396b8587204d65b53d_crown.svg",
+        label: "Bilan",
+        value: "Restauration ou remplacement",
+        featured: true,
+      },
+      {
+        icon: "/assets/caliora/69de103275ea304932a1e4a0_mouth-mirror.svg",
+        label: "Devis",
+        value: "Options expliquées avant le soin",
+      },
+    ],
+    contentTitle: "Couronne, bridge ou implant : à quel besoin répond chaque option ?",
+    leadParagraph:
+      "Une couronne recouvre une dent fragilisée ou constitue la partie visible d’un implant. Un bridge remplace une ou plusieurs dents manquantes en prenant appui sur les dents voisines dans sa forme classique.",
+    introParagraph:
+      "Au Quartier Mimosa à Kénitra, le bilan avec le Dr Oubaidi permet d’examiner la dent et ses appuis, de comparer les solutions et de préciser celles qui peuvent être réalisées au cabinet ou nécessitent une orientation.",
+    section1Title: "Comparer les options de prothèse dentaire",
+    bulletGroup1: [
+      "Couronne en zircone : restauration fixe qui peut recouvrir une dent dont la structure restante a besoin d’être protégée.",
+      "Bridge dentaire : remplacement fixe qui dépend de l’état et de la solidité des appuis.",
+      "Implant : racine artificielle placée dans l’os qui peut soutenir une couronne. Son indication dépend du bilan.",
+      "Prothèse amovible : solution que le patient peut retirer pour l’entretien. Elle peut être discutée selon les dents manquantes.",
+    ],
+    clinicalStepsTitle: "Préparer le bilan et le devis",
+    clinicalSteps: [
+      { number: "01", title: "Examen et imagerie si nécessaire", description: "Le dentiste examine les dents restantes et les gencives, et indique s’il faut une radiographie pour préciser le choix." },
+      { number: "02", title: "Comparaison des options", description: "Demandez quels appuis seraient utilisés, quels soins préalables seraient nécessaires et ce qu’implique l’entretien." },
+      { number: "03", title: "Devis et suivi", description: "Le devis précise la solution retenue, le nombre d’éléments, le matériau et les étapes prévues." },
+    ],
+    section2Title: "Quels éléments font varier le prix d’une prothèse ?",
+    middleParagraphs: [
+      "Le coût varie selon la solution, le nombre de dents concernées, le matériau et les actes préalables éventuels. Pour comparer deux devis, vérifiez si le provisoire et les rendez-vous de suivi sont inclus.",
+      "Si un bridge est envisagé, le bilan permet aussi de préciser si les dents voisines peuvent servir d’appui et où l’acte pourra être réalisé.",
+    ],
+    bulletGroup2: ["Nombre d’éléments à fabriquer", "Matériau et travaux préparatoires", "Provisoire et modalités de suivi"],
+    closingParagraph: "Pour votre rendez-vous, apportez vos radiographies ou anciens devis s’ils sont disponibles.",
+    relatedArticleSlugs: ["couronne-zircone-ou-inlay-ceramique", "bilan-implant-dentaire-3d-kenitra"],
+    contentLinks: [
+      { label: "Bilan et devis d’implant dentaire à Kénitra", href: "/soins/implantologie-3d-kenitra" },
+      { label: "Modalités de devis et mutuelles", href: "/tarifs-mutuelles#tableau-honoraires" },
+    ],
+    sources: [
+      { label: "NHS — Couronnes et bridges dentaires", href: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/" },
+      { label: "NHS — Prothèses dentaires amovibles", href: "https://www.nhs.uk/tests-and-treatments/dentures/" },
+    ],
+    associatedCard: {
+      tag: "Prothèse à Kénitra",
+      title: "Discuter des options et du devis",
+      description: "Prenez rendez-vous pour un bilan des dents à restaurer ou à remplacer.",
+      image: "/assets/mimosa-soin-couronnes.jpg",
+      metrics: [{ label: "Bilan", value: "Sur rendez-vous" }, { label: "Budget", value: "Devis écrit" }],
+      ctaLabel: "Voir les tarifs et modalités",
+      ctaHref: "/tarifs-mutuelles#tableau-honoraires",
+    },
+    relatedLinks: [
+      { label: "Implants dentaires", href: "/soins/implantologie-3d-kenitra", icon: "/assets/caliora/69de10396b8587204d65b53d_crown.svg" },
+      { label: "Prendre rendez-vous", href: "/contact-acces-kenitra", icon: "/assets/caliora/69de103275ea304932a1e4a0_mouth-mirror.svg" },
+    ],
+    faq: [
+      { question: "Faut-il choisir un bridge ou un implant ?", answer: "Le choix dépend notamment de l’état des dents voisines, des gencives, de l’os et de vos priorités. Le bilan permet de comparer les options, leur entretien et leur devis." },
+      { question: "Quelle différence entre un inlay et une couronne ?", answer: "Un inlay restaure une partie de la dent. Une couronne recouvre la partie visible de la dent. Les indications dépendent de la quantité de tissu sain restant." },
+      { question: "Puis-je obtenir un prix sans bilan ?", answer: "Le devis d’une prothèse dépend de la solution et des actes nécessaires. Le bilan permet de préciser le nombre d’éléments et ce qui est inclus." },
     ],
   },
 ];

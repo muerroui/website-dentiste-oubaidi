@@ -2,39 +2,40 @@ import type { MetadataRoute } from "next";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { SOINS_DATA } from "@/data/soins";
 import { ARTICLES_DATA } from "@/data/articles";
+import { ARABIC_PATHS, getLanguageAlternates } from "@/data/locales";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CLINIC_INFO.siteUrl;
-  const now = new Date("2026-11-26");
+  const updated = new Date("2026-12-02");
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/`,
-      lastModified: now,
+      lastModified: updated,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
       url: `${baseUrl}/tarifs-mutuelles`,
-      lastModified: now,
+      lastModified: updated,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/urgence-dentaire-kenitra`,
-      lastModified: now,
+      lastModified: updated,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/contact-acces-kenitra`,
-      lastModified: now,
+      lastModified: updated,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: now,
+      lastModified: updated,
       changeFrequency: "weekly",
       priority: 0.8,
     },
@@ -42,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const soinRoutes: MetadataRoute.Sitemap = SOINS_DATA.map((soin) => ({
     url: `${baseUrl}/soins/${soin.slug}`,
-    lastModified: now,
+    lastModified: updated,
     changeFrequency: "monthly",
     priority: 0.9,
   }));
@@ -54,5 +55,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...staticRoutes, ...soinRoutes, ...articleRoutes];
+  const arabicRoutes = ARABIC_PATHS.map((path) => ({
+    url: `${baseUrl}${path}`,
+    lastModified: updated,
+  }));
+
+  return [...staticRoutes, ...soinRoutes, ...articleRoutes, ...arabicRoutes].map((route) => {
+    const languages = getLanguageAlternates(new URL(route.url).pathname);
+    return languages ? { ...route, alternates: { languages } } : route;
+  });
 }

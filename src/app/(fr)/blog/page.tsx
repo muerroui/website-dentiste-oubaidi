@@ -11,9 +11,9 @@ import { BookVisitCtaSection } from "@/components/sections/BookVisitCtaSection";
 import { PageStylesheet } from "@/components/layout/PageStylesheet";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Conseils Dentiste Kénitra : Guides Santé & Esthétique | Mimosa Smile",
+  title: "Conseils dentaires : soins, implants et orthodontie | Mimosa Smile",
   description:
-    "Conseils dentiste Kénitra par le Dr. Oubaidi : guides santé bucco-dentaire et esthétique dentaire (facettes E-max, couronne zircone, implants 3D, aligneurs et gencives).",
+    "Les guides du cabinet Mimosa Smile pour préparer votre consultation : gencives, implants, couronnes, facettes et orthodontie.",
   path: "/blog",
 });
 
@@ -26,15 +26,15 @@ export default function BlogIndexPage() {
         <main className="main">
           <HeroPrimary
             title="Conseils & Santé Dentaire"
-            description="Conseils dentiste Kénitra rédigés par le Dr. Oubaidi : guides santé bucco-dentaire et esthétique dentaire pour préparer votre visite."
+            description="Comprendre les soins dentaires et préparer votre consultation, des soins des gencives aux implants et à l’orthodontie."
             imageSrc="/assets/caliora/69e3bf2140147d374a8e30b0_dentique-16.avif"
             imageAlt="Guides santé bucco-dentaire et conseils dentiste Kénitra"
             ctaLabel="Prendre rendez-vous"
             ctaHref="/contact-acces-kenitra"
             exploreHref="#articles"
-            socialProofLabel="Guides cliniques validés par le Dr. Oubaidi"
+            socialProofLabel="Les guides du cabinet Mimosa Smile"
             showAvatars={false}
-            fiveStars={true}
+            fiveStars={false}
           />
 
           <section id="articles" className="section light-strong">

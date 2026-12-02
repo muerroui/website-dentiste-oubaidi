@@ -1,21 +1,22 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { CtaButton } from "@/components/ui/CtaButton";
 
 const TREATMENT_CARDS = [
   {
-    tag: "Urgence Jour Même",
+    tag: "Urgence sur appel",
     title: "Urgence dentaire Kénitra",
     description:
-      "Prise en charge rapide pour rage de dent, abcès ou dent cassée avec tarif expliqué dès l’accueil au cabinet.",
+      "Appelez en cas de rage de dent, d’abcès ou de dent cassée pour connaître les disponibilités et les frais de consultation.",
     image: "/assets/caliora/69e0c6cccc3d18982bbe1100_dentique-15.avif",
     alt: "Urgence dentaire Kénitra tarifs transparents",
     href: "/urgence-dentaire-kenitra",
     metrics: [
-      { label: "Délai", value: "Jour même" },
+      { label: "Créneau", value: "Sur appel" },
       { label: "Confort", value: "Anesthésie douce" },
-      { label: "Tarif", value: "Annoncé dès J0" },
+      { label: "Tarif", value: "À confirmer" },
     ],
   },
   {
@@ -82,29 +83,35 @@ const FEE_ROWS: {
     category: "bilan",
     act: "Consultation & Bilan Dentaire",
     protocol:
-      "Examen complet des dents et gencives, radio numérique et compte rendu sur écran.",
-    modality: "Remise d’un devis dentaire écrit avant soin.",
+      "Examen des dents et des gencives. Une radio peut être indiquée après l’examen.",
+    modality: "Demandez le tarif du bilan et si une radio éventuelle est comprise.",
   },
   {
     category: "bilan",
     act: "Détartrage & Soin des Gencives",
     protocol:
-      "Détartrage dentaire sans douleur à eau tiède, polissage et prévention gingivale.",
-    modality: "Feuille de remboursement dentaire CNOPS CNSS remise.",
+      "Nettoyage du tartre et polissage selon l’état des dents et des gencives.",
+    modality: "Le devis dépend du soin nécessaire et du nombre éventuel de séances.",
+  },
+  {
+    category: "bilan",
+    act: "Consultation d’urgence",
+    protocol: "Examen du problème et radio si nécessaire, selon la situation.",
+    modality: "Confirmez le prix de la consultation au téléphone. Les soins supplémentaires sont chiffrés séparément.",
   },
   {
     category: "prothese",
     act: "Implant Titane & Couronne Zircone",
     protocol:
       "Étude Cone Beam 3D, pose de l’implant titane CE et couronne zircone définitive.",
-    modality: "Forfait écrit clair réglé en étapes cliniques.",
+    modality: "Le devis distingue le bilan, la pose et la restauration. Demandez ce qui est inclus à chaque étape.",
   },
   {
     category: "prothese",
     act: "Couronne Zircone / Inlay Céramique",
     protocol:
       "Empreinte optique 3D sans pâte et prothèse céramique usinée sur mesure.",
-    modality: "Tarif dentiste Kénitra validé avant préparation.",
+    modality: "Le montant varie selon la restauration retenue, les matériaux et le nombre de dents.",
   },
   {
     category: "esthetique",
@@ -118,7 +125,7 @@ const FEE_ROWS: {
     act: "Aligneurs Invisibles & Orthodontie",
     protocol:
       "Scan optique 3D, série de gouttières transparentes et contrôles périodiques.",
-    modality: "Forfait semestriel adapté à la durée du plan.",
+    modality: "Le montant dépend du plan et du suivi. Demandez si les contrôles et la contention sont compris.",
   },
 ];
 
@@ -201,16 +208,17 @@ export function TarifsTableSection() {
         <div className="primary-content-block">
           <div className="primary-content-title">
             <h2 className="heading is-medium">
-              Tarif dentiste Kénitra &amp; modalités de remboursement
+              Ce qui détermine le prix des soins
             </h2>
           </div>
           <p
             className="paragraph is-large"
             style={{ marginTop: "0.75rem", marginBottom: "2rem" }}
           >
-            Sélectionnez une spécialité pour consulter le protocole inclus dans
-            votre devis dentaire écrit avant soin. Dossiers de remboursement
-            dentaire CNOPS, CNSS et mutuelle Maroc remis systématiquement.
+            Le cabinet confirme le tarif de consultation sur demande. Pour les
+            soins proposés après le bilan, le devis écrit précise les actes et
+            ce qu’ils comprennent. Demandez les justificatifs nécessaires à
+            votre dossier et vérifiez les conditions auprès de votre organisme.
           </p>
         </div>
 
@@ -246,8 +254,8 @@ export function TarifsTableSection() {
             <thead>
               <tr>
                 <th>Acte ou Spécialité</th>
-                <th>Protocole Clinique Inclus</th>
-                <th>Modalités de Devis</th>
+                <th>Ce que le soin peut comprendre</th>
+                <th>Ce qui fait varier le devis</th>
               </tr>
             </thead>
             <tbody>
@@ -263,6 +271,15 @@ export function TarifsTableSection() {
             </tbody>
           </table>
         </div>
+        <p className="paragraph" style={{ marginTop: "1.5rem" }}>
+          <Link href="/soins/protheses-dentaires-kenitra" style={{ textDecoration: "underline" }}>
+            Comparer les options de prothèse dentaire
+          </Link>
+          {" · "}
+          <Link href="/contact-acces-kenitra" style={{ textDecoration: "underline" }}>
+            Demander le tarif d’une consultation
+          </Link>
+        </p>
       </div>
     </section>
   );

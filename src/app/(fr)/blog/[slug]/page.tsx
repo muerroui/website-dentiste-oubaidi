@@ -53,10 +53,19 @@ export default async function BlogArticlePage({
         dateModified: article.updatedAt,
         image: `${CLINIC_INFO.siteUrl}${article.heroImage}`,
         url: `${CLINIC_INFO.siteUrl}/blog/${article.slug}`,
-        author: {
-          "@type": "Physician",
-          name: CLINIC_INFO.doctorName,
-        },
+        author: article.byClinic
+          ? {
+              "@type": "Organization",
+              "@id": CLINIC_INFO.siteUrl + "/#clinic",
+              name: CLINIC_INFO.brandName,
+            }
+          : {
+              "@type": "Person",
+              name: CLINIC_INFO.doctorName,
+              jobTitle: "Chirurgien-dentiste",
+              url: CLINIC_INFO.siteUrl + "/contact-acces-kenitra#dr-oubaidi",
+            },
+        ...(article.sources && { citation: article.sources.map((source) => source.href) }),
         publisher: {
           "@id": `${CLINIC_INFO.siteUrl}/#clinic`,
         },

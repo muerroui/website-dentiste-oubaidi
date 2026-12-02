@@ -44,6 +44,49 @@ html:root {
   text-transform: uppercase;
 }
 
+.nav-actions {
+  position: absolute;
+  inset-block-start: var(--layout-core-sizes--nav-gap);
+  inset-inline-end: var(--layout-core-sizes--nav-gap);
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-actions .burger-menu {
+  position: static;
+  margin-inline-end: 0;
+}
+
+.nav-language {
+  display: inline-grid;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.65rem;
+  place-items: center;
+  border-radius: var(--layout-core-sizes--radius-default);
+  background: var(--mimosa-sage-card);
+  color: var(--mimosa-forest);
+  font: 600 0.9rem/1.2 system-ui, sans-serif;
+}
+
+.nav-language:hover {
+  background: var(--mimosa-paper);
+}
+
+@media (max-width: 400px) {
+  .nav-actions .burger-menu {
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 0.65rem;
+  }
+
+  .nav-actions .burger-menu .nav-text {
+    display: none;
+  }
+}
+
 .hero-primary .heading.is-hero-primary-title {
   font-family: var(--font-mimosa-display), Georgia, serif;
   letter-spacing: -0.035em;

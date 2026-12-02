@@ -39,7 +39,7 @@ export function BlogPreviewSection() {
           <div className="featured-blog-list">
             <div className="blog-cards-wrap w-dyn-list">
               <div role="list" className="blog-cards-list w-dyn-items">
-                {others.map((article) => (
+                {others.slice(0, 4).map((article) => (
                   <ArticleCard
                     key={article.slug}
                     article={article}

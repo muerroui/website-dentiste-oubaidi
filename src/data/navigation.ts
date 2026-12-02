@@ -50,6 +50,12 @@ export const NAV_SOINS: MegaMenuSoinItem[] = [
     href: "/soins/orthodontie-aligneurs-kenitra",
     image: "/assets/mimosa-spec-orthodontie.jpg",
   },
+  {
+    title: "Prothèses dentaires",
+    description: "Couronnes, bridges et bilan des solutions de remplacement.",
+    href: "/soins/protheses-dentaires-kenitra",
+    image: "/assets/mimosa-soin-couronnes.jpg",
+  },
 ];
 
 export const NAV_QUICK_ACTIONS: MegaMenuQuickAction[] = [];
@@ -84,6 +90,7 @@ export const FOOTER_LINK_GROUPS: { title: string; links: NavLinkItem[] }[] = [
       { label: "Soins & Prévention", href: "/soins/soins-conservateurs-kenitra" },
       { label: "Implants & Zircone", href: "/soins/implantologie-3d-kenitra" },
       { label: "Aligneurs & Orthodontie", href: "/soins/orthodontie-aligneurs-kenitra" },
+      { label: "Prothèses dentaires", href: "/soins/protheses-dentaires-kenitra" },
     ],
   },
 ];

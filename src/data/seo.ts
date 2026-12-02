@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CLINIC_INFO } from "./clinic-info";
+import { getLanguageAlternates, type SiteLanguage } from "./locales";
 
 interface BuildMetadataOptions {
   title: string;
@@ -7,6 +8,7 @@ interface BuildMetadataOptions {
   path: string;
   type?: "website" | "article";
   image?: string;
+  language?: SiteLanguage;
 }
 
 export function buildPageMetadata({
@@ -15,6 +17,7 @@ export function buildPageMetadata({
   path,
   type = "website",
   image = `${CLINIC_INFO.siteUrl}/assets/mimosa-hero-kenitra.jpg`,
+  language = "fr-MA",
 }: BuildMetadataOptions): Metadata {
   const canonicalUrl =
     path === "/" ? `${CLINIC_INFO.siteUrl}/` : `${CLINIC_INFO.siteUrl}${path}`;
@@ -32,10 +35,11 @@ export function buildPageMetadata({
     },
     alternates: {
       canonical: canonicalUrl,
+      languages: getLanguageAlternates(path),
     },
     openGraph: {
       type,
-      locale: "fr_MA",
+      locale: language.replace("-", "_"),
       siteName: CLINIC_INFO.fullName,
       title,
       description,

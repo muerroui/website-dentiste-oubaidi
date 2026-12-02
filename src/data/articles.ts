@@ -1,4 +1,9 @@
-export type ArticleCategory = "Prothèse & Implants" | "Prévention & Hygiène";
+export type ArticleCategory =
+  | "Prothèse & Implants"
+  | "Prévention & Hygiène"
+  | "Esthétique dentaire"
+  | "Orthodontie"
+  | "Urgences & Douleurs";
 
 export interface ArticleSection {
   h2: string;
@@ -27,6 +32,7 @@ export interface ArticleData {
   seoDescription: string;
   heroImage: string;
   heroAlt: string;
+  inlineImageAlt?: string;
   galleryImages: [string, string, string, string];
   sidebarSummary: {
     pole: string;
@@ -44,7 +50,10 @@ export interface ArticleData {
     href: string;
     ctaLabel: string;
   };
-  faq: ArticleFaqItem[];
+  faq?: ArticleFaqItem[];
+  sources?: { label: string; href: string }[];
+  relatedLinks?: { label: string; href: string }[];
+  byClinic?: boolean;
 }
 
 export const ARTICLES_DATA: ArticleData[] = [
@@ -54,16 +63,8 @@ export const ARTICLES_DATA: ArticleData[] = [
     category: "Prothèse & Implants",
     readingTime: "4 min",
     publishedAt: "2026-09-12",
-    updatedAt: "2026-10-18",
-    excerpt:
-      "Découvrez la différence couronne et inlay pour réparer une dent abîmée sans couronne ou poser une prothèse dentaire fixe à Kénitra.",
-    seoTitle:
-      "Inlay-Onlay Céramique ou Couronne Zircone à Kénitra ? | Mimosa Smile",
-    seoDescription:
-      "Conseils du Dr. Oubaidi sur la différence couronne et inlay : comment réparer une dent abîmée sans couronne ou choisir une couronne zircone fixe à Kénitra.",
     heroImage: "/assets/mimosa-blog-couronne-zircone-inlay.jpg",
-    heroAlt:
-      "Guide clinique couronne zircone et inlay-onlay céramique au cabinet Mimosa Smile",
+    heroAlt: "Guide clinique couronne zircone et inlay-onlay céramique au cabinet Mimosa Smile",
     galleryImages: [
       "/assets/mimosa-blog-couronne-zircone-inlay.jpg",
       "/assets/mimosa-soin-couronnes.jpg",
@@ -77,86 +78,64 @@ export const ARTICLES_DATA: ArticleData[] = [
       devis: "Devis détaillé préalable",
       duration: "2 visites au cabinet",
     },
-    leadTitle:
-      "Préférer l’option prothétique la plus conservatrice selon l’état de votre dent",
-    leadIntro:
-      "Face à une molaire creusée par une ancienne carie ou un plombage fracturé, deux options fiables permettent une reconstruction durable : l’inlay-onlay céramique ou la couronne zircone.",
+    excerpt: "Un inlay-onlay restaure une partie de la dent. Une couronne recouvre sa partie visible. L’état de la dent guide le choix.",
+    seoTitle: "Inlay-onlay ou couronne zircone à Kénitra ? | Mimosa Smile",
+    seoDescription: "Inlay, onlay et couronne zircone : comprenez les différences, les indications et les questions à poser avant votre consultation à Kénitra.",
+    leadTitle: "Deux façons de restaurer une dent abîmée",
+    leadIntro: "La quantité de dent saine restante, la présence d’une fissure et les forces exercées pendant la mastication orientent le choix de la restauration.",
     sections: [
       {
-        h2: "Réparer une dent abîmée sans couronne avec l’inlay-onlay céramique",
+        h2: "Quand envisager un inlay-onlay ?",
         paragraphs: [
-          "L’inlay-onlay céramique est une pièce de précision collée uniquement sur la partie manquante de la dent. Il permet de réparer dent abîmée sans couronne complète lorsque les parois restent solides.",
-        ],
-        h3s: [
-          {
-            title: "Comment savoir s’il convient à votre dent ?",
-            body: "Dès que la dent demeure vivante avec des parois suffisamment résistantes pour la mastication, cette approche biomimétique garde le nerf intact.",
-          },
-          {
-            title: "Pourquoi cette différence couronne et inlay compte",
-            body: "Par rapport à un simple composite étendu, l’inlay offre une excellente étanchéité tout en conservant entre 60 et 75 % de votre émail et dentine sains.",
-          },
-        ],
-        bullets: [
-          "Conservation de la vitalité nerveuse sans dévitalisation inutile",
-          "Prise d’empreinte optique 3D confortable sans pâte",
-          "Finition céramique fondue à la teinte exacte de vos dents",
-        ],
+          "L’inlay s’insère dans la cavité. L’onlay peut aussi recouvrir une ou plusieurs pointes de la dent, les cuspides. Lorsque la dent garde suffisamment de structure, cette restauration partielle peut permettre de préserver davantage de tissu.",
+        ]
       },
       {
-        h2: "La couronne zircone : la prothèse dentaire fixe pour dents fragiles",
+        h2: "Quand une couronne peut-elle être préférable ?",
         paragraphs: [
-          "Quand une dent a perdu la majorité de ses parois ou a subi un traitement de canal, la couronne zircone encercle toute sa surface pour éviter une fracture sous la mastication.",
-        ],
-        h3s: [
-          {
-            title: "Les atouts d’une prothèse dentaire fixe Kénitra sans métal",
-            body: "En remplaçant l’ancien alliage métallique par de la zircone biocompatible, la gencive reste rose et saine sans jamais afficher de bordure sombre.",
-          },
-        ],
-        bullets: [
-          "Solidité mécanique optimale pour les dents du fond",
-          "Tolérance biologique parfaite au contact de la gencive",
-          "Solution privilégiée aussi sur un implant dentaire 3D",
-        ],
+          "La couronne recouvre la partie visible d’une dent préparée. Elle peut être envisagée pour une dent très fragilisée, selon ce que montre l’examen. La zircone fait partie des matériaux possibles.",
+          "Une dent absente relève d’un autre bilan : le dentiste évalue les options de remplacement, par exemple une couronne sur implant ou, selon la situation, un bridge.",
+        ]
+      },
+      {
+        h2: "Que demander avant le devis ?",
+        paragraphs: [
+          "Demandez quelle partie de la dent peut être préservée, quel matériau est adapté, si un soin préalable est nécessaire et ce que le devis comprend. L’entretien et les contrôles contribuent à la durée de vie de la restauration.",
+        ]
       },
     ],
     relatedSoin: {
-      title: "Explorer nos soins conservateurs & prothèse fixe à Kénitra",
-      description:
-        "Le Dr. Oubaidi examine votre radio numérique pour déterminer si un inlay-onlay céramique ou une couronne zircone protège le mieux votre dent.",
-      href: "/soins/soins-conservateurs-kenitra",
-      ctaLabel: "Voir Soins & Prévention",
+      title: "Prothèses dentaires à Kénitra",
+      description: "Comprendre les indications d’une couronne, d’un bridge et des autres prothèses avant le bilan.",
+      href: "/soins/protheses-dentaires-kenitra",
+      ctaLabel: "Voir les prothèses dentaires",
     },
-    faq: [
+    relatedLinks: [
       {
-        question: "Quelle longévité espérer d’une couronne zircone ou d’un inlay céramique ?",
-        answer:
-          "Avec un brossage biquotidien soigneux et un détartrage annuel au cabinet, un inlay-onlay céramique ou une couronne zircone reste stable durant 10 à 20 ans.",
+        label: "Comprendre les étapes de l’implant dentaire",
+        href: "/soins/implantologie-3d-kenitra",
       },
       {
-        question: "Est-il obligatoire de dévitaliser avant de réparer une dent abîmée sans couronne ?",
-        answer:
-          "Jamais d’office. Tant que le nerf est sain, le Dr. Oubaidi préserve la vitalité de la dent grâce à un inlay-onlay céramique protecteur.",
-      },
+        label: "Comprendre les devis et la mutuelle",
+        href: "/tarifs-mutuelles#tableau-honoraires",
+      }
     ],
+    sources: [
+      {
+        label: "NHS — Soins et restaurations dentaires",
+        href: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      }
+    ],
+    updatedAt: "2026-12-02",
   },
   {
     slug: "facettes-emax-ou-composite-esthetique",
-    title: "Facette E-max ou composite : embellir sans tailler l’émail",
-    category: "Prothèse & Implants",
+    title: "Facette E-max ou composite : que choisir ?",
+    category: "Esthétique dentaire",
     readingTime: "5 min",
     publishedAt: "2026-09-24",
-    updatedAt: "2026-10-22",
-    excerpt:
-      "Faut-il choisir une facette pelliculaire céramique ou un composite stratifié esthétique ? Comparatif et durée de vie facette E-max.",
-    seoTitle:
-      "Facette E-max ou Composite Stratifié Esthétique à Kénitra | Mimosa Smile",
-    seoDescription:
-      "Comparatif facette E-max ou composite au cabinet Mimosa Smile Kénitra : facette dentaire sans tailler l’émail, durée de vie facette E-max et rendu naturel.",
     heroImage: "/assets/mimosa-blog-facettes-emax-composite.jpg",
-    heroAlt:
-      "Comparatif facette pelliculaire céramique E-max et composite stratifié esthétique",
+    heroAlt: "Comparatif facette pelliculaire céramique E-max et composite stratifié esthétique",
     galleryImages: [
       "/assets/mimosa-blog-facettes-emax-composite.jpg",
       "/assets/mimosa-soin-facettes.jpg",
@@ -164,88 +143,66 @@ export const ARTICLES_DATA: ArticleData[] = [
       "/assets/mimosa-facettes-blanchiment-3d.jpg",
     ],
     sidebarSummary: {
-      pole: "Prothèse & Implants",
+      pole: "Esthétique dentaire",
       expertise: "Sourire peu invasif",
       keyIndicator: "Essai mock-up préalable",
       devis: "Tarif écrit par dent",
       duration: "1 à 3 visites",
     },
-    leadTitle:
-      "Embellir l’harmonie du sourire tout en préservant l’émail dentaire naturel",
-    leadIntro:
-      "Réparer une incisive ébréchée, fermer un léger espace ou éclaircir la teinte n’oblige plus à mutiler les dents. Choisir entre facette E-max ou composite dépend de votre objectif au Quartier Mimosa.",
+    excerpt: "Pour corriger un éclat, une forme ou une teinte, comparez le composite, la facette céramique et la préparation de la dent.",
+    seoTitle: "Facette E-max ou composite à Kénitra ? | Mimosa Smile",
+    seoDescription: "Comparez facettes E-max et composite : préparation de la dent, entretien, rendu et devis avant un traitement esthétique à Kénitra.",
+    leadTitle: "Le choix commence par l’examen de la dent",
+    leadIntro: "Pour un éclat limité, un défaut de forme ou une gêne liée à la couleur, le dentiste regarde l’émail, l’occlusion et l’état des gencives avant de présenter les options.",
     sections: [
       {
-        h2: "Le composite stratifié esthétique : rapide et ciblé en une visite",
+        h2: "Le composite pour une correction ciblée",
         paragraphs: [
-          "Modelé directement par le praticien au fauteuil, le composite stratifié esthétique reconstitue un angle fracturé ou masque une petite dysharmonie en gardant 100 % de l’émail intact.",
-        ],
-        h3s: [
-          {
-            title: "Atouts et limites du composite esthétique",
-            body: "Abordable, modulable et facile à retoucher, la résine reste toutefois sensible aux colorants (thé, café) et demande souvent un repolissage après 4 à 6 ans.",
-          },
-        ],
-        bullets: [
-          "Soin réalisé en un seul rendez-vous sans étape prothétique",
-          "Aucune préparation invasive de la dent d’origine",
-          "Solution idéale sur une ou deux dents ou chez le jeune patient",
-        ],
+          "La résine composite est modelée directement sur la dent. Elle peut convenir à un petit éclat ou à une modification de forme. Selon la situation, la préparation est limitée. Le matériau peut se teinter ou nécessiter des retouches au fil du temps.",
+        ]
       },
       {
-        h2: "La facette pelliculaire céramique E-max : éclat durable et sur mesure",
+        h2: "La facette E-max pour une restauration céramique sur mesure",
         paragraphs: [
-          "Taillée sur mesure en disilicate de lithium à une épaisseur de 0,3 mm, la facette pelliculaire céramique autorise souvent une facette dentaire sans tailler l'émail tout en conservant sa brillance.",
-        ],
-        h3s: [
-          {
-            title: "Validation par essai et durée de vie facette E-max",
-            body: "Un essayage provisoire en bouche valide votre sourire avant le collage définitif. Bien entretenue, la durée de vie facette E-max dépasse couramment 12 à 15 ans.",
-          },
-        ],
-        bullets: [
-          "Couleur inaltérable qui ne se tache pas avec les boissons",
-          "Collage pelliculaire respectant la vitalité dentaire",
-          "Esthétique translucide proche de l’émail naturel",
-        ],
+          "Une facette recouvre la face visible de la dent. Selon sa position, son volume et sa teinte, le dentiste peut proposer une préparation de l’émail. Si de l’émail doit être retiré, ce geste est irréversible.",
+          "Demandez si un essayage est indiqué, quelle préparation est prévue et comment entretenir les facettes. Les habitudes comme le grincement des dents peuvent influencer le choix.",
+        ]
+      },
+      {
+        h2: "Où se place le blanchiment ?",
+        paragraphs: [
+          "Un éclaircissement agit sur les dents naturelles. Une facette ou un composite déjà en place ne s’éclaircit pas de la même façon, d’où l’intérêt de discuter de l’ordre des soins avant de choisir la teinte d’une restauration.",
+        ]
       },
     ],
     relatedSoin: {
-      title: "Découvrir nos facettes céramiques E-max à Kénitra",
-      description:
-        "Consultez le protocole complet de facette dentaire sans tailler l’émail avec essai mock-up et blanchiment médical.",
+      title: "Facettes et blanchiment dentaire à Kénitra",
+      description: "Le bilan permet de discuter de votre objectif et de la préparation nécessaire, dent par dent.",
       href: "/soins/facettes-esthetique-kenitra",
-      ctaLabel: "Voir Esthétique & Facettes",
+      ctaLabel: "Voir les soins esthétiques",
     },
-    faq: [
+    relatedLinks: [
       {
-        question: "Faut-il privilégier facette E-max ou composite avec un éclaircissement ?",
-        answer:
-          "Nous commençons souvent par un éclaircissement médical global, puis réalisons une facette pelliculaire céramique ou un composite stratifié esthétique sur la teinte obtenue.",
-      },
-      {
-        question: "Quelle est la durée de vie facette E-max et risque-t-elle de tomber ?",
-        answer:
-          "Collée sous champ isolé sur de l’émail sain, la facette pelliculaire forme une fusion durable offrant une durée de vie facette E-max de 12 à 15 ans et plus.",
-      },
+        label: "Comprendre les devis et la mutuelle",
+        href: "/tarifs-mutuelles#tableau-honoraires",
+      }
     ],
+    sources: [
+      {
+        label: "NHS — Soins et restaurations dentaires",
+        href: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      }
+    ],
+    updatedAt: "2026-12-02",
   },
   {
     slug: "aligneurs-invisibles-ou-appareil-discret",
-    title: "Gouttière orthodontique ou appareil discret adulte et ado",
-    category: "Prévention & Hygiène",
+    title: "Aligneurs transparents ou bagues céramiques : que choisir ?",
+    category: "Orthodontie",
     readingTime: "4 min",
     publishedAt: "2026-10-03",
-    updatedAt: "2026-10-28",
-    excerpt:
-      "Orthodontie invisible à Kénitra : comparatif entre aligneurs invisibles adulte ado, gouttière transparente et durée du traitement.",
-    seoTitle:
-      "Aligneurs Invisibles Adulte Ado & Gouttière Transparente Kénitra | Mimosa Smile",
-    seoDescription:
-      "Orthodontie invisible Kénitra : comment choisir entre gouttière orthodontique transparente et bagues céramiques ? Durée traitement aligneur dentaire et conseils.",
     heroImage: "/assets/mimosa-blog-aligneurs-invisibles.jpg",
-    heroAlt:
-      "Gouttière orthodontique transparente et aligneurs invisibles pour adulte et ado",
+    heroAlt: "Gouttière orthodontique transparente et aligneurs invisibles pour adulte et ado",
     galleryImages: [
       "/assets/mimosa-blog-aligneurs-invisibles.jpg",
       "/assets/mimosa-spec-orthodontie.jpg",
@@ -253,88 +210,65 @@ export const ARTICLES_DATA: ArticleData[] = [
       "/assets/mimosa-facettes-scanner-3d.jpg",
     ],
     sidebarSummary: {
-      pole: "Prévention & Hygiène",
+      pole: "Orthodontie",
       expertise: "Aligneurs & Orthodontie",
       keyIndicator: "Empreinte sans pâte",
       devis: "Devis semestriel écrit",
       duration: "6 à 18 mois environ",
     },
-    leadTitle:
-      "Corriger l’alignement dentaire discrètement pour faciliter l’hygiène quotidienne",
-    leadIntro:
-      "L’orthodontie invisible Kénitra s’adresse désormais autant aux actifs qu’aux lycéens : choisir entre aligneurs invisibles adulte ado et attaches céramiques dépend de la complexité du mouvement.",
+    excerpt: "Comparez le port, l’entretien et le suivi des gouttières amovibles et des bagues céramiques, pour adultes et adolescents.",
+    seoTitle: "Aligneurs transparents ou bagues à Kénitra ? | Mimosa Smile",
+    seoDescription: "Gouttières amovibles ou appareil fixe ? Comparez les contraintes au quotidien, le bilan, la durée et la contention en orthodontie à Kénitra.",
+    leadTitle: "Comparer les appareils en tenant compte du quotidien",
+    leadIntro: "Les gouttières transparentes et les bagues céramiques répondent à des besoins différents. Le bilan analyse la position des dents, la façon dont elles se rencontrent et les déplacements à réaliser.",
     sections: [
       {
-        h2: "La gouttière orthodontique transparente : confort et discrétion",
+        h2: "Aligneurs transparents : un appareil amovible",
         paragraphs: [
-          "Réalisée sur mesure d’après un scan optique 3D, la gouttière orthodontique transparente se porte 22 heures par jour et s’enlève simplement pour manger ou brosser les dents.",
-        ],
-        h3s: [
-          {
-            title: "Pour qui les aligneurs sont-ils indiqués ?",
-            body: "Ils répondent idéalement aux adultes et adolescents rigoureux désirant un alignement discret sans modifier leurs habitudes alimentaires ni leur hygiène.",
-          },
-        ],
-        bullets: [
-          "Quasi imperceptibles au travail ou lors des échanges",
-          "Liberté alimentaire totale puisque amovibles aux repas",
-          "Aucun fil métallique susceptible de blesser les joues",
-        ],
+          "Les gouttières se retirent pour manger et se brosser les dents. Le dentiste précise la durée de port quotidienne, la fréquence de changement et les consignes d’entretien. Un port régulier est nécessaire pour suivre le plan prévu.",
+        ]
       },
       {
-        h2: "Bagues céramiques et durée traitement aligneur dentaire : ce qu’il faut savoir",
+        h2: "Bagues en céramique : un appareil fixe",
         paragraphs: [
-          "Pour certains déplacements radiculaires complexes, les attaches en céramique teinte dent gardent une grande efficacité tout en restant bien plus discrètes que le métal.",
-        ],
-        h3s: [
-          {
-            title: "Stabiliser les dents après l’orthodontie",
-            body: "Une fois la durée traitement aligneur dentaire achevée, un fil de contention collé ou une gouttière nocturne empêche les dents de bouger à nouveau.",
-          },
-        ],
-        bullets: [
-          "Action continue adaptée aux malpositions importantes",
-          "Céramique translucide respectant l’esthétique du sourire",
-          "Contrôle carieux et détartrage complet réalisés avant le départ",
-        ],
+          "Les attaches restent en place pendant le repas et le brossage. Elles peuvent être proposées pour certains mouvements et demandent un nettoyage attentif autour des bagues et du fil. Le choix dépend de l’examen et des objectifs du traitement.",
+        ]
+      },
+      {
+        h2: "Durée, contrôles et contention",
+        paragraphs: [
+          "La durée et la fréquence des visites se discutent à partir du bilan. Après la phase active, la contention aide à maintenir l’alignement obtenu. Demandez si elle est incluse dans le devis et quelles seront les consignes de port.",
+        ]
       },
     ],
     relatedSoin: {
-      title: "Consulter notre pôle Orthodontie invisible à Kénitra",
-      description:
-        "Planifiez votre empreinte optique 3D au Quartier Mimosa et visualisez l’évolution de votre futur alignement dentaire.",
+      title: "Orthodontie et aligneurs à Kénitra",
+      description: "Découvrez le bilan et le suivi prévus pour les adultes et les adolescents.",
       href: "/soins/orthodontie-aligneurs-kenitra",
-      ctaLabel: "Voir Aligneurs & Orthodontie",
+      ctaLabel: "Voir les options d’orthodontie",
     },
-    faq: [
+    relatedLinks: [
       {
-        question: "Un détartrage est-il prévu avant une gouttière orthodontique transparente ?",
-        answer:
-          "Oui. Avant de lancer des aligneurs invisibles adulte ado, nous vérifions systématiquement l’absence de tartre et de caries pour déplacer les dents sur un terrain sain.",
-      },
-      {
-        question: "Quelle est la durée traitement aligneur dentaire et le rythme des visites ?",
-        answer:
-          "Le traitement dure généralement entre 6 et 18 mois selon l’ampleur des corrections, avec des contrôles rapides toutes les 6 à 8 semaines à Kénitra.",
-      },
+        label: "Comprendre les devis et la mutuelle",
+        href: "/tarifs-mutuelles#tableau-honoraires",
+      }
     ],
+    sources: [
+      {
+        label: "NHS — Soins et restaurations dentaires",
+        href: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      }
+    ],
+    updatedAt: "2026-12-02",
   },
   {
     slug: "bilan-implant-dentaire-3d-kenitra",
-    title: "Les étapes du bilan implant dentaire 3D Cone Beam à Kénitra",
+    title: "Bilan avant un implant dentaire à Kénitra : examen et imagerie 3D",
     category: "Prothèse & Implants",
     readingTime: "5 min",
     publishedAt: "2026-10-10",
-    updatedAt: "2026-11-02",
-    excerpt:
-      "Déroulement du bilan implant dentaire 3D Kénitra : scanner dentaire Cone Beam 3D, étapes pose implant dentaire et chirurgie douce.",
-    seoTitle:
-      "Bilan Implant Dentaire 3D Kénitra : Scanner Cone Beam & Étapes | Mimosa Smile",
-    seoDescription:
-      "Comment se passe un bilan implant dentaire 3D Kénitra ? Décryptage du scanner dentaire Cone Beam 3D, des étapes pose implant dentaire et de la chirurgie sans douleur.",
     heroImage: "/assets/mimosa-blog-bilan-implant-3d.jpg",
-    heroAlt:
-      "Examen sur scanner dentaire Cone Beam 3D pour implant à Kénitra",
+    heroAlt: "Examen sur scanner dentaire Cone Beam 3D pour implant à Kénitra",
     galleryImages: [
       "/assets/mimosa-blog-bilan-implant-3d.jpg",
       "/assets/mimosa-spec-implants.jpg",
@@ -348,54 +282,54 @@ export const ARTICLES_DATA: ArticleData[] = [
       devis: "Devis écrit par étape",
       duration: "Séance de 30 à 45 min",
     },
-    leadTitle:
-      "Préparer chaque implant dentaire grâce à l’imagerie 3D avant le jour de la pose",
-    leadIntro:
-      "Remplacer une dent manquante offre un confort durable lorsqu’on prépare soigneusement l’intervention. Voici comment se déroule un bilan implant dentaire 3D Kénitra.",
+    excerpt: "Ce que le dentiste évalue avant la pose, quand une imagerie 3D aide et quelles étapes doivent figurer dans le devis.",
+    seoTitle: "Bilan implant dentaire à Kénitra : examen et 3D | Mimosa Smile",
+    seoDescription: "Que comprend un bilan implantaire à Kénitra ? Examen des gencives, imagerie Cone Beam si indiquée, volume osseux et devis du traitement.",
+    leadTitle: "Évaluer les possibilités avant de planifier un implant",
+    leadIntro: "Le bilan porte sur la dent manquante ou à remplacer, l’état bucco-dentaire et les antécédents médicaux. Il sert à établir si un implant convient et quelles autres options peuvent être discutées.",
     sections: [
       {
-        h2: "1. Questionnaire de santé et examen bucco-dentaire complet",
+        h2: "Examen et informations à apporter",
         paragraphs: [
-          "Le Dr. Oubaidi vérifie vos antécédents médicaux généraux (traitements, équilibre glycémique, tabac) et mesure l’espace prothétique disponible entre les dents voisines.",
-        ],
-        h3s: [
-          {
-            title: "Préparer une chirurgie implantaire sans douleur Kénitra",
-            body: "Un assainissement gingival ou le soin d’une carie voisine est toujours réalisé avant l’acte pour garantir une cicatrisation propre autour de l’implant.",
-          },
-        ],
+          "Indiquez vos traitements, antécédents, allergies et habitudes comme le tabac. Apportez vos anciens clichés si vous en avez. Le dentiste regarde les gencives, les dents voisines et la place disponible pour la future prothèse. Si des soins préalables sont indiqués, leur ordre est précisé.",
+        ]
       },
       {
-        h2: "2. Scanner dentaire Cone Beam 3D et étapes pose implant dentaire",
+        h2: "Imagerie Cone Beam et volume osseux",
         paragraphs: [
-          "Le scanner dentaire Cone Beam 3D cartographie en trois dimensions l’épaisseur et la densité de l’os, tout en repérant les sinus et les nerfs au dixième de millimètre.",
-        ],
-        bullets: [
-          "Sélection millimétrée de la taille de l’implant en titane certifié CE",
-          "Vérification d’un éventuel comblement osseux préalable si l’os est fin",
-          "Présentation écrite du devis détaillant les étapes pose implant dentaire",
-        ],
+          "Une imagerie 3D peut être indiquée pour apprécier le volume osseux et la proximité de structures comme un nerf ou un sinus. Si le volume paraît insuffisant, le dentiste discute d’une augmentation osseuse, d’une autre option de remplacement ou d’une orientation, selon le cas.",
+        ]
+      },
+      {
+        h2: "Bilan, pose et couronne sont des étapes distinctes",
+        paragraphs: [
+          "Le bilan précède la décision. Si l’implant est retenu, la racine artificielle est posée avant la prothèse définitive. Demandez quels examens, soins préalables, composants prothétiques et contrôles sont compris dans le devis.",
+        ]
       },
     ],
     relatedSoin: {
-      title: "Voir notre protocole Implantologie 3D à Kénitra",
-      description:
-        "Découvrez les avantages de l’implant titane CE et de la couronne zircone avec devis clair échelonné.",
+      title: "Implants dentaires à Kénitra",
+      description: "Consultez les étapes de la pose, de la cicatrisation et de la couronne sur implant.",
       href: "/soins/implantologie-3d-kenitra",
-      ctaLabel: "Voir Implants & Zircone",
+      ctaLabel: "Voir les implants dentaires",
     },
-    faq: [
+    relatedLinks: [
       {
-        question: "Le bilan implant dentaire 3D Kénitra est-il utile pour une extraction ancienne ?",
-        answer:
-          "Indispensable. Quand une dent manque depuis des années, l’os peut s’être aminci : le scanner dentaire Cone Beam 3D indique si l’implant est posable d’emblée ou après renforcement.",
+        label: "Comparer les prothèses dentaires",
+        href: "/soins/protheses-dentaires-kenitra",
       },
       {
-        question: "La chirurgie implantaire sans douleur Kénitra assure-t-elle une longue durée ?",
-        answer:
-          "Oui. Posé sous anesthésie locale complète après étude 3D et entretenu par un suivi annuel, un implant titane affiche plus de 95 % de réussite à long terme.",
-      },
+        label: "Comprendre les devis et la mutuelle",
+        href: "/tarifs-mutuelles#tableau-honoraires",
+      }
     ],
+    sources: [
+      {
+        label: "Mayo Clinic — Chirurgie implantaire et greffe osseuse",
+        href: "https://www.mayoclinic.org/tests-procedures/dental-implant-surgery/about/pac-20384622",
+      }
+    ],
+    updatedAt: "2026-12-02",
   },
   {
     slug: "saignements-gencives-quand-consulter",
@@ -403,16 +337,8 @@ export const ARTICLES_DATA: ArticleData[] = [
     category: "Prévention & Hygiène",
     readingTime: "4 min",
     publishedAt: "2026-10-19",
-    updatedAt: "2026-11-05",
-    excerpt:
-      "Comment arrêter le saignement des gencives ? Comprendre le traitement gingivite parodontite et le détartrage soin des gencives.",
-    seoTitle:
-      "Gencive Qui Saigne au Brossage : Soin & Gingivite à Kénitra | Mimosa Smile",
-    seoDescription:
-      "Gencive qui saigne au brossage ? Comment arrêter le saignement des gencives avec un traitement gingivite parodontite et détartrage soin des gencives Kénitra.",
     heroImage: "/assets/mimosa-blog-saignements-gencives.jpg",
-    heroAlt:
-      "Bilan parodontal et soin des gencives qui saignent à Kénitra",
+    heroAlt: "Bilan parodontal et soin des gencives qui saignent à Kénitra",
     galleryImages: [
       "/assets/mimosa-blog-saignements-gencives.jpg",
       "/assets/mimosa-soins-composite-3d.jpg",
@@ -426,57 +352,124 @@ export const ARTICLES_DATA: ArticleData[] = [
       devis: "Bilan parodontal précis",
       duration: "Visite de 45 min",
     },
-    leadTitle:
-      "Traiter une gencive qui saigne au brossage tôt évite l’atteinte de l’os",
-    leadIntro:
-      "On banalise souvent une gencive qui saigne au brossage ou en croquant dans un fruit. Or une gencive en bonne santé demeure ferme, rose pâle et ne saigne jamais au contact.",
+    excerpt: "Un saignement qui revient mérite un bilan. Repérez les signes à décrire au dentiste et comprenez la place du détartrage.",
+    seoTitle: "Gencives qui saignent : quand consulter à Kénitra ? | Mimosa Smile",
+    seoDescription: "Saignements au brossage : causes possibles, signes à signaler et bilan des gencives avant un éventuel détartrage à Kénitra.",
+    leadTitle: "Un saignement répété mérite un examen",
+    leadIntro: "Le saignement peut être un signe d’inflammation des gencives. Signalez sa fréquence au dentiste, ainsi que toute douleur, mauvaise haleine persistante ou mobilité dentaire.",
     sections: [
       {
-        h2: "Traitement gingivite parodontite : distinguer les deux stades",
+        h2: "Gingivite et parodontite : quelle différence ?",
         paragraphs: [
-          "Lorsque le tartre stagne au collet des dents, il déclenche une gingivite : une inflammation superficielle qui guérit vite grâce à un détartrage et soin des gencives Kénitra.",
-        ],
-        h3s: [
-          {
-            title: "Symptômes nécessitant un bilan gingival rapide",
-            body: "Saignement régulier, gencives rouges et gonflées, haleine tenace, dent qui paraît plus longue ou sensation de mobilité légère au toucher.",
-          },
-        ],
-        bullets: [
-          "Une gingivite simple disparaît après un détartrage doux ciblé",
-          "Non traitée, elle évolue vers la parodontite et touche l’os de soutien",
-          "Un traitement gingivite parodontite précoce protège la stabilité des dents",
+          "La gingivite touche la gencive. La parodontite atteint les tissus qui soutiennent la dent, dont l’os. Un examen permet de distinguer ces situations et de proposer les soins et le suivi adaptés.",
+          "Continuez l’hygiène buccale avec des gestes doux. Si le saignement persiste, prenez rendez-vous pour en chercher la cause.",
+        ]
+      },
+      {
+        h2: "Comment préparer le bilan ?",
+        paragraphs: [
+          "Notez depuis quand les gencives saignent, les endroits concernés et vos éventuels traitements. Selon l’examen, le dentiste peut proposer un détartrage ou des soins parodontaux plus approfondis.",
+          "Si le saignement s’accompagne de fièvre, d’un gonflement important ou d’une douleur marquée, demandez rapidement un avis dentaire.",
+        ]
+      },
+    ],
+    relatedSoin: {
+      title: "Détartrage et soins des gencives à Kénitra",
+      description: "Découvrez ce que le dentiste examine avant de proposer un détartrage ou un suivi des gencives.",
+      href: "/soins/soins-conservateurs-kenitra",
+      ctaLabel: "Voir les soins préventifs",
+    },
+    relatedLinks: [
+      {
+        label: "Appeler pour une urgence dentaire à Kénitra",
+        href: "/urgence-dentaire-kenitra",
+      }
+    ],
+    sources: [
+      {
+        label: "NHS — Maladies des gencives",
+        href: "https://www.nhs.uk/conditions/gum-disease/",
+      }
+    ],
+    updatedAt: "2026-12-02",
+  },
+  {
+    slug: "dents-de-sagesse-kenitra",
+    title: "Dent de sagesse à Kénitra : quand consulter et quand l’extraire ?",
+    category: "Urgences & Douleurs",
+    readingTime: "4 min",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
+    excerpt:
+      "Douleur au fond de la bouche, gencive gonflée ou dent de sagesse incluse : quand demander un examen et comment se décide une extraction ?",
+    seoTitle: "Dent de sagesse à Kénitra : douleur et extraction | Mimosa Smile",
+    seoDescription:
+      "Douleur ou gonflement autour d’une dent de sagesse à Kénitra ? Quand consulter, à quoi sert la radio et dans quels cas une extraction est envisagée.",
+    heroImage: "/assets/mimosa-hero-kenitra.jpg",
+    heroAlt: "Salle de soins dentaires de la clinique Mimosa Smile à Kénitra",
+    inlineImageAlt: "Accueil du cabinet dentaire Mimosa Smile à Kénitra",
+    galleryImages: [
+      "/assets/accueil-clinique-mimosa-smile-kenitra.jpg",
+      "/assets/mimosa-hero-kenitra.jpg",
+      "/assets/entree-cabinet-dentaire-kenitra.jpg",
+      "/assets/mimosa-blog-bilan-implant-3d.jpg",
+    ],
+    sidebarSummary: {
+      pole: "Urgences & Douleurs",
+      expertise: "Évaluation dentaire",
+      keyIndicator: "Examen et radio si indiquée",
+      devis: "Selon les actes proposés",
+      duration: "Selon le bilan",
+    },
+    leadTitle: "Une dent de sagesse douloureuse mérite un examen",
+    leadIntro:
+      "La douleur au fond de la bouche peut venir d’une dent de sagesse, de la gencive autour ou d’une dent voisine. L’examen aide à en identifier la cause et à décider de la suite.",
+    sections: [
+      {
+        h2: "Quand consulter pour une dent de sagesse ?",
+        paragraphs: [
+          "Prenez rendez-vous si la douleur persiste ou revient, si la gencive gonfle ou si vous avez du mal à ouvrir la bouche. En cas de fièvre ou de gonflement marqué, demandez rapidement un avis dentaire.",
+          "Si un gonflement de la bouche ou du cou rend difficile la respiration ou la déglutition, allez aux urgences hospitalières.",
         ],
       },
       {
-        h2: "Comment arrêter le saignement des gencives au cabinet Mimosa Smile ?",
+        h2: "Qu’est-ce qui peut justifier une extraction ?",
         paragraphs: [
-          "Le Dr. Oubaidi effectue un sondage gingival indolore suivi d’un détartrage ultrasonique à eau tiède pour assainir en douceur les poches et les collets dentaires.",
+          "Une dent de sagesse incluse ou partiellement sortie peut rester en place lorsqu’elle ne pose pas de problème. Des infections répétées, certaines caries ou une atteinte de la dent voisine peuvent conduire à discuter son extraction.",
+          "Le dentiste examine la zone et peut proposer une radiographie pour voir la position de la dent et de ses racines. Selon la difficulté du cas, il explique les options, les risques et l’intérêt éventuel d’une orientation pour le geste.",
         ],
-        bullets: [
-          "Prescription d’une brosse souple et réglage des brossettes interdentaires",
-          "Prise en charge urgente en cas d’abcès ou de gonflement douloureux",
-          "Visites de maintenance espacées de 6 à 12 mois selon votre profil",
+      },
+      {
+        h2: "Comment demander un bilan à Kénitra ?",
+        paragraphs: [
+          "Appelez le cabinet Mimosa Smile au Quartier Mimosa pour décrire vos symptômes et connaître les disponibilités. Signalez depuis quand vous avez mal, l’évolution du gonflement et les éventuelles difficultés à ouvrir la bouche. Apportez vos anciens clichés et la liste de vos traitements si vous les avez.",
+          "Si une extraction est envisagée, demandez où elle serait réalisée et ce que le devis inclut : consultation, imagerie, acte et suivi selon le cas.",
         ],
       },
     ],
     relatedSoin: {
-      title: "Planifier un détartrage & soin des gencives à Kénitra",
-      description:
-        "Retrouvez des gencives saines et apaisées grâce à notre protocole de détartrage dentaire sans douleur au Quartier Mimosa.",
-      href: "/soins/soins-conservateurs-kenitra",
-      ctaLabel: "Voir Soins & Prévention",
+      title: "Urgence dentaire à Kénitra",
+      description: "En cas de douleur ou de gonflement, retrouvez le numéro du cabinet et les informations utiles avant d’appeler.",
+      href: "/urgence-dentaire-kenitra",
+      ctaLabel: "Voir les contacts en cas d’urgence",
     },
+    relatedLinks: [
+      { label: "Coordonnées et accès au cabinet", href: "/contact-acces-kenitra" },
+      { label: "Comprendre les devis et la mutuelle", href: "/tarifs-mutuelles#tableau-honoraires" },
+    ],
+    sources: [
+      { label: "NHS — Extraction des dents de sagesse", href: "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/" },
+      { label: "NHS — Douleur dentaire et signes d’urgence", href: "https://www.nhs.uk/symptoms/toothache/" },
+    ],
+    byClinic: true,
     faq: [
       {
-        question: "Comment arrêter le saignement des gencives : faut-il arrêter le brossage ?",
-        answer:
-          "Surtout pas ! Interrompre le brossage favorise la plaque et aggrave l’inflammation. Passez à une brosse extra-souple avec un geste doux et planifiez un détartrage au cabinet.",
+        question: "Faut-il retirer une dent de sagesse qui ne fait pas mal ?",
+        answer: "Pas systématiquement. L’examen permet de vérifier si elle gêne la dent voisine ou présente un autre problème. Une surveillance peut suffire.",
       },
       {
-        question: "À quel moment une gencive qui saigne impose-t-elle une consultation urgente ?",
-        answer:
-          "Si le saignement s’associe à une enflure, de la fièvre ou une douleur lancinante, appelez notre service d’urgence dentaire Kénitra pour être pris en charge dans la journée.",
+        question: "Quels coûts distinguer avant une extraction ?",
+        answer: "Demandez quels frais concernent le bilan, les éventuelles radiographies, l’intervention et le suivi. Le devis dépend du geste retenu après l’examen.",
       },
     ],
   },

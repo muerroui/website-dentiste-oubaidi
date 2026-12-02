@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { CLINIC_INFO } from "@/data/clinic-info";
+import { getArabicPath } from "@/data/locales";
 import {
   NAV_PAGES,
   NAV_QUICK_ACTIONS,
@@ -257,6 +258,16 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
         </div>
       </div>
 
+      <div className="nav-actions">
+        <Link
+          href={getArabicPath(pathname)}
+          className="nav-language"
+          lang="ar"
+          hrefLang="ar-MA"
+          aria-label="Afficher le site en arabe"
+        >
+          العربية
+        </Link>
       {/* Burger Menu Button */}
       <div
         className="burger-menu"
@@ -277,6 +288,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
           <div className="burger-menu-line"></div>
         </div>
         <div className="nav-text">{mobileMenuOpen ? "Fermer" : "Menu"}</div>
+      </div>
       </div>
 
       {/* Fullscreen Burger Menu (Desktop & Mobile) */}

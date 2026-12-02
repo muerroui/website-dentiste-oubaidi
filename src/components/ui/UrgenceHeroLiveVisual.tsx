@@ -21,22 +21,22 @@ function getMoroccoOpenStatus(): { isOpen: boolean; label: string; sub: string }
   if (weekday === "Sun") {
     return {
       isOpen: false,
-      label: "Rappel prioritaire lundi 09h",
-      sub: "Laissez un message WhatsApp maintenant",
+      label: "Cabinet fermé le dimanche",
+      sub: "Contactez-nous pendant les horaires d’ouverture",
     };
   }
   const closeMin = weekday === "Sat" ? 870 : 1170;
   if (mins >= 540 && mins < closeMin) {
     return {
       isOpen: true,
-      label: "Cabinet ouvert maintenant",
-      sub: "Créneau d’urgence disponible aujourd’hui",
+      label: "Dans les horaires d’ouverture",
+      sub: "Appelez pour confirmer un créneau",
     };
   }
   return {
     isOpen: false,
     label: "Hors horaires d’ouverture",
-    sub: "Envoyez une photo sur WhatsApp pour 09h00",
+    sub: "Consultez les horaires avant de vous déplacer",
   };
 }
 
@@ -77,7 +77,7 @@ export function UrgenceHeroLiveVisual() {
 
         <div className="urg-floating-chip is-top">
           <span className="urg-chip-dot" />
-          <span>Accueil jour même</span>
+          <span>Créneaux sur appel</span>
         </div>
         <div className="urg-floating-chip is-bottom">
           <span>Gare LGV · 4 min</span>

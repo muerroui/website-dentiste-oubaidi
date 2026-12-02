@@ -27,7 +27,14 @@ interface ArticleTemplateProps {
 export function ArticleTemplate({ article }: ArticleTemplateProps) {
   const relatedArticles = ARTICLES_DATA.filter(
     (item) => item.slug !== article.slug
-  ).slice(0, 3);
+  )
+    .sort((first, second) => {
+      const firstSameCategory = Number(first.category === article.category);
+      const secondSameCategory = Number(second.category === article.category);
+      return secondSameCategory - firstSameCategory || second.publishedAt.localeCompare(first.publishedAt);
+    })
+    .slice(0, 3);
+  const authorHref = article.byClinic ? "/contact-acces-kenitra" : "/contact-acces-kenitra#dr-oubaidi";
 
   return (
     <div className="page-wrapper">
@@ -79,14 +86,14 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
 
                 <div className="mimosa-blog-about-row">
                   <Link
-                    href="/contact-acces-kenitra"
+                    href={authorHref}
                     className="mimosa-blog-author-link"
                   >
                     <span className="mimosa-blog-author-avatar" aria-hidden="true">
-                      DO
+                      {article.byClinic ? "MS" : "DO"}
                     </span>
                     <span className="mimosa-blog-author-name">
-                      Dr. Oubaidi · Chirurgien-Dentiste
+                      {article.byClinic ? "Mimosa Smile · Guide patient" : "Dr. Oubaidi · Chirurgien-dentiste"}
                     </span>
                   </Link>
 
@@ -148,16 +155,51 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                           <figure className="mimosa-inline-figure">
                             <img
                               src={article.galleryImages[0]}
-                              alt={article.heroAlt}
+                              alt={article.inlineImageAlt ?? article.heroAlt}
                               loading="lazy"
                             />
                             <figcaption>
-                              {article.category} — Cabinet Mimosa Smile, Kénitra
+                              Illustration · Mimosa Smile, Kénitra
                             </figcaption>
                           </figure>
                         )}
                       </div>
                     ))}
+                    {article.faq && (
+                      <>
+                        <h2>Questions fréquentes</h2>
+                        {article.faq.map((item) => (
+                          <div key={item.question}>
+                            <h3>{item.question}</h3>
+                            <p>{item.answer}</p>
+                          </div>
+                        ))}
+                      </>
+                    )}
+                    {article.relatedLinks && (
+                      <>
+                        <h2>Préparer votre consultation</h2>
+                        <ul>
+                          {article.relatedLinks.map((link) => (
+                            <li key={link.href}>
+                              <Link href={link.href}>{link.label}</Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
+                    {article.sources && (
+                      <>
+                        <h2>Sources médicales</h2>
+                        <ul>
+                          {article.sources.map((source) => (
+                            <li key={source.href}>
+                              <a href={source.href}>{source.label}</a>
+                            </li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
                   </article>
                 </ScrollReveal>
 
@@ -165,7 +207,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                 <ScrollReveal delayMs={40}>
                   <div className="mimosa-related-soin-banner">
                     <div className="mimosa-related-soin-text">
-                      <span className="label-text">Soin associé au cabinet</span>
+                      <span className="label-text">{article.byClinic ? "Informations pratiques" : "Soin associé au cabinet"}</span>
                       <h3 className="heading is-xsmall" style={{ margin: "0.25rem 0 0.35rem" }}>
                         {article.relatedSoin.title}
                       </h3>
@@ -190,7 +232,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
                     </div>
                     <div className="mimosa-author-card-body">
                       <h2 className="heading is-small" style={{ margin: 0 }}>
-                        Dr. Oubaidi
+                        <Link href="/contact-acces-kenitra#dr-oubaidi" style={{ color: "inherit" }}>Le Dr Oubaidi</Link>
                       </h2>
                       <div className="mimosa-author-card-role">
                         Chirurgien-Dentiste · Mimosa Smile Kénitra
@@ -263,7 +305,7 @@ export function ArticleTemplate({ article }: ArticleTemplateProps) {
             <div className="container">
               <div className="mimosa-latest-header">
                 <h2 className="heading is-medium" style={{ margin: 0 }}>
-                  Derniers Articles
+                  À lire aussi
                 </h2>
                 <CtaButton label="Tous les articles" href="/blog" />
               </div>

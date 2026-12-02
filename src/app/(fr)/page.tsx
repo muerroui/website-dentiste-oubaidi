@@ -19,7 +19,7 @@ export const metadata: Metadata = buildPageMetadata({
   title:
     "Dentiste Kénitra : Clinique Dentaire Mimosa Smile | Dr. Oubaidi",
   description:
-    "Cabinet dentaire Quartier Mimosa Kénitra (23 Av. Chakib Arslan). Dr. Oubaidi dentiste Kénitra : soins dentaires sans douleur, urgences jour même, implants 3D et facettes E-max.",
+    "Le Dr Younes Oubaidi vous reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra, pour les soins dentaires, les implants, les facettes et les urgences sur appel.",
   path: "/",
 });
 
@@ -28,7 +28,7 @@ const HOME_FAQS = [
     number: "01",
     question: "Où se situe notre cabinet dentaire Quartier Mimosa Kénitra ?",
     answer:
-      "Votre clinique dentaire Kénitra Mimosa Smile (Dr. Oubaidi) est installée au 23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, tout près de la Gare LGV.",
+      "Le cabinet Mimosa Smile se trouve au 23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, près de la gare LGV.",
     linkLabel: "Consulter le plan d’accès détaillé",
     linkHref: "/contact-acces-kenitra",
   },
@@ -45,7 +45,7 @@ const HOME_FAQS = [
     question:
       "Quels traitements réalise votre clinique dentaire Kénitra ?",
     answer:
-      "Notre équipe assure détartrage et soins dentaires sans douleur Kénitra, couronnes zircone, facettes E-max, blanchiment médical, implants 3D et gouttières transparentes.",
+      "Notre équipe réalise le détartrage, les soins des caries, les couronnes en zircone, les facettes E-max, le blanchiment, les implants et les gouttières transparentes.",
     linkLabel: "Voir nos spécialités et tarifs clairs",
     linkHref: "/tarifs-mutuelles",
   },
@@ -53,7 +53,7 @@ const HOME_FAQS = [
     number: "04",
     question: "Prenez-vous en charge l’urgence dentaire le jour même à Kénitra ?",
     answer:
-      "Oui, des créneaux quotidiens permettent d’accueillir sans attente toute urgence dentaire à Kénitra : rage de dent, abcès, fracture dentaire ou couronne décollée.",
+      "Appelez le cabinet pour confirmer la disponibilité d’un créneau si vous avez une douleur aiguë, un abcès, une dent cassée ou une couronne descellée.",
     linkLabel: "Découvrir notre accueil urgence du jour",
     linkHref: "/urgence-dentaire-kenitra",
   },
@@ -99,7 +99,7 @@ export default function HomePage() {
         <main className="main">
           <HeroPrimary
             title="Clinique Dentaire & Dentiste à Kénitra"
-            description="Votre sourire en confiance avec le Dr. Younes Oubaidi au Quartier Mimosa : soins dentaires sans douleur, implants 3D, facettes E-max et urgences jour même."
+            description="Le Dr Younes Oubaidi vous reçoit au quartier Mimosa pour un bilan, des soins dentaires, des implants ou des facettes. En cas d’urgence, contactez le cabinet pour connaître les créneaux disponibles."
             imageSrc="/assets/mimosa-hero-kenitra.jpg"
             imageAlt="Clinique dentaire Mimosa Smile Dr. Oubaidi dentiste Kénitra"
             ctaLabel="Prendre rendez-vous"

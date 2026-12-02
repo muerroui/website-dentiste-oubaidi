@@ -152,6 +152,31 @@ export function SoinTemplate({ soin }: SoinTemplateProps) {
                   </ul>
                   <p>{soin.closingParagraph}</p>
 
+                  {soin.contentLinks && (
+                    <>
+                      <h3>Préparer votre consultation</h3>
+                      <ul>
+                        {soin.contentLinks.map((link) => (
+                          <li key={link.href}>
+                            <Link href={link.href}>{link.label}</Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {soin.sources && (
+                    <>
+                      <h3>Sources médicales</h3>
+                      <ul>
+                        {soin.sources.map((source) => (
+                          <li key={source.href}>
+                            <a href={source.href}>{source.label}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+
                   {/* Maillage interne Hub & Spoke vers les articles de blog liés */}
                   {relatedArticles.length > 0 && (
                     <div className="soin-related-articles">

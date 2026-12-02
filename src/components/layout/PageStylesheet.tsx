@@ -8,7 +8,7 @@ export function PageStylesheet({ href }: PageStylesheetProps) {
       <link rel="stylesheet" href={href} precedence="page" />
       <link
         rel="stylesheet"
-        href="/assets/caliora-custom.css?v=80"
+        href="/assets/caliora-custom.css?v=81"
         precedence="custom"
       />
     </>

@@ -19,7 +19,7 @@ const APPROACH_STATS = [
     alt: "Symbole de dent",
     text: "Protocole doux adapté à chacun",
     label: "CONFORT",
-    value: "Indolore",
+    value: "Soin adapté",
   },
   {
     icon: "/assets/caliora/69e521b92dbb828caa0acf6d_protection.svg",
@@ -39,7 +39,7 @@ const APPROACH_STATS = [
 
 export function HumanApproachSection() {
   return (
-    <section className="section dark-subtle">
+    <section id="notre-approche" className="section dark-subtle">
       <div className="container">
         <div className="primary-content-block w-variant-adbe5150-d616-cdde-dc48-8577423528b3">
           <div className="primary-content-title">
@@ -48,7 +48,7 @@ export function HumanApproachSection() {
           <div className="home-human-intro">
             <p className="paragraph is-large">
               Au cabinet Mimosa Smile du Dr. Oubaidi à Kénitra, technologie 3D et
-              gestes apaisants garantissent des soins sans douleur.
+              gestes adaptés accompagnent votre confort pendant les soins.
             </p>
           </div>
           <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>

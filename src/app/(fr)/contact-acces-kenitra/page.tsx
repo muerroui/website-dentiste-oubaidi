@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CLINIC_INFO } from "@/data/clinic-info";
 import { buildPageMetadata } from "@/data/seo";
 import { Navbar } from "@/components/layout/Navbar";
@@ -13,7 +14,7 @@ import { PageStylesheet } from "@/components/layout/PageStylesheet";
 export const metadata: Metadata = buildPageMetadata({
   title: "Prendre Rendez-vous Dentiste Kénitra & Plan Mimosa | Mimosa Smile",
   description:
-    "Prendre rendez-vous dentiste Kénitra : adresse cabinet dentaire Mimosa Kénitra (23 Av. Chakib Arslan), dentiste Avenue Chakib Arslan Gare LGV Kénitra et WhatsApp direct.",
+    "Contactez Mimosa Smile pour un rendez-vous à Kénitra. Retrouvez le téléphone, WhatsApp, les horaires et le plan d’accès au 23 avenue Chakib Arslan.",
   path: "/contact-acces-kenitra",
 });
 
@@ -32,7 +33,7 @@ const CONTACT_FAQS = [
   {
     question: "Puis-je obtenir un créneau d’urgence le jour même au cabinet ?",
     answer:
-      "Oui, des horaires quotidiens permettent de soulager rapidement rage de dent, abcès, dent cassée ou couronne descellée. Appelez le 05 30 59 48 00 ou écrivez par WhatsApp.",
+      "Pour une douleur dentaire, une dent cassée ou une couronne descellée, appelez le 05 30 59 48 00 pour connaître les disponibilités. Vous pouvez aussi écrire au cabinet par WhatsApp.",
   },
   {
     question: "Où trouver l’adresse cabinet dentaire Mimosa Kénitra près de la Gare LGV ?",
@@ -67,6 +68,7 @@ export default function ContactAccesPage() {
                 <h2 className="heading is-large">
                   Venir au cabinet à Kénitra
                 </h2>
+                <p className="paragraph">{CLINIC_INFO.address.full}</p>
                 <AccessRouteWidget />
                 <div className="map-action">
                   <a
@@ -103,6 +105,22 @@ export default function ContactAccesPage() {
                 className="map-background"
               />
               <div className="map-overlay"></div>
+            </div>
+          </section>
+
+          <section id="dr-oubaidi" className="section light-subtle">
+            <div className="container is-narrow">
+              <h2 className="heading is-large">{CLINIC_INFO.doctorFullName}, chirurgien-dentiste</h2>
+              <p className="paragraph">
+                Le Dr Younes Oubaidi reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra.
+                Le premier rendez-vous permet de faire le bilan, de discuter des options et
+                de préparer un devis écrit pour les soins envisagés.
+              </p>
+              <p className="paragraph">
+                <Link href="/tarifs-mutuelles">Comprendre les tarifs et le devis</Link>
+                {" · "}
+                <Link href="/urgence-dentaire-kenitra">Contacter le cabinet en cas d’urgence</Link>
+              </p>
             </div>
           </section>
 

@@ -13,9 +13,9 @@ import { LocationSection } from "@/components/sections/LocationSection";
 import { PageStylesheet } from "@/components/layout/PageStylesheet";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Tarif Dentiste Kénitra, Devis Écrit & Mutuelle CNOPS CNSS | Mimosa Smile",
+  title: "Tarifs dentaires à Kénitra, devis et mutuelles | Mimosa Smile",
   description:
-    "Tarif dentiste Kénitra clair au cabinet Mimosa Smile (Dr. Oubaidi) : devis dentaire écrit avant soin, dossier remboursement dentaire CNOPS CNSS mutuelle Maroc.",
+    "Consultation, détartrage, urgence, implant ou orthodontie à Kénitra : découvrez ce qui fait varier les honoraires et comment obtenir un devis dentaire écrit.",
   path: "/tarifs-mutuelles",
 });
 
@@ -27,13 +27,13 @@ export default function TarifsMutuellesPage() {
         <Navbar variant="dark-hero" />
         <main className="main">
           <HeroPrimary
-            title="Tarifs Clairs & Mutuelles"
-            description="Tout soin débute par une explication visuelle puis un devis dentaire écrit avant soin, avec dossier complet pour mutuelle."
+            title="Tarifs dentaires et mutuelles à Kénitra"
+            description="Le cabinet vous explique ce que comprend la consultation et établit un devis écrit pour les soins proposés. Vous pouvez demander les justificatifs nécessaires à votre organisme."
             imageSrc="/assets/caliora/69e3bf2140147d374a8e30b0_dentique-16.avif"
             imageAlt="Tarif dentiste Kénitra et devis dentaire Mimosa Smile"
-            ctaLabel="Voir le barème des soins"
+            ctaLabel="Comprendre les tarifs et devis"
             ctaHref="#tableau-honoraires"
-            socialProofLabel="Devis écrit remis avant chaque intervention"
+            socialProofLabel="Devis écrit pour les soins proposés"
             showAvatars={false}
             fiveStars={true}
             variantClass="w-variant-f85cf866-3f35-3295-b07d-cead9cf31d65"
