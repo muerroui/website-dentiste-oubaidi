@@ -2,15 +2,15 @@ import type { SiteLanguage } from "@/data/locales";
 
 const APPROACH_IMAGES = [
   {
-    src: "/assets/mimosa-soin-adapte.png",
+    src: "/assets/mimosa-soin-adapte.webp",
     alt: "Salle de soins de la clinique Mimosa Smile à Kénitra",
   },
   {
-    src: "/assets/mimosa-sterilisation-classe-b.png",
+    src: "/assets/mimosa-sterilisation-classe-b.webp",
     alt: "Autoclave et instruments dentaires emballés pour une stérilisation sûre",
   },
   {
-    src: "/assets/mimosa-devis-transparent.png",
+    src: "/assets/mimosa-devis-transparent.webp",
     alt: "Devis de soins dentaires présenté pendant une consultation",
   },
 ];

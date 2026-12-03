@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ARTICLES_DATA } from "@/data/articles";
 import { ARTICLES_DATA_AR } from "@/data/articles-ar";
 import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
@@ -9,6 +10,8 @@ import { HeroPrimary } from "@/components/sections/HeroSection";
 import { ArticleCard } from "@/components/ui/ArticleCard";
 import { BookVisitCtaSection } from "@/components/sections/BookVisitCtaSection";
 import { PageStylesheet } from "@/components/layout/PageStylesheet";
+import { BLOG_TOPIC_DISCLAIMER, BLOG_TOPIC_GUIDES } from "@/data/blog-topic-guides";
+import styles from "./BlogIndexTemplate.module.css";
 
 const copy = {
   "fr-MA": {
@@ -43,6 +46,7 @@ export function BlogIndexTemplate({ language }: { language: SiteLanguage }) {
   const labels = copy[language];
   const articles = language === "ar-MA" ? ARTICLES_DATA_AR : ARTICLES_DATA;
   const contact = getLocalizedPath("/contact-acces-kenitra", language);
+  const topicGuides = BLOG_TOPIC_GUIDES[language];
 
   return (
     <>
@@ -74,6 +78,23 @@ export function BlogIndexTemplate({ language }: { language: SiteLanguage }) {
                 ]}
               />
               <h2 className="heading is-large">{labels.collection}</h2>
+              <div className={styles.topicGrid}>
+                {topicGuides.map((guide) => (
+                  <article key={guide.title} className={styles.topicCard}>
+                    <h3 className="heading is-small">{guide.title}</h3>
+                    <p className="paragraph">{guide.description}</p>
+                    <div className={styles.topicLinks}>
+                      <Link href={getLocalizedPath(guide.guideHref, language)}>
+                        {guide.guide}
+                      </Link>
+                      <Link href={getLocalizedPath(guide.serviceHref, language)}>
+                        {guide.service}
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+              <p className={styles.disclaimer}>{BLOG_TOPIC_DISCLAIMER[language]}</p>
               <div className="spacing"></div>
               <div className="blog-index-grid">
                 {articles.map((article) => (

@@ -9,6 +9,11 @@ import { PageStylesheet } from "@/components/layout/PageStylesheet";
 
 export const dynamicParams = false;
 
+const ARTICLE_SEO_TITLES: Record<string, string> = {
+  "saignements-gencives-quand-consulter":
+    "Gencives qui saignent : quand consulter ? | Mimosa Smile",
+};
+
 export function generateStaticParams() {
   return ARTICLES_DATA.map((article) => ({
     slug: article.slug,
@@ -25,7 +30,7 @@ export async function generateMetadata({
   if (!article) return {};
 
   return buildPageMetadata({
-    title: article.seoTitle,
+    title: ARTICLE_SEO_TITLES[slug] ?? article.seoTitle,
     description: article.seoDescription,
     path: `/blog/${article.slug}`,
     type: "article",

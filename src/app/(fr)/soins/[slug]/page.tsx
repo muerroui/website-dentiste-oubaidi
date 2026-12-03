@@ -9,6 +9,11 @@ import { PageStylesheet } from "@/components/layout/PageStylesheet";
 
 export const dynamicParams = false;
 
+const SOIN_SEO_TITLES: Record<string, string> = {
+  "orthodontie-aligneurs-kenitra": "Orthodontie & aligneurs à Kénitra | Mimosa Smile",
+  "protheses-dentaires-kenitra": "Couronnes et bridges à Kénitra | Mimosa Smile",
+};
+
 export function generateStaticParams() {
   return SOINS_DATA.map((soin) => ({
     slug: soin.slug,
@@ -25,7 +30,7 @@ export async function generateMetadata({
   if (!soin) return {};
 
   return buildPageMetadata({
-    title: soin.seoTitle,
+    title: SOIN_SEO_TITLES[slug] ?? soin.seoTitle,
     description: soin.seoDescription,
     path: `/soins/${soin.slug}`,
     image: `${CLINIC_INFO.siteUrl}${soin.cardImage}`,

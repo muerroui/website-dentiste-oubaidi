@@ -31,9 +31,9 @@ export function BeforeAfterSlider({ language = "fr-MA" }: { language?: SiteLangu
           <div className="before-after-viewport">
             <img
               className="before-after-layer before-after-before"
-              src="/assets/sourire-selection-avant.png"
+              src="/assets/sourire-selection-avant.webp"
               alt={t("Sourire avant traitement", "الابتسامة قبل العلاج")}
-              loading="eager"
+              loading="lazy"
             />
             <div
               className="before-after-after-layer"
@@ -41,9 +41,9 @@ export function BeforeAfterSlider({ language = "fr-MA" }: { language?: SiteLangu
             >
               <img
                 className="before-after-layer before-after-after"
-                src="/assets/sourire-selection-apres.png"
+                src="/assets/sourire-selection-apres.webp"
                 alt={t("Sourire après traitement", "الابتسامة بعد العلاج")}
-                loading="eager"
+                loading="lazy"
               />
             </div>
             <div className="before-after-divider" aria-hidden="true"></div>
