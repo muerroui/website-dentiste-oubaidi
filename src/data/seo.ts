@@ -40,7 +40,7 @@ export function buildPageMetadata({
     openGraph: {
       type,
       locale: language.replace("-", "_"),
-      siteName: language === "ar-MA" ? "ميموزا سمايل · عيادة طب الأسنان بالقنيطرة" : CLINIC_INFO.fullName,
+      siteName: language === "ar-MA" ? "ميموزا سمايل · عيادة أسنان بالقنيطرة" : CLINIC_INFO.fullName,
       title,
       description,
       url: canonicalUrl,

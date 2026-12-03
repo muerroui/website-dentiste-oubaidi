@@ -21,12 +21,12 @@ export function TarifsPage({ language = "fr-MA" }: { language?: SiteLanguage } =
         <main className="main">
           <HeroPrimary language={language}
             title={t("Tarifs dentaires et mutuelles à Kénitra", "أسعار علاج الأسنان والتغطية الصحية بالقنيطرة")}
-            description={t("Le cabinet vous explique ce que comprend la consultation et établit un devis écrit pour les soins proposés. Vous pouvez demander les justificatifs nécessaires à votre organisme.", "توضح لك العيادة ما تشمله الاستشارة وتقدم عرض سعر مكتوباً للعلاج المقترح. يمكنك طلب الوثائق اللازمة للتعويض من التعاضدية أو شركة التأمين.")}
+            description={t("Le cabinet vous explique ce que comprend la consultation et établit un devis écrit pour les soins proposés. Vous pouvez demander les justificatifs nécessaires à votre organisme.", "توضح لك العيادة ما تشمله الاستشارة وتقدم تقديرًا مكتوبًا لتكلفة العلاج المقترح. يمكنك طلب الوثائق اللازمة للتعويض من التعاضدية أو شركة التأمين.")}
             imageSrc="/assets/caliora/69e3bf2140147d374a8e30b0_dentique-16.avif"
             imageAlt={t("Tarif dentiste Kénitra et devis dentaire Mimosa Smile", "أسعار طبيب الأسنان بالقنيطرة وعرض سعر العلاج بعيادة ميموزا سمايل")}
-            ctaLabel={t("Comprendre les tarifs et devis", "فهم الأسعار وعروض العلاج")}
+            ctaLabel={t("Comprendre les tarifs et devis", "كيف تُحدَّد تكلفة العلاج؟")}
             ctaHref="#tableau-honoraires"
-            socialProofLabel={t("Devis écrit pour les soins proposés", "عرض سعر مكتوب للعلاج المقترح")}
+            socialProofLabel={t("Devis écrit pour les soins proposés", "تقدير مكتوب لتكلفة العلاج المقترح")}
             showAvatars={false}
             fiveStars={true}
             variantClass="w-variant-f85cf866-3f35-3295-b07d-cead9cf31d65"

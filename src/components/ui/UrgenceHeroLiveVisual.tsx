@@ -31,7 +31,7 @@ function getMoroccoOpenStatus(language: SiteLanguage): { isOpen: boolean; label:
   if (mins >= 540 && mins < closeMin) {
     return {
       isOpen: true,
-      label: t("Dans les horaires d’ouverture", "العيادة ضمن أوقات العمل"),
+      label: t("Dans les horaires d’ouverture", "العيادة مفتوحة الآن"),
       sub: t("Appelez pour confirmer un créneau", "اتصل لتأكيد الموعد"),
     };
   }
@@ -80,7 +80,7 @@ export function UrgenceHeroLiveVisual({ language = "fr-MA" }: { language?: SiteL
 
         <div className="urg-floating-chip is-top">
           <span className="urg-chip-dot" />
-          <span>{t("Créneaux sur appel", "المواعيد بعد الاتصال")}</span>
+          <span>{t("Créneaux sur appel", "اتصل لمعرفة المواعيد المتاحة")}</span>
         </div>
         <div className="urg-floating-chip is-bottom">
           <span>{t("Gare LGV · 4 min", "محطة البراق · 4 دقائق")}</span>

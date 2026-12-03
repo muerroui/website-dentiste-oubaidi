@@ -98,7 +98,7 @@ export function HumanApproachSection({ language = "fr-MA" }: { language?: SiteLa
                       </div>
                       <div className="stat-item-label">
                         <div className="label-text">{ar ? ["الراحة", "التعقيم", "الشفافية"][index] : stat.label}</div>
-                        <div className="large-number-text">{ar ? ["علاج ملائم", "الفئة B", "عرض سعر مكتوب"][index] : stat.value}</div>
+                        <div className="large-number-text">{ar ? ["علاج ملائم", "الفئة B", "تكلفة موضّحة مسبقًا"][index] : stat.value}</div>
                       </div>
                     </div>
                   ))}

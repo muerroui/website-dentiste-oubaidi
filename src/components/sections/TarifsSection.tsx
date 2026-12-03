@@ -96,24 +96,24 @@ const TREATMENT_CARDS_AR = [
     ],
   },
   {
-    tag: "ابتسامة بقشور E-max",
+    tag: "قشور إي ماكس (E-max) لتجميل الابتسامة",
     title: "قشور الأسنان والتبييض",
     description:
-      "معاينة بنموذج تجريبي في الفم وعرض سعر مفصل قبل تثبيت قشور E-max أو التبييض الطبي.",
+      "معاينة بنموذج تجريبي في الفم وعرض سعر مفصل قبل تثبيت قشور إي ماكس أو التبييض الطبي.",
     image: "/assets/mimosa-soin-facettes.jpg",
-    alt: "قشور الأسنان E-max بالقنيطرة",
+    alt: "قشور الأسنان إي ماكس بالقنيطرة",
     href: "/soins/facettes-esthetique-kenitra",
     metrics: [
-      { label: "الخزف", value: "قشور E-max رقيقة" },
+      { label: "الخزف", value: "قشور إي ماكس رقيقة" },
       { label: "المعاينة", value: "نموذج تجريبي" },
       { label: "الزيارات", value: "جلستان إلى ثلاث" },
     ],
   },
   {
-    tag: "تقويم ثلاثي الأبعاد",
+    tag: "تقويم الأسنان بتخطيط رقمي ثلاثي الأبعاد",
     title: "قوالب التقويم الشفاف",
     description:
-      "قوالب شفافة قابلة للإزالة ومتابعة لتقويم الأسنان اعتماداً على بصمة رقمية ضوئية من دون عجينة.",
+      "قوالب شفافة قابلة للإزالة ومتابعة لتقويم الأسنان اعتماداً على مسح رقمي ثلاثي الأبعاد من دون معجون الطبعات.",
     image: "/assets/mimosa-spec-orthodontie.jpg",
     alt: "أجهزة تقويم الأسنان الشفافة بالقنيطرة",
     href: "/soins/orthodontie-aligneurs-kenitra",
@@ -241,9 +241,9 @@ const FEE_ROWS_AR: {
   },
   {
     category: "esthetique",
-    act: "قشور الأسنان E-max",
+    act: "قشور الأسنان إي ماكس",
     protocol:
-      "تقييم تجميلي وتجربة نموذج في الفم قبل تثبيت قشور E-max الرقيقة.",
+      "تقييم تجميلي وتجربة نموذج في الفم قبل تثبيت قشور إي ماكس الرقيقة.",
     modality: "عرض سعر حسب عدد الأسنان التي يشملها العلاج.",
   },
   {
@@ -381,7 +381,7 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
               <tr>
                 <th>{t("Acte ou Spécialité", "العلاج أو التخصص")}</th>
                 <th>{t("Ce que le soin peut comprendre", "ما يمكن أن يشمله العلاج")}</th>
-                <th>{t("Ce qui fait varier le devis", "ما الذي يؤثر في عرض السعر؟")}</th>
+                <th>{t("Ce qui fait varier le devis", "ما الذي يغيّر تكلفة العلاج؟")}</th>
               </tr>
             </thead>
             <tbody>

@@ -29,7 +29,7 @@ export function Footer({ language = "fr-MA", pathname = "/" }: { language?: Site
                   <strong>{t(CLINIC_INFO.brandName, "ميموزا سمايل")}</strong>
                 </div>
                 <div className="footer-brand-slogan">
-                  {t("Dr. Oubaidi · Clinique Dentaire Kénitra", "د. العبيدي · عيادة طب الأسنان بالقنيطرة")}
+                  {t("Dr. Oubaidi · Clinique Dentaire Kénitra", "د. العبيدي · عيادة أسنان بالقنيطرة")}
                 </div>
               </div>
             </Link>

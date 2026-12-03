@@ -70,10 +70,10 @@ const HOME_FAQS = [
 
 const HOME_FAQS_AR = [
   { question: "أين تقع عيادة الأسنان في حي ميموزا بالقنيطرة؟", answer: "تقع عيادة ميموزا سمايل في 23 شارع شكيب أرسلان، إقامة خديجة أم المؤمنين، المكتب 01، القنيطرة 14000، بالقرب من محطة قطار البراق.", linkLabel: "اطّلع على طريق الوصول" },
-  { question: "كيف أحجز موعداً مع طبيب الأسنان الدكتور العبيدي بالقنيطرة؟", answer: "لحجز موعد، اتصل بالعيادة على الرقم 05 30 59 48 00، أو راسلنا على واتساب على الرقم 07 87 43 05 42، أو املأ استمارة طلب الموعد.", linkLabel: "تواصل مع عيادة ميموزا سمايل" },
-  { question: "ما العلاجات المتوفرة في عيادة طب الأسنان بالقنيطرة؟", answer: "تشمل علاجات العيادة تنظيف الأسنان وإزالة الجير، وعلاج التسوس، وتيجان الزيركون، وقشور إي ماكس، وتبييض الأسنان، وزراعة الأسنان، والتقويم الشفاف.", linkLabel: "اطّلع على التخصصات والأسعار" },
-  { question: "هل يمكن استقبال طوارئ الأسنان بالقنيطرة في اليوم نفسه؟", answer: "اتصل بنا للتأكد من وجود موعد متاح إذا كنت تشعر بألم شديد، أو لديك خراج، أو سن مكسور، أو تاج انفصل عن السن.", linkLabel: "اطّلع على طريقة استقبال الحالات المستعجلة" },
-  { question: "هل تقدّمون عرض سعر مكتوباً ووثائق التأمين الصحي؟", answer: "نعم، يُقدّم عرض سعر مكتوب قبل العلاج المبرمج، مع إمكانية الأداء على مراحل وتسليم وثائق ملف التغطية الصحية مثل CNOPS وCNSS.", linkLabel: "اطّلع على الأسعار والتغطية الصحية" },
+  { question: "كيف أحجز موعدًا مع الدكتور يونس العبيدي؟", answer: "لحجز موعد، اتصل بالعيادة على الرقم 05 30 59 48 00، أو راسلنا على واتساب على الرقم 07 87 43 05 42، أو املأ استمارة طلب الموعد.", linkLabel: "تواصل مع عيادة ميموزا سمايل" },
+  { question: "ما علاجات الأسنان المتوفرة في العيادة؟", answer: "تشمل علاجات العيادة تنظيف الأسنان وإزالة الجير، وعلاج التسوس، وتيجان الزيركون، وقشور إي ماكس، وتبييض الأسنان، وزراعة الأسنان، والتقويم الشفاف.", linkLabel: "اطّلع على التخصصات والأسعار" },
+  { question: "هل يمكن استقبال طوارئ الأسنان بالقنيطرة في اليوم نفسه؟", answer: "اتصل بنا للتأكد من وجود موعد متاح إذا كنت تشعر بألم شديد، أو لديك خراج، أو سن مكسور، أو تاج انفصل عن السن.", linkLabel: "كيف تتواصل معنا في حالة مستعجلة؟" },
+  { question: "هل تقدّمون تقديرًا مكتوبًا لتكلفة العلاج ووثائق التغطية الصحية؟", answer: "نعم، يُقدَّم تقدير مكتوب لتكلفة العلاج قبل البدء، مع إمكانية الأداء على مراحل وتسليم وثائق ملف التغطية الصحية مثل CNOPS وCNSS.", linkLabel: "اطّلع على الأسعار والتغطية الصحية" },
   { question: "ما أوقات عمل عيادة الأسنان في حي ميموزا بالقنيطرة؟", answer: "تستقبل العيادة المرضى من الاثنين إلى الجمعة من 09:00 إلى 19:30، والسبت من 09:00 إلى 14:30. يمكنك الحجز بالهاتف أو واتساب.", linkLabel: "احجز موعد الزيارة" },
 ];
 
@@ -107,13 +107,13 @@ export function HomeTemplate({ language = "fr-MA" }: { language?: SiteLanguage }
           <HeroPrimary
             language={language}
             title={t("Clinique Dentaire & Dentiste à Kénitra", "عيادة ميموزا سمايل لطب الأسنان بالقنيطرة")}
-            description={t("Le Dr Younes Oubaidi vous reçoit au quartier Mimosa pour un bilan, des soins dentaires, des implants ou des facettes. En cas d’urgence, contactez le cabinet pour connaître les créneaux disponibles.", "يستقبلكم الدكتور يونس العبيدي في حي ميموزا بالقنيطرة للفحص وعلاج الأسنان وزراعة الأسنان وتركيب الفينير. وفي الحالات المستعجلة، اتصلوا بالعيادة لمعرفة أقرب موعد متاح.")}
+            description={t("Le Dr Younes Oubaidi vous reçoit au quartier Mimosa pour un bilan, des soins dentaires, des implants ou des facettes. En cas d’urgence, contactez le cabinet pour connaître les créneaux disponibles.", "يستقبلكم الدكتور يونس العبيدي في عيادة ميموزا سمايل بحي ميموزا لإجراء الفحص والعناية بأسنانكم، من العلاج اليومي إلى الزراعة وتجميل الأسنان. وفي الحالات المستعجلة، اتصلوا بالعيادة لمعرفة أقرب موعد متاح.")}
             imageSrc="/assets/mimosa-hero-kenitra.jpg"
             imageAlt={t("Clinique dentaire Mimosa Smile Dr. Oubaidi dentiste Kénitra", "عيادة ميموزا سمايل لطب الأسنان بالقنيطرة")}
             ctaLabel={t("Prendre rendez-vous", "حجز موعد")}
             ctaHref="/contact-acces-kenitra"
             exploreHref="#explore"
-            socialProofLabel={t("Recommandé au Quartier Mimosa · Kénitra", "بتوصية من مرضانا في حي ميموزا · القنيطرة")}
+            socialProofLabel={t("Recommandé au Quartier Mimosa · Kénitra", "يحظى بثقة مرضانا في حي ميموزا بالقنيطرة")}
           />
 
           <SoinsGridSection language={language} />
@@ -140,7 +140,7 @@ export function HomeTemplate({ language = "fr-MA" }: { language?: SiteLanguage }
                     className="home-faq-contact"
                     href={getLocalizedPath("/contact-acces-kenitra", language)}
                   >
-                    {t("Besoin d’un avis ? Écrivez-nous", "تحتاج إلى استشارة؟ راسلنا")}{" "}
+                    {t("Besoin d’un avis ? Écrivez-nous", "لديك سؤال قبل حجز موعد؟ راسلنا")}{" "}
                     <span aria-hidden="true">{ar ? "↖" : "↗"}</span>
                   </Link>
                 </div>

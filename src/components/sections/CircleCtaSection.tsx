@@ -49,12 +49,12 @@ export function CircleCtaSection({ language = "fr-MA" }: { language?: SiteLangua
       <div className="container">
         <div className="cta-section">
           <div className="cta-content">
-            <h2 className="heading-fluid">{t("Excellence médicale. Douceur.", "عناية طبية بكفاءة ورفق")}</h2>
+            <h2 className="heading-fluid">{t("Excellence médicale. Douceur.", "عناية دقيقة ورفيقة")}</h2>
             <Link
               href="#notre-approche"
               className="large-link-block w-inline-block"
             >
-              <div className="large-link-text">{t("Découvrir notre approche des soins", "تعرّف على نهجنا في العلاج")}</div>
+              <div className="large-link-text">{t("Découvrir notre approche des soins", "اكتشف كيف نعتني بمرضانا")}</div>
               <img
                 loading="lazy"
                 src="/assets/caliora/69d91148a58b88b54b0d9a1f_arrow-dark-5.svg"

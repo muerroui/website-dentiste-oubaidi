@@ -23,7 +23,7 @@ export function BlogPreviewSection({ language = "fr-MA" }: { language?: SiteLang
         >
           <h2 className="heading">{t("Articles & conseils dentaires", "مقالات ونصائح حول صحة الأسنان")}</h2>
           <Link href={getLocalizedPath("/blog", language)} className="large-link-block w-inline-block">
-            <div className="large-link-text">{t("Lire tous les guides", "اقرأ جميع الأدلة")}</div>
+            <div className="large-link-text">{t("Lire tous les guides", "اقرأ جميع المقالات")}</div>
             <img
               loading="lazy"
               src="/assets/caliora/69d91148a58b88b54b0d9a1f_arrow-dark-5.svg"

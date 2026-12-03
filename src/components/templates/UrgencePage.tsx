@@ -146,7 +146,7 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
         "@type": ["MedicalProcedure", "Service"],
         name: t("Urgence Dentaire à Kénitra", "طوارئ الأسنان بالقنيطرة"),
         description:
-          t("Consultation pour une urgence dentaire à Kénitra, selon les créneaux disponibles au cabinet Mimosa Smile. Contactez le secrétariat avant de vous déplacer.", "استشارة لطوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة في عيادة ميموزا سمايل. اتصل بالعيادة قبل التوجه إليها."),
+          t("Consultation pour une urgence dentaire à Kénitra, selon les créneaux disponibles au cabinet Mimosa Smile. Contactez le secrétariat avant de vous déplacer.", "إذا كانت لديك حالة مستعجلة في الأسنان، اتصل بالعيادة لمعرفة أقرب موعد متاح قبل التوجه إليها."),
         url: `${CLINIC_INFO.siteUrl}${ar ? getArabicPath("/urgence-dentaire-kenitra") : "/urgence-dentaire-kenitra"}`,
         provider: {
           "@id": `${CLINIC_INFO.siteUrl}/#clinic`,
@@ -245,7 +245,7 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
                   </div>
                   <p className="paragraph">
                     <Link href={ar ? getArabicPath("/tarifs-mutuelles") : "/tarifs-mutuelles"} style={{ textDecoration: "underline" }}>
-                      {t("Tarifs et devis", "الأسعار وعرض العلاج")}
+                      {t("Tarifs et devis", "تكلفة الفحص والعلاج")}
                     </Link>
                     {" · "}
                     <Link href={ar ? getArabicPath("/contact-acces-kenitra") : "/contact-acces-kenitra"} style={{ textDecoration: "underline" }}>
@@ -331,7 +331,7 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
               <div className="urg-section-head">
                 <div className="label-text">{t("Parcours patient", "خطوات الزيارة")}</div>
                 <h2 className="heading is-medium" style={{ margin: "0.35rem 0 0" }}>
-                  {t("Comment se passe votre prise en charge ?", "كيف نتعامل مع حالة طوارئ الأسنان؟")}
+                  {t("Comment se passe votre prise en charge ?", "ماذا يحدث بعد اتصالك بالعيادة؟")}
                 </h2>
               </div>
 

@@ -41,12 +41,12 @@ const CONTACT_FAQS_AR = [
     question:
       "ما علاجات الأسنان التي يقدمها الدكتور العبيدي في القنيطرة؟",
     answer:
-      "تقدم العيادة إزالة الجير وعلاج تسوس الأسنان، واستقبال حالات الطوارئ في اليوم نفسه حسب المواعيد المتاحة، وزراعة الأسنان بتخطيط ثلاثي الأبعاد، وتيجان الزيركون، وقشور E-max، وتبييض الأسنان الطبي والتقويم الشفاف.",
+      "تقدم العيادة إزالة الجير وعلاج تسوس الأسنان، واستقبال حالات الطوارئ في اليوم نفسه حسب المواعيد المتاحة، وزراعة الأسنان بتخطيط ثلاثي الأبعاد، وتيجان الزيركون، وقشور إي ماكس، وتبييض الأسنان الطبي والتقويم الشفاف.",
   },
   {
     question: "ماذا تشمل أول زيارة لطبيب الأسنان بالقنيطرة؟",
     answer:
-      "تشمل الزيارة فحصاً كاملاً وأشعة رقمية عند الحاجة، ثم شرح الحالة وخيارات العلاج على الشاشة، مع عرض سعر مكتوب قبل أي علاج مبرمج.",
+      "تشمل الزيارة فحصًا للأسنان وأشعة رقمية عند الحاجة، ثم شرح الحالة وخيارات العلاج، مع تقدير مكتوب لتكلفته قبل البدء.",
   },
   {
     question: "هل يمكن الحصول على موعد طارئ في اليوم نفسه؟",
@@ -70,7 +70,7 @@ export function ContactPage({ language = "fr-MA" }: { language?: SiteLanguage } 
         <Navbar variant="dark-hero" />
         <main className="main">
           <HeroPrimary language={language}
-            title={t("Contact & Accès", "التواصل والوصول إلى العيادة")}
+            title={t("Contact & Accès", "اتصل بنا وتعرّف على موقع العيادة")}
             description={ar ? CLINIC_INFO_AR.hours.summary : CLINIC_INFO.hours.summary}
             imageSrc="/assets/mimosa-clinic-reception.jpg"
             imageAlt={ar ? `عنوان عيادة ميموزا سمايل بالقنيطرة، ${CLINIC_INFO_AR.address.full}` : `Adresse cabinet dentaire Mimosa Kénitra, ${CLINIC_INFO.address.full}`}
@@ -132,7 +132,7 @@ export function ContactPage({ language = "fr-MA" }: { language?: SiteLanguage } 
             <div className="container is-narrow">
               <h2 className="heading is-large">{ar ? `${CLINIC_INFO_AR.doctorFullName}، طبيب وجراح أسنان` : `${CLINIC_INFO.doctorFullName}, chirurgien-dentiste`}</h2>
               <p className="paragraph">
-                {t("Le Dr Younes Oubaidi reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra. Le premier rendez-vous permet de faire le bilan, de discuter des options et de préparer un devis écrit pour les soins envisagés.", "يستقبل الدكتور يونس العبيدي المرضى في عيادة ميموزا سمايل بحي ميموزا في القنيطرة. في الموعد الأول، يفحص أسنانك ويناقش معك الخيارات ويعدّ لك عرض سعر مكتوباً للعلاجات المقترحة.")}
+                {t("Le Dr Younes Oubaidi reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra. Le premier rendez-vous permet de faire le bilan, de discuter des options et de préparer un devis écrit pour les soins envisagés.", "يستقبل الدكتور يونس العبيدي المرضى في عيادة ميموزا سمايل بحي ميموزا في القنيطرة. في الزيارة الأولى، يفحص الطبيب أسنانك، ويشرح لك خيارات العلاج وتكلفة كل خيار قبل البدء.")}
               </p>
               <p className="paragraph">
                 <Link href={ar ? getArabicPath("/tarifs-mutuelles") : "/tarifs-mutuelles"}>{t("Comprendre les tarifs et le devis", "تكلفة علاج الأسنان وعرض السعر")}</Link>

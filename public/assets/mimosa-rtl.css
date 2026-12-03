@@ -32,6 +32,22 @@ html[dir="rtl"] .hero-primary-about {
   text-align: end;
 }
 
+html[dir="rtl"] :is(.hero-primary-title-width, .hero-primary .heading.is-hero-primary-title, .hero-social-proof, .hero-social-proof .label-text, .footer-small-link) {
+  text-align: start;
+}
+
+html[dir="rtl"] :is(.menu-links-wrap, .menu-1st-link, .menu-2nd-link, .menu-3rd-links, .menu-3rd-links-wrap, .menu-3rd-link, .menu-meta-note, .menu-links-wrap .label-text) {
+  text-align: start;
+}
+
+html[dir="rtl"] :is(.mega-menu-link-content, .mega-menu-link-content .paragraph, .mega-menu-link-about) {
+  text-align: start;
+}
+
+html[dir="rtl"] .button-text {
+  text-align: center;
+}
+
 html[dir="rtl"] :is(.button-icon-wrap .button-icon, .large-link-icon, .menu-icon-wrap .nav-link-icon, .location-icon) {
   scale: -1 1;
 }

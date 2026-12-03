@@ -196,7 +196,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                       {t("Urgence dentaire Kénitra jour même", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
                     </p>
                     <p className="paragraph is-small">
-                      {t("Devis dentaire écrit avant chaque soin", "عرض سعر مكتوب قبل كل علاج")}
+                      {t("Devis dentaire écrit avant chaque soin", "تقدير مكتوب لتكلفة العلاج قبل البدء")}
                     </p>
                   </div>
                 </Link>
