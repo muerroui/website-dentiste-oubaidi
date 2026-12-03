@@ -5,6 +5,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Unifier le domaine www avec l'hôte canonique non-www défini par le site.
+[[redirects]]
+  from = "https://www.mimosasmile.ma/*"
+  to = "https://mimosasmile.ma/:splat"
+  status = 301
+  force = true
+
 # Runtime officiel Next.js pour Netlify : transforme la sortie `.next`
 # en pages, fonctions et routes servies par Netlify. Sans lui, le dossier
 # `.next` brut est publié et toutes les URL renvoient 404.

@@ -3,9 +3,9 @@ import { buildPageMetadata } from "@/data/seo";
 import { UrgencePage } from "@/components/templates/UrgencePage";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Urgence dentaire à Kénitra : appeler le cabinet | Mimosa Smile",
+  title: "Urgence dentaire à Kénitra | Mimosa Smile",
   description:
-    "Abcès dentaire, rage de dents ou dent cassée à Kénitra ? Appelez le cabinet du Dr. Oubaidi au 05 30 59 48 00 pour confirmer un créneau au Quartier Mimosa.",
+    "Douleur, dent cassée ou abcès ? Appelez Mimosa Smile à Kénitra au 05 30 59 48 00 pour confirmer les créneaux disponibles au Quartier Mimosa.",
   path: "/urgence-dentaire-kenitra",
 });
 
