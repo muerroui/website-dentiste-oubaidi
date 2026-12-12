@@ -38,10 +38,10 @@ const ROUTES: RouteOption[] = [
 const ROUTES_AR: RouteOption[] = [
   {
     id: "lgv",
-    label: "محطة البراق",
+    label: "محطة القطار بالقنيطرة",
     duration: "4 دقائق",
     distance: "1.4 كم",
-    hint: "عبر شارع محمد الخامس ثم شارع شكيب أرسلان. موقف سيارات أمام المدخل.",
+    hint: "عبر شارع محمد الخامس ثم شارع شكيب أرسلان. استفسر عن ركن السيارات قرب المدخل.",
   },
   {
     id: "centre",
@@ -53,8 +53,8 @@ const ROUTES_AR: RouteOption[] = [
   {
     id: "mehdia",
     label: "بئر الرامي / المهدية",
-    duration: "10 دقائق",
-    distance: "4.8 كم",
+    duration: "المدة حسب نقطة الانطلاق",
+    distance: "",
     hint: "الوصول مباشرة عبر شارع شكيب أرسلان، المكتب 01، القنيطرة 14000.",
   },
 ];
@@ -97,7 +97,7 @@ export function AccessRouteWidget({ language = "fr-MA" }: { language?: SiteLangu
         <div className="access-route-track" aria-hidden="true">
           <span className="access-route-line" />
           <span className="access-route-badge">
-            {activeRoute.duration} · {activeRoute.distance}
+            {activeRoute.duration}{activeRoute.distance ? ` · ${activeRoute.distance}` : ""}
           </span>
         </div>
 

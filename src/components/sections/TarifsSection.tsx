@@ -77,7 +77,7 @@ const TREATMENT_CARDS_AR = [
     href: "/urgence-dentaire-kenitra",
     metrics: [
       { label: "الموعد", value: "بعد الاتصال" },
-      { label: "الراحة", value: "تخدير مناسب" },
+      { label: "الراحة", value: "بحسب الحاجة بعد الفحص" },
       { label: "التكلفة", value: "تؤكدها العيادة" },
     ],
   },
@@ -85,14 +85,14 @@ const TREATMENT_CARDS_AR = [
     tag: "زراعة بتخطيط ثلاثي الأبعاد",
     title: "زراعة الأسنان وتيجان الزيركون",
     description:
-      "خطة علاج مكتوبة تبيّن التصوير المقطعي ثلاثي الأبعاد، وزرعة التيتانيوم المطابقة لمعايير CE، وتاج الزيركون الثابت.",
+      "توضح خطة العلاج المكتوبة مراحل الزراعة والتاج المقترح والتكلفة. وقد يطلب الطبيب تصويراً ثلاثي الأبعاد عند الحاجة.",
     image: "/assets/mimosa-soin-detartrage.jpg",
     alt: "زراعة الأسنان وتاج الزيركون بالقنيطرة",
     href: "/soins/implantologie-3d-kenitra",
     metrics: [
-      { label: "التصوير", value: "تصوير مقطعي ثلاثي الأبعاد" },
-      { label: "الزرعة", value: "تيتانيوم بمعيار CE" },
-      { label: "الدفع", value: "على دفعات" },
+      { label: "التصوير", value: "ثلاثي الأبعاد عند الحاجة" },
+      { label: "الزرعة", value: "يحدد الطبيب نوعها ومواصفاتها" },
+      { label: "الدفع", value: "يُناقش مع العيادة" },
     ],
   },
   {
@@ -118,9 +118,9 @@ const TREATMENT_CARDS_AR = [
     alt: "أجهزة تقويم الأسنان الشفافة بالقنيطرة",
     href: "/soins/orthodontie-aligneurs-kenitra",
     metrics: [
-      { label: "البصمة", value: "ضوئية ثلاثية الأبعاد" },
+      { label: "المسح", value: "رقمي ثلاثي الأبعاد" },
       { label: "المرضى", value: "البالغون والمراهقون" },
-      { label: "الدفع", value: "نصف سنوي" },
+      { label: "الدفع", value: "يُناقش مع العيادة" },
     ],
   },
 ];
@@ -223,20 +223,20 @@ const FEE_ROWS_AR: {
     category: "bilan",
     act: "استشارة طارئة",
     protocol: "فحص المشكلة وتصوير بالأشعة إذا اقتضت الحالة.",
-    modality: "تأكد من سعر الاستشارة عبر الهاتف. تُحسب تكلفة أي علاجات إضافية بشكل منفصل.",
+    modality: "اسأل العيادة عن سعر الاستشارة وما يشمله، وتكلفة أي علاج إضافي.",
   },
   {
     category: "prothese",
     act: "زرعة تيتانيوم وتاج زيركون",
     protocol:
-      "تخطيط بالتصوير المقطعي ثلاثي الأبعاد وتركيب زرعة تيتانيوم بمعيار CE وتاج زيركون دائم.",
-    modality: "تختلف تكلفة زراعة الأسنان بحسب الفحص وتركيب الزرعة والتاج. اسأل عمّا يتضمنه تقدير التكلفة في كل مرحلة.",
+      "فحص وتخطيط للعلاج، وتصوير ثلاثي الأبعاد عند الحاجة، ثم تركيب الزرعة والتاج حسب الحالة.",
+    modality: "تختلف التكلفة بحسب عدد الزرعات ونوع التاج والتصوير والعلاجات التحضيرية اللازمة. اسأل عمّا يتضمنه تقدير التكلفة في كل مرحلة.",
   },
   {
     category: "prothese",
-    act: "تاج زيركون أو حشوة خزفية مصنّعة",
+    act: "تاج من الزيركون أو ترميم خزفي جزئي",
     protocol:
-      "بصمة ضوئية ثلاثية الأبعاد من دون عجينة وتركيبة خزفية مصنّعة على المقاس.",
+      "مسح رقمي للأسنان وترميم خزفي يُصنع بحسب مقاس السن.",
     modality: "تختلف التكلفة وفق نوع الترميم والمواد المستعملة وعدد الأسنان.",
   },
   {
@@ -347,7 +347,7 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
             {t("Le cabinet confirme le tarif de consultation sur demande. Pour les soins proposés après le bilan, le devis écrit précise les actes et ce qu’ils comprennent. Demandez les justificatifs nécessaires à votre dossier et vérifiez les conditions auprès de votre organisme.", "تؤكد العيادة سعر الاستشارة عند الطلب. بعد الفحص، يبيّن عرض السعر المكتوب العلاج المقترح وما يشمله. اطلب الوثائق اللازمة لملفك وتحقق من شروط التعويض لدى جهة التغطية الصحية.")}
           </p>
           <h3 className="heading is-small">
-            {t("Implants dentaires : comment vérifier la prise en charge ?", "هل تعوّض كنوبس عن زراعة الأسنان؟")}
+            {t("Implants dentaires : comment vérifier la prise en charge ?", "هل يمكن التعويض عن زراعة الأسنان؟")}
           </h3>
           <p className="paragraph" style={{ marginTop: "0.75rem", marginBottom: "2rem" }}>
             {t("Pour savoir si une partie de votre traitement implantaire peut être prise en charge par la CNOPS, la CNSS ou votre assurance, transmettez le devis à votre organisme et vérifiez ses conditions. Demandez au cabinet les justificatifs nécessaires à votre dossier.", "لمعرفة ما إذا كانت كنوبس أو الصندوق الوطني للضمان الاجتماعي أو التأمين يتحمّل جزءاً من تكلفة زراعة الأسنان، قدّم عرض السعر إلى جهة التغطية واستفسر عن شروط التعويض. واطلب من العيادة الوثائق اللازمة لملفك.")}
@@ -356,7 +356,7 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
             {t("Quelles questions poser avant d’accepter un devis ?", "ما الأسئلة التي يمكن طرحها قبل قبول عرض السعر؟")}
           </h3>
           <p className="paragraph" style={{ marginTop: "0.75rem" }}>
-            {t("Demandez le tarif de la consultation et si l’imagerie éventuellement nécessaire est comprise. Pour un implant, vérifiez ce que le devis prévoit pour l’implant, le pilier et la couronne. Pour une couronne ou un bridge, demandez le nombre d’éléments, le matériau, les soins préalables et si un provisoire ou le suivi sont compris.", "اسأل عن تكلفة الاستشارة وما إذا كانت صور الأشعة اللازمة عند الحاجة مشمولة. في حالة الزرعة، تحقق مما يشمله العرض للزرعة والدعامة والتاج. وبالنسبة للتاج أو الجسر، اسأل عن عدد القطع والمادة والعلاجات التحضيرية، وعما إذا كانت التركيبة المؤقتة أو المتابعة مشمولة.")}
+            {t("Demandez le tarif de la consultation et si l’imagerie éventuellement nécessaire est comprise. Pour un implant, vérifiez ce que le devis prévoit pour l’implant, le pilier et la couronne. Pour une couronne ou un bridge, demandez le nombre d’éléments, le matériau, les soins préalables et si un provisoire ou le suivi sont compris.", "اسأل عن تكلفة الاستشارة، وما إذا كان السعر يشمل صور الأشعة عند الحاجة إليها. في حالة الزرعة، تحقق مما يشمله العرض للزرعة والدعامة والتاج. وبالنسبة للتاج أو الجسر، اسأل عن عدد القطع والمادة والعلاجات التحضيرية، وعما إذا كانت التركيبة المؤقتة أو المتابعة مشمولة.")}
           </p>
           <p className="paragraph" style={{ marginTop: "0.75rem", marginBottom: "2rem" }}>
             {t("Pour un détartrage, demandez ce qui est prévu après l’examen et si d’autres soins sont nécessaires. Vérifiez avec le cabinet les modalités de paiement et avec votre organisme les conditions de remboursement ; le montant dépend du bilan et des soins retenus.", "بالنسبة لإزالة الجير، اسأل عما يقترحه الطبيب بعد الفحص وما إذا كانت هناك علاجات أخرى لازمة. استفسر من العيادة عن طرق الدفع ومن جهة التغطية عن شروط التعويض؛ تتحدد التكلفة بحسب الفحص والعلاج المقترح.")}
@@ -385,8 +385,7 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
             })}
           </div>
           <span id="feeFilterStatus" className="label-text" aria-live="polite">
-            {visibleRows.length}{" "}
-            {language === "ar-MA" ? "نتائج" : visibleRows.length > 1 ? "actes affichés" : "acte affiché"}
+            {language === "ar-MA" ? <>عدد النتائج: {visibleRows.length}</> : <>{visibleRows.length} {visibleRows.length > 1 ? "actes affichés" : "acte affiché"}</>}
           </span>
         </div>
 

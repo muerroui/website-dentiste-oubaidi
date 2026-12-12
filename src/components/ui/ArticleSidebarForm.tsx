@@ -26,15 +26,15 @@ const labels = {
     heading: "اطلب رأي طبيب الأسنان",
     intro: "هل لديك سؤال بعد قراءة المقال؟ راسل عيادة الدكتور العبيدي بالقنيطرة مباشرة.",
     name: "الاسم الكامل",
-    phone: "الهاتف",
+    phone: "رقم الهاتف (اختياري)",
     phoneExample: "رقم الهاتف",
-    need: "العلاج المطلوب",
-    needExample: "مثلاً: تاج زيركون أو فحص",
+    need: "الاستفسار (اختياري)",
+    needExample: "مثلاً: سؤال عن تاج الأسنان أو الفحص",
     send: "تواصل عبر واتساب",
     call: "أو اتصل على",
     reassurance: "التواصل خلال أوقات العمل · حي ميموزا، القنيطرة",
     greeting: "مرحبًا، أود التواصل مع عيادة ميموزا سمايل بالقنيطرة.",
-    subject: (title: string) => `بعد قراءتي لمقالكم «${title}»، أود حجز موعد:`,
+    subject: (title: string) => `بعد قراءتي لمقالكم «${title}»، أود الاستفسار عن:`,
     defaultName: "مريض",
     nameField: "الاسم",
     needField: "الطلب",
@@ -102,7 +102,9 @@ export function ArticleSidebarForm({ articleTitle, language = "fr-MA" }: Article
           onChange={(e) => setName(e.target.value)}
           required
         />
+        <label htmlFor="article-sidebar-phone" className="field-label">{copy.phone}</label>
         <input
+          id="article-sidebar-phone"
           type="tel"
           className="mimosa-sidebar-input"
           placeholder={copy.phoneExample}

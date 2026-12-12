@@ -76,7 +76,7 @@ const FIRST_AID_ITEMS_AR = [
   {
     question: "كيف تتصرف إذا خرج سن من مكانه بسبب صدمة؟",
     answer:
-      "اتصل بطبيب أسنان فوراً. إذا كان السن دائماً فأمسكه من التاج، وتجنب لمس الجذر أو فركه، واحفظه في الحليب أو في محلول ملحي إلى حين الفحص. لا تُعِد سنّاً لبنياً إلى مكانه.",
+      "اتصل بطبيب أسنان فوراً وتوجّه إليه بأسرع وقت. إذا كانت السن دائمة، فأمسكها من الجزء الظاهر وتجنب لمس الجذر أو فركه، واحفظها في الحليب أو محلول ملحي أثناء التوجّه إلى الطبيب. لا تُعِد السن اللبنية إلى مكانها.",
   },
   {
     question: "متى تطلب المساعدة إذا تورم الخد أو اللثة؟",
@@ -122,12 +122,12 @@ const URGENCE_FAQS_AR = [
   {
     question: "هل تستقبلون طوارئ الأسنان بالقنيطرة دون موعد؟",
     answer:
-      `اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للتأكد من الموعد المتاح. يمكنك أيضاً مراسلة فريق الاستقبال عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
+      `اتصل على \u2066${CLINIC_INFO.phoneDisplay}\u2069 قبل التوجه إلى العيادة للتأكد من الموعد المتاح. يمكنك أيضاً مراسلة فريق الاستقبال عبر واتساب على \u2066${CLINIC_INFO.whatsappDisplay}\u2069.`,
   },
   {
     question: "هل تبحث عن طبيب أسنان مناوب في القنيطرة؟",
     answer:
-      `يمكن النظر في مواعيد خارج أوقات العمل المعتادة حسب التوفر. اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للاتفاق على موعد، أو راسلنا عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
+      `قد يتوفر موعد خارج أوقات العمل في بعض الحالات. إذا لم تتمكن من التواصل معنا وكانت حالتك تستدعي تدخلاً عاجلاً، فاطلب المساعدة الطبية المناسبة دون انتظار. اتصل على \u2066${CLINIC_INFO.phoneDisplay}\u2069 قبل التوجه إلى العيادة للاتفاق على موعد، أو راسلنا عبر واتساب على \u2066${CLINIC_INFO.whatsappDisplay}\u2069.`,
   },
   {
     question: "كم تبلغ تكلفة استشارة طبيب الأسنان في حالة طارئة؟",
@@ -288,9 +288,9 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
               <span>·</span>
               <span>{t("Radio numérique sur place", "أشعة رقمية في العيادة")}</span>
               <span>·</span>
-              <span>{t("À 4 min de la Gare LGV Al Boraq", "على بعد 4 دقائق من محطة البراق")}</span>
+              <span>{t("À 4 min de la Gare LGV Al Boraq", "بالقرب من محطة القطار بالقنيطرة")}</span>
               <span>·</span>
-              <span>{t("Parking devant l’entrée · Quartier Mimosa", "موقف سيارات أمام المدخل · حي ميموزا")}</span>
+              <span>{t("Parking devant l’entrée · Quartier Mimosa", "حي ميموزا · القنيطرة")}</span>
               <span>·</span>
               <span>{t("Urgence dentaire à Kénitra · Appelez avant de venir", "طوارئ الأسنان بالقنيطرة · اتصل قبل التوجه إلى العيادة")}</span>
               <span>·</span>
@@ -298,9 +298,9 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
               <span>·</span>
               <span>{t("Radio numérique sur place", "أشعة رقمية في العيادة")}</span>
               <span>·</span>
-              <span>{t("À 4 min de la Gare LGV Al Boraq", "على بعد 4 دقائق من محطة البراق")}</span>
+              <span>{t("À 4 min de la Gare LGV Al Boraq", "بالقرب من محطة القطار بالقنيطرة")}</span>
               <span>·</span>
-              <span>{t("Parking devant l’entrée · Quartier Mimosa", "موقف سيارات أمام المدخل · حي ميموزا")}</span>
+              <span>{t("Parking devant l’entrée · Quartier Mimosa", "حي ميموزا · القنيطرة")}</span>
             </div>
           </div>
 
@@ -317,17 +317,6 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
                 </p>
               </div>
 
-              <UrgenceTriageInteractive language={language} />
-
-              <p className="paragraph" style={{ marginTop: "1.5rem" }}>
-                <Link
-                  href={ar ? getArabicPath("/blog/dents-de-sagesse-kenitra") : "/blog/dents-de-sagesse-kenitra"}
-                  style={{ textDecoration: "underline" }}
-                >
-                  {t("Dent de sagesse douloureuse : quand consulter et comment se décide une extraction ?", "ألم ضرس العقل: متى تستشير الطبيب وكيف يُتخذ قرار الخلع؟")}
-                </Link>
-              </p>
-
               <div className="urg-safety-note" role="note">
                 <div className="urg-safety-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -341,6 +330,17 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
                   {t("si vous avez du mal à respirer ou à avaler, un gonflement important du visage ou du cou, un saignement abondant qui ne s’arrête pas ou un traumatisme important du visage. Dans ces situations, n’attendez pas une réponse sur WhatsApp.", "إذا واجهت صعوبة في التنفس أو البلع، أو تورماً شديداً في الوجه أو الرقبة، أو نزيفاً غزيراً لا يتوقف، أو إصابة قوية في الوجه. في هذه الحالات لا تنتظر رداً على واتساب.")}
                 </p>
               </div>
+
+              <UrgenceTriageInteractive language={language} />
+
+              <p className="paragraph" style={{ marginTop: "1.5rem" }}>
+                <Link
+                  href={ar ? getArabicPath("/blog/dents-de-sagesse-kenitra") : "/blog/dents-de-sagesse-kenitra"}
+                  style={{ textDecoration: "underline" }}
+                >
+                  {t("Dent de sagesse douloureuse : quand consulter et comment se décide une extraction ?", "ألم ضرس العقل: متى تستشير الطبيب وكيف يُتخذ قرار الخلع؟")}
+                </Link>
+              </p>
             </div>
           </section>
 
@@ -425,8 +425,8 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
                       {clinic.address.full}
                     </p>
                     <ul className="urg-access-list">
-                      <li>{t("À 4 min de la Gare LGV Al Boraq", "على بعد 4 دقائق من محطة البراق")}</li>
-                      <li>{t("Stationnement devant l’entrée (Av. Chakib Arslan)", "موقف سيارات أمام المدخل (شارع شكيب أرسلان)")}</li>
+                      <li>{t("À 4 min de la Gare LGV Al Boraq", "بالقرب من محطة القطار بالقنيطرة")}</li>
+                      <li>{t("Stationnement devant l’entrée (Av. Chakib Arslan)", "الاستفسار عن ركن السيارات قرب المدخل (شارع شكيب أرسلان)")}</li>
                       <li>{t("Bureau 01 en rez-de-chaussée accessible PMR", "المكتب 01 في الطابق الأرضي، ويمكن لذوي الحركة المحدودة الوصول إليه")}</li>
                     </ul>
                     <div className="urg-access-actions">

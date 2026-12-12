@@ -341,7 +341,7 @@ export function Navbar({ variant = "dark-hero" }: NavbarProps) {
                       {ar ? "حي ميموزا · القنيطرة" : CLINIC_INFO.address.district + " · " + CLINIC_INFO.address.city}
                     </Link>
                     <p className="menu-meta-note">
-                      {t("23 Av. Chakib Arslan · À 4 min Gare LGV", "23 شارع شكيب أرسلان · على بُعد 4 دقائق من محطة البراق")}
+                      {t("23 Av. Chakib Arslan · À 4 min Gare LGV", "23 شارع شكيب أرسلان · بالقرب من محطة القطار بالقنيطرة")}
                     </p>
                   </div>
                 </div>

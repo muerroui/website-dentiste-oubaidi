@@ -78,7 +78,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                       <img
                         src="/assets/mimosa-clinic-reception.jpg"
                         loading="eager"
-                        alt={t("Urgences dentaires et accès Gare LGV Kénitra", "طوارئ الأسنان والوصول من محطة البراق بالقنيطرة")}
+                        alt={t("Urgences dentaires et accès Gare LGV Kénitra", "موقع عيادة ميموزا سمايل بالقنيطرة")}
                         className="parallax-image"
                       />
                     </div>
@@ -89,7 +89,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                   >
                     <div className="location-title">
                       <h2 className="heading is-small">
-                        {t("Accès Gare LGV & Urgences", "الوصول من محطة البراق وطوارئ الأسنان")}
+                        {t("Accès Gare LGV & Urgences", "الوصول من محطة القطار بالقنيطرة وطوارئ الأسنان")}
                       </h2>
                       <img
                         loading="lazy"
@@ -101,10 +101,10 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                     <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                     <div className="location-address">
                       <p className="paragraph is-medium">
-                        {t("À 4 min de la Gare LGV Al Boraq", "على بعد 4 دقائق من محطة البراق")}
+                        {t("À 4 min de la Gare LGV Al Boraq", "بالقرب من محطة القطار بالقنيطرة")}
                       </p>
                       <p className="paragraph is-medium">
-                        {t("Parking facile devant la clinique", "موقف سيارات أمام العيادة")}
+                        {t("Parking facile devant la clinique", "الاستفسار عن ركن السيارات قرب العيادة")}
                       </p>
                     </div>
                     <div className="location-opening">
@@ -173,7 +173,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                 >
                   <div className="location-title">
                     <h2 className="heading is-small">
-                      {t("Accès Gare LGV & Urgences", "الوصول من محطة البراق وطوارئ الأسنان")}
+                      {t("Accès Gare LGV & Urgences", "الوصول من محطة القطار بالقنيطرة وطوارئ الأسنان")}
                     </h2>
                     <img
                       loading="lazy"
@@ -185,10 +185,10 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                   <div className="spacing w-variant-ece6450b-87b0-9820-ed54-1d28ab1173ad"></div>
                   <div className="location-address">
                     <p className="paragraph is-medium">
-                      {t("À 4 min de la Gare LGV Kénitra", "على بعد 4 دقائق من محطة البراق بالقنيطرة")}
+                      {t("À 4 min de la Gare LGV Kénitra", "بالقرب من محطة القطار بالقنيطرة")}
                     </p>
                     <p className="paragraph is-medium">
-                      {t("Parking facile · WhatsApp", "موقف سيارات متاح · واتساب")} <bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
+                      {t("Parking facile · WhatsApp", "تواصل عبر واتساب")} <bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
                     </p>
                   </div>
                   <div className="location-opening">

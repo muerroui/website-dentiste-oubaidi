@@ -69,7 +69,7 @@ export function Footer({ language = "fr-MA", pathname = "/" }: { language?: Site
                   href={linkTo("/contact-acces-kenitra")}
                   className="footer-link-medium is-address"
                 >
-                  {t(CLINIC_INFO.address.full, "23 شارع شكيب أرسلان، إقامة خديجة أم المؤمنين، مكتب 01، القنيطرة 14000")}
+                  {t(CLINIC_INFO.address.full, "23 شارع شكيب أرسلان، إقامة خديجة أم المؤمنين، المكتب رقم 01، القنيطرة 14000")}
                 </Link>
                   <Link href={ar ? getFrenchPath(pathname) : getArabicPath(pathname)} className="footer-link-medium" lang={ar ? "fr" : "ar"} hrefLang={ar ? "fr-MA" : "ar-MA"}>
                     {t("العربية", "Français")}
@@ -100,9 +100,7 @@ export function Footer({ language = "fr-MA", pathname = "/" }: { language?: Site
               <span className="footer-small-link">
                 {t(CLINIC_INFO.legal.copyright, "© 2026 ميموزا سمايل القنيطرة · د. العبيدي")}
               </span>
-              <span className="footer-small-link is-hide-mobile">
-                {t(CLINIC_INFO.legal.order, "الهيئة الوطنية لأطباء الأسنان بالمغرب")}
-              </span>
+              {!ar && <span className="footer-small-link is-hide-mobile">{CLINIC_INFO.legal.order}</span>}
             </div>
             <div className="footer-small-links is-right is-hide-mobile">
               <Link href={linkTo("/contact-acces-kenitra")} className="footer-small-link">

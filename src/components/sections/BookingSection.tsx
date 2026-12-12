@@ -18,6 +18,8 @@ const CARE_OPTIONS_AR = [
   "إزالة الجير",
   "قشور إي ماكس",
   "زراعة الأسنان بتخطيط ثلاثي الأبعاد",
+  "ألم أو حالة مستعجلة",
+  "علاج آخر أو لست متأكداً",
 ];
 
 const TIME_OPTIONS = [
@@ -28,9 +30,9 @@ const TIME_OPTIONS = [
 ];
 
 const TIME_OPTIONS_AR = [
-  { value: "في أقرب وقت ممكن (حالة طارئة)", label: "في أقرب وقت ممكن" },
+  { value: "في أقرب موعد متاح", label: "في أقرب موعد متاح" },
   { value: "صباحاً (09:00–13:00)", label: "صباحاً (09:00–13:00)" },
-  { value: "بعد الظهر أو آخر النهار", label: "بعد الظهر أو مساءً" },
+  { value: "بعد الظهر أو آخر النهار", label: "بعد الظهر أو آخر النهار" },
   { value: "السبت (09:00–14:30)", label: "السبت" },
 ];
 
@@ -63,11 +65,12 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
   const [phoneStatus, setPhoneStatus] = useState<"idle" | "ok" | "error">("idle");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [selectedCare, setSelectedCare] = useState(careOptions[0]);
+  const [selectedCare, setSelectedCare] = useState(ar ? "" : careOptions[0]);
   const [selectedTime, setSelectedTime] = useState(timeOptions[0].value);
   const [priorities, setPriorities] = useState<string[]>([]);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [nameError, setNameError] = useState(false);
 
   const [focusedField, setFocusedField] = useState<string | null>(null);
 
@@ -91,15 +94,20 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!name.trim()) {
+      setNameError(true);
+      return;
+    }
+    setNameError(false);
     if (!validateMaPhone(phone)) return;
 
     const lines = [
       t("Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),", "مرحباً، عيادة ميموزا سمايل (الدكتور العبيدي، القنيطرة)،"),
       t("Je souhaite demander un rendez-vous :", "أود طلب موعد:"),
       `- ${t("Patient :", "الاسم:")} ${name.trim() || t("Patient", "المريض")}`,
-      `- ${t("Soin souhaité :", "العلاج المطلوب:")} ${selectedCare}`,
       `- ${t("Disponibilité :", "الموعد المفضل:")} ${selectedTime}`,
     ];
+    if (selectedCare) lines.push(`- ${t("Soin souhaité :", "العلاج المطلوب:")} ${selectedCare}`);
     if (priorities.length) lines.push(`- ${t("Priorité :", "الأولوية:")} ${priorities.join(ar ? "، " : ", ")}`);
     if (phone.trim()) lines.push(`- ${t("Téléphone :", "الهاتف:")} ${phone.trim()}`);
     if (email.trim()) lines.push(`- ${t("Email :", "البريد الإلكتروني:")} ${email.trim()}`);
@@ -131,7 +139,6 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                   id="wf-form-Request-form"
                   name="wf-form-Request-form"
                   onSubmit={handleSubmit}
-                  noValidate
                 >
                   <div
                     className={`form-field-wrap${
@@ -139,7 +146,7 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                     }${name.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Name" className="field-label">
-                      {t("Nom complet", "الاسم الكامل")}
+                      {t("Nom complet", "الاسم الكامل (مطلوب)")}
                     </label>
                     <input
                       className="field w-input"
@@ -148,11 +155,13 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                       type="text"
                       id="Name"
                       value={name}
-                      onChange={(e) => setName(e.target.value)}
+                      onChange={(e) => { setName(e.target.value); setNameError(false); }}
                       onFocus={() => setFocusedField("Name")}
                       onBlur={() => setFocusedField(null)}
                       required
+                      aria-invalid={nameError}
                     />
+                    {nameError && <div className="field-helper-feedback is-error" role="alert">{t("Veuillez saisir votre nom.", "يرجى إدخال الاسم الكامل.")}</div>}
                   </div>
 
                   <div
@@ -161,7 +170,7 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                     }${phone.trim() ? " has-value" : ""}`}
                   >
                     <label htmlFor="Phone" className="field-label">
-                      {t("Téléphone", "رقم الهاتف")}
+                      {t("Téléphone", "رقم الهاتف (اختياري)")}
                     </label>
                     <input
                       className="field w-input"
@@ -195,7 +204,7 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                       aria-live="polite"
                     >
                       {phoneStatus === "error"
-                        ? t("Format attendu : 10 chiffres marocains (ex. 06 12 34 56 78).", "أدخل رقم هاتف مغربياً من 10 أرقام، مثل 06 12 34 56 78.")
+                        ? t("Format attendu : 10 chiffres marocains (ex. 06 12 34 56 78).", "أدخل رقم هاتف مغربياً، مثل 06 12 34 56 78 أو +212 6 12 34 56 78.")
                         : phoneStatus === "ok"
                         ? t("Numéro valide pour le rappel du secrétariat.", "رقم صالح لتواصل فريق الاستقبال معك.")
                         : ""}
@@ -246,7 +255,7 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
 
                   <div className="form-field-wrap is-radio">
                     <label className="field-label is-2nd">
-                      {t("Type de soin souhaité", "العلاج المطلوب")}
+                      {t("Type de soin souhaité", "سبب الزيارة (اختياري)")}
                     </label>
                     <div className="tab-form-wrap">
                       {careOptions.map((option) => {
@@ -380,10 +389,11 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                   <div className="button-form-wrap">
                     <input
                       type="submit"
-                      value={t("Envoyer sur WhatsApp", "الإرسال عبر واتساب")}
+                      value={t("Envoyer sur WhatsApp", "متابعة الطلب عبر واتساب")}
                       className="form-submit-button w-button"
                     />
                     <div className="submit-button-infotext">
+                      {ar && <>ستُفتح محادثة واتساب لتراجع الرسالة وترسلها. لا يتأكد الموعد إلا بعد رد العيادة.<br /></>}
                       {t("Pour connaître les disponibilités, appelez le", "للاستفسار عن المواعيد المتاحة، اتصل بالعيادة على")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>.
                     </div>
                   </div>
@@ -391,9 +401,9 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                 {submitted && (
                   <div className="success-message w-form-done" style={{ display: "block" }}>
                     <div className="label-text">
-                      {t("Merci ! Votre récapitulatif est prêt sur WhatsApp.", "شكراً لك. ملخص طلبك جاهز على واتساب.")}
+                      {t("Merci ! Votre récapitulatif est prêt sur WhatsApp.", "إذا فُتحت محادثة واتساب، راجع الرسالة وأرسلها.")}
                       <br />
-                      {t("Notre secrétariat vous répond rapidement.", "سيرد عليك فريق الاستقبال في أقرب وقت.")}
+                      {t("Notre secrétariat vous répond rapidement.", "لتأكيد الموعد، انتظر رد العيادة أو اتصل بها. إذا لم تُفتح المحادثة، حاول مجدداً أو اتصل بالعيادة.")}
                     </div>
                   </div>
                 )}

@@ -88,8 +88,8 @@ export const BLOG_TOPIC_GUIDES: Record<SiteLanguage, BlogTopicGuide[]> = {
     {
       title: "القشور وتبييض الأسنان",
       description:
-        "يعرض دليل E-max والمركّب الفروقات التي يمكن مناقشتها مع طبيب الأسنان. ويساعد الفحص على التأكد من ملاءمة العلاج التجميلي لصحة الأسنان.",
-      guide: "قارن بين قشور E-max والمركّب",
+        "يعرض الدليل الفرق بين قشور إي ماكس والترميم بالكومبوزيت لمناقشته مع طبيب الأسنان. ويساعد الفحص على التأكد من ملاءمة العلاج التجميلي لصحة الأسنان.",
+      guide: "قارن بين قشور إي ماكس والترميم بالكومبوزيت",
       guideHref: "/blog/facettes-emax-ou-composite-esthetique",
       service: "اكتشف القشور والتبييض",
       serviceHref: "/soins/facettes-esthetique-kenitra",

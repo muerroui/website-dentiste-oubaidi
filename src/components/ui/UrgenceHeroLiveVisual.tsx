@@ -83,7 +83,7 @@ export function UrgenceHeroLiveVisual({ language = "fr-MA" }: { language?: SiteL
           <span>{t("Créneaux sur appel", "اتصل لمعرفة المواعيد المتاحة")}</span>
         </div>
         <div className="urg-floating-chip is-bottom">
-          <span>{t("Gare LGV · 4 min", "محطة البراق · 4 دقائق")}</span>
+          <span>{t("Gare LGV · 4 min", "بالقرب من محطة القطار بالقنيطرة")}</span>
         </div>
       </div>
 
@@ -107,7 +107,7 @@ export function UrgenceHeroLiveVisual({ language = "fr-MA" }: { language?: SiteL
         <div className="urg-live-meta">
           <span>{t(CLINIC_INFO.address.district, "حي ميموزا")}</span>
           <span aria-hidden="true">·</span>
-          <span>{t("Parking devant l’entrée", "موقف سيارات أمام المدخل")}</span>
+          <span>{t("Parking devant l’entrée", "الاستفسار عن ركن السيارات قرب المدخل")}</span>
         </div>
       </div>
     </aside>

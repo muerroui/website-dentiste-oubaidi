@@ -4,7 +4,7 @@ import { ContactPage } from "@/components/templates/ContactPage";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "حجز موعد عند طبيب الأسنان بالقنيطرة وعنوان العيادة | ميموزا سمايل",
-  description: "احجز موعداً في عيادة ميموزا سمايل بالقنيطرة بالهاتف أو واتساب. تعرف على أوقات العمل وعنوان العيادة وطريقة الوصول من محطة البراق.",
+  description: "احجز موعداً في عيادة ميموزا سمايل بالقنيطرة بالهاتف أو واتساب. تعرف على أوقات العمل وعنوان العيادة وطريقة الوصول من محطة القطار بالقنيطرة.",
   path: "/ar/contact",
   language: "ar-MA",
 });

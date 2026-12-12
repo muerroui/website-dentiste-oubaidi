@@ -51,12 +51,12 @@ const CONTACT_FAQS_AR = [
   {
     question: "هل يمكن الحصول على موعد طارئ في اليوم نفسه؟",
     answer:
-      "إذا شعرت بألم في الأسنان أو انكسر سن أو سقط تاج، اتصل على 05 30 59 48 00 للاستفسار عن أقرب موعد متاح. يمكنك كذلك مراسلة العيادة عبر واتساب.",
+      "إذا شعرت بألم في الأسنان أو انكسر سن أو سقط تاج، اتصل على \u206605 30 59 48 00\u2069 للاستفسار عن أقرب موعد متاح. يمكنك كذلك مراسلة العيادة عبر واتساب.",
   },
   {
-    question: "أين تقع عيادة ميموزا سمايل قرب محطة البراق بالقنيطرة؟",
+    question: "أين تقع عيادة ميموزا سمايل قرب محطة القطار بالقنيطرة؟",
     answer:
-      "تقع عيادتنا في 23 شارع شكيب أرسلان، إقامة خديجة أم المؤمنين، المكتب 01، القنيطرة 14000. تتوفر مواقف للسيارات أمام المدخل.",
+      "تقع عيادتنا في 23 شارع شكيب أرسلان، إقامة خديجة أم المؤمنين، المكتب رقم 01، القنيطرة 14000. يمكنك الاستفسار عن أماكن ركن السيارات بالقرب من العيادة.",
   },
 ];
 
@@ -74,7 +74,7 @@ export function ContactPage({ language = "fr-MA" }: { language?: SiteLanguage } 
             description={ar ? CLINIC_INFO_AR.hours.summary : CLINIC_INFO.hours.summary}
             imageSrc="/assets/mimosa-clinic-reception.jpg"
             imageAlt={ar ? `عنوان عيادة ميموزا سمايل بالقنيطرة، ${CLINIC_INFO_AR.address.full}` : `Adresse cabinet dentaire Mimosa Kénitra, ${CLINIC_INFO.address.full}`}
-            socialProofLabel={ar ? `${CLINIC_INFO_AR.address.district} · ${CLINIC_INFO_AR.address.full} · على بعد 4 دقائق من محطة البراق` : `${CLINIC_INFO.address.district} · ${CLINIC_INFO.address.full} · À 4 min de la Gare LGV`}
+            socialProofLabel={ar ? `${CLINIC_INFO_AR.address.district} · ${CLINIC_INFO_AR.address.full} · بالقرب من محطة القطار بالقنيطرة` : `${CLINIC_INFO.address.district} · ${CLINIC_INFO.address.full} · À 4 min de la Gare LGV`}
             showAvatars={false}
             variantClass="w-variant-eee3793a-dcd9-7c01-b450-dd23dc991336"
           />
@@ -129,9 +129,9 @@ export function ContactPage({ language = "fr-MA" }: { language?: SiteLanguage } 
 
           <section id="dr-oubaidi" className="section light-subtle">
             <div className="container is-narrow">
-              <h2 className="heading is-large">{ar ? `${CLINIC_INFO_AR.doctorFullName}، طبيب وجراح أسنان` : `${CLINIC_INFO.doctorFullName}, chirurgien-dentiste`}</h2>
+              <h2 className="heading is-large">{ar ? `${CLINIC_INFO_AR.doctorFullName}، طبيب أسنان` : `${CLINIC_INFO.doctorFullName}, chirurgien-dentiste`}</h2>
               <p className="paragraph">
-                {t("Le Dr Younes Oubaidi reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra. Le premier rendez-vous permet de faire le bilan, de discuter des options et de préparer un devis écrit pour les soins envisagés.", "يستقبل الدكتور يونس العبيدي المرضى في عيادة ميموزا سمايل بحي ميموزا في القنيطرة. في الزيارة الأولى، يفحص الطبيب أسنانك، ويشرح لك خيارات العلاج وتكلفة كل خيار قبل البدء.")}
+                {t("Le Dr Younes Oubaidi reçoit au cabinet Mimosa Smile, quartier Mimosa à Kénitra. Le premier rendez-vous permet de faire le bilan, de discuter des options et de préparer un devis écrit pour les soins envisagés.", "يستقبل الدكتور يونس العبيدي المرضى في عيادة ميموزا سمايل بحي ميموزا في القنيطرة. في الزيارة الأولى، يفحص الطبيب أسنانك ويشرح لك الخيارات المناسبة. ويمكنك طلب تقدير مكتوب لتكلفة العلاج المقترح قبل البدء.")}
               </p>
               <p className="paragraph">
                 <Link href={ar ? getArabicPath("/tarifs-mutuelles") : "/tarifs-mutuelles"}>{t("Comprendre les tarifs et le devis", "تكلفة علاج الأسنان وعرض السعر")}</Link>
