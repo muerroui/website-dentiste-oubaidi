@@ -72,7 +72,7 @@ export const SOINS_DATA: SoinData[] = [
     seoTitle:
       "Facettes et blanchiment dentaire à Kénitra | Mimosa Smile",
     seoDescription:
-      "Facettes E-max, composite et blanchiment dentaire à Kénitra. Découvrez les différences, le bilan esthétique et le devis avec le Dr. Oubaidi.",
+      "Blanchiment dentaire et facettes à Kénitra : comparez les options, le bilan esthétique et les éléments du devis. Contactez Mimosa Smile pour discuter du soin adapté à votre situation.",
     procedureType: "Cosmetic Dental Procedure",
     cardImage: "/assets/mimosa-spec-facettes.jpg",
     heroImages: [
@@ -350,7 +350,7 @@ export const SOINS_DATA: SoinData[] = [
     seoTitle:
       "Implant dentaire à Kénitra : bilan et devis | Mimosa Smile",
     seoDescription:
-      "Implant dentaire à Kénitra : bilan, imagerie si indiquée, pose, couronne et devis. Le Dr Oubaidi vous aide à comprendre les étapes et les options selon votre situation.",
+      "Vous envisagez un implant dentaire à Kénitra ? Découvrez le bilan, les étapes et les éléments du devis, puis contactez le cabinet pour évaluer votre situation.",
     procedureType: "Dental Implant Surgery",
     cardImage: "/assets/mimosa-spec-implants.jpg",
     heroImages: [
@@ -496,7 +496,7 @@ export const SOINS_DATA: SoinData[] = [
     seoTitle:
       "Orthodontie à Kénitra : aligneurs et appareils dentaires | Mimosa Smile",
     seoDescription:
-      "Orthodontie pour adultes et adolescents à Kénitra. Comparez aligneurs transparents et appareils dentaires fixes, puis découvrez le bilan, le suivi et les modalités du devis.",
+      "À Kénitra, comparez aligneurs transparents et appareil dentaire fixe. Le bilan précise les options, le suivi et le devis ; contactez le cabinet pour un rendez-vous.",
     procedureType: "Orthodontic Treatment",
     cardImage: "/assets/mimosa-spec-orthodontie.jpg",
     heroImages: [

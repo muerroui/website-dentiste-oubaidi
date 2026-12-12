@@ -14,7 +14,6 @@ interface HeroPrimaryProps {
   exploreHref?: string;
   socialProofLabel?: string;
   showAvatars?: boolean;
-  fiveStars?: boolean;
   variantClass?: string;
 }
 
@@ -29,7 +28,6 @@ export function HeroPrimary({
   exploreHref,
   socialProofLabel,
   showAvatars = true,
-  fiveStars = true,
   variantClass = "",
 }: HeroPrimaryProps) {
   const ar = language === "ar-MA";
@@ -58,10 +56,9 @@ export function HeroPrimary({
             <SocialProof
               label={socialProofLabel}
               showAvatars={showAvatars}
-              fiveStars={fiveStars}
             />
           ) : (
-            <SocialProof label={ar ? "بتوصية من مرضانا في حي ميموزا" : undefined} />
+            <SocialProof label={ar ? "عيادة أسنان في حي ميموزا · القنيطرة" : undefined} />
           )}
         </div>
         <div className="hero-primary-about">

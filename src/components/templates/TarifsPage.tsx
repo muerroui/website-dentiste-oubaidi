@@ -28,7 +28,6 @@ export function TarifsPage({ language = "fr-MA" }: { language?: SiteLanguage } =
             ctaHref="#tableau-honoraires"
             socialProofLabel={t("Devis écrit pour les soins proposés", "تقدير مكتوب لتكلفة العلاج المقترح")}
             showAvatars={false}
-            fiveStars={true}
             variantClass="w-variant-f85cf866-3f35-3295-b07d-cead9cf31d65"
           />
           <TarifsTreatmentsGridSection language={language} />

@@ -65,7 +65,6 @@ export function BlogIndexTemplate({ language }: { language: SiteLanguage }) {
             exploreHref="#articles"
             socialProofLabel={labels.clinicGuides}
             showAvatars={false}
-            fiveStars={false}
           />
 
           <section id="articles" className="section light-strong">

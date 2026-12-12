@@ -76,7 +76,6 @@ export function ContactPage({ language = "fr-MA" }: { language?: SiteLanguage } 
             imageAlt={ar ? `عنوان عيادة ميموزا سمايل بالقنيطرة، ${CLINIC_INFO_AR.address.full}` : `Adresse cabinet dentaire Mimosa Kénitra, ${CLINIC_INFO.address.full}`}
             socialProofLabel={ar ? `${CLINIC_INFO_AR.address.district} · ${CLINIC_INFO_AR.address.full} · على بعد 4 دقائق من محطة البراق` : `${CLINIC_INFO.address.district} · ${CLINIC_INFO.address.full} · À 4 min de la Gare LGV`}
             showAvatars={false}
-            fiveStars={true}
             variantClass="w-variant-eee3793a-dcd9-7c01-b450-dd23dc991336"
           />
 

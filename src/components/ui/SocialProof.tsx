@@ -1,13 +1,11 @@
 interface SocialProofProps {
   label?: string;
   showAvatars?: boolean;
-  fiveStars?: boolean;
 }
 
 export function SocialProof({
-  label = "Plébiscité par nos patients au Quartier Mimosa",
+  label = "Cabinet dentaire au Quartier Mimosa · Kénitra",
   showAvatars = true,
-  fiveStars = true,
 }: SocialProofProps) {
   return (
     <div className="hero-social-proof">
@@ -43,42 +41,6 @@ export function SocialProof({
       )}
       <div className="hero-social-proof-content">
         <p className="label-text">{label}</p>
-        <div className="hero-social-proof-icons">
-          <img
-            src="/assets/caliora/69e9ec14c41a853ce4c5c687_star.svg"
-            loading="lazy"
-            alt=""
-            className="hero-social-proof-icon"
-          />
-          <img
-            src="/assets/caliora/69e9ec14c41a853ce4c5c687_star.svg"
-            loading="lazy"
-            alt=""
-            className="hero-social-proof-icon"
-          />
-          <img
-            src="/assets/caliora/69e9ec14c41a853ce4c5c687_star.svg"
-            loading="lazy"
-            alt=""
-            className="hero-social-proof-icon"
-          />
-          <img
-            src="/assets/caliora/69e9ec14c41a853ce4c5c687_star.svg"
-            loading="lazy"
-            alt=""
-            className="hero-social-proof-icon"
-          />
-          <img
-            src={
-              fiveStars
-                ? "/assets/caliora/69e9ec14c41a853ce4c5c687_star.svg"
-                : "/assets/caliora/69e9ec874104e27dcd3e8dc7_star-half.svg"
-            }
-            loading="lazy"
-            alt=""
-            className="hero-social-proof-icon"
-          />
-        </div>
       </div>
     </div>
   );

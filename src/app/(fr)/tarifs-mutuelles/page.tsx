@@ -5,7 +5,7 @@ import { TarifsPage } from "@/components/templates/TarifsPage";
 export const metadata: Metadata = buildPageMetadata({
   title: "Tarifs dentaires à Kénitra, devis et mutuelles | Mimosa Smile",
   description:
-    "Consultation, détartrage, urgence, implant ou orthodontie à Kénitra : découvrez ce qui fait varier les honoraires et comment obtenir un devis dentaire écrit.",
+    "Quel est le prix d’une consultation ou d’un soin dentaire à Kénitra ? Découvrez ce qui fait varier les honoraires et demandez au cabinet un devis écrit après le bilan.",
   path: "/tarifs-mutuelles",
 });
 
