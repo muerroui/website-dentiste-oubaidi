@@ -329,9 +329,9 @@ export const SOINS_DATA: SoinData[] = [
           "La sensibilité varie selon les personnes et l’état des gencives. Signalez-la avant la séance pour que le dentiste adapte le soin.",
       },
       {
-        question: "Pourquoi utiliser la dévitalisation par endodontie mécanisée ?",
+        question: "En quoi consiste un traitement de canal (dévitalisation) ?",
         answer:
-          "Lorsque la carie atteint le nerf, le traitement canal dentaire mécanisé sous anesthésie locale nettoie et obture les racines avec grande précision, tout en restant confortable.",
+          "Lorsque la carie atteint la pulpe, le traitement de canal consiste à nettoyer puis obturer les canaux de la dent. Le dentiste précise après examen si ce soin est indiqué et comment il se déroule sous anesthésie locale.",
       },
       {
         question: "Le composite dentaire esthétique remplace-t-il bien l’amalgame ?",
@@ -472,7 +472,7 @@ export const SOINS_DATA: SoinData[] = [
       {
         question: "De quoi dépend le prix d’un implant dentaire à Kénitra ?",
         answer:
-          "Le budget dépend du nombre d’implants, de la couronne retenue et des actes nécessaires au bilan. Le devis écrit précise les étapes, les éléments inclus et les modalités de règlement.",
+          "Le prix d’un implant dentaire dépend du nombre d’implants, de l’imagerie et des soins préparatoires éventuels, de la pose, du pilier et de la couronne. Le devis écrit distingue chaque étape et les frais inclus.",
       },
       {
         question: "La pose d’un implant dentaire Kénitra est-elle douloureuse ?",
@@ -532,7 +532,7 @@ export const SOINS_DATA: SoinData[] = [
     leadParagraph:
       "Le bilan porte sur l’alignement des dents, les contacts à la fermeture et la santé des gencives. Une empreinte optique peut aider à préparer le traitement.",
     introParagraph:
-      "Les aligneurs sont des gouttières amovibles. Les bagues céramiques sont fixées aux dents pendant le traitement. L’indication, la durée, les contrôles et le coût dépendent des mouvements à réaliser et de l’état des dents et des gencives.",
+      "Les aligneurs sont des gouttières amovibles. Les bagues céramiques sont fixées aux dents pendant le traitement. Le prix d’un appareil dentaire ou d’aligneurs, la durée et les contrôles dépendent des mouvements à réaliser et de l’état des dents et des gencives.",
     section1Title: "Liberté au quotidien & modélisation orthodontique 3D",
     bulletGroup1: [
       "Gouttière dentaire transparente amovible pour manger et brosser sans gêne",
@@ -702,7 +702,7 @@ export const SOINS_DATA: SoinData[] = [
       { label: "Prendre rendez-vous", href: "/contact-acces-kenitra", icon: "/assets/caliora/69de103275ea304932a1e4a0_mouth-mirror.svg" },
     ],
     faq: [
-      { question: "Faut-il choisir un bridge ou un implant ?", answer: "Le choix dépend notamment de l’état des dents voisines, des gencives, de l’os et de vos priorités. Le bilan permet de comparer les options, leur entretien et leur devis." },
+      { question: "Faut-il choisir un bridge ou un implant ?", answer: "Un bridge s’appuie généralement sur les dents voisines, tandis qu’un implant est placé dans l’os pour soutenir une couronne. Le bilan tient compte des dents voisines, des gencives et de l’os, puis compare l’entretien et le devis de chaque option." },
       { question: "Quelle différence entre un inlay et une couronne ?", answer: "Un inlay restaure une partie de la dent. Une couronne recouvre la partie visible de la dent. Les indications dépendent de la quantité de tissu sain restant." },
       { question: "Puis-je obtenir un prix sans bilan ?", answer: "Le devis d’une prothèse dépend de la solution et des actes nécessaires. Le bilan permet de préciser le nombre d’éléments et ce qui est inclus." },
     ],

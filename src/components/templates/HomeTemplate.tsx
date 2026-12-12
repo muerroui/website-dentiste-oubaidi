@@ -106,7 +106,7 @@ export function HomeTemplate({ language = "fr-MA" }: { language?: SiteLanguage }
         <main className="main">
           <HeroPrimary
             language={language}
-            title={t("Clinique Dentaire & Dentiste à Kénitra", "عيادة ميموزا سمايل لطب الأسنان بالقنيطرة")}
+            title={t("Clinique Dentaire & Dentiste à Kénitra", "طبيب أسنان بالقنيطرة – عيادة ميموزا سمايل")}
             description={t("Le Dr Younes Oubaidi vous reçoit au quartier Mimosa pour un bilan, des soins dentaires, des implants ou des facettes. En cas d’urgence, contactez le cabinet pour connaître les créneaux disponibles.", "يستقبلكم الدكتور يونس العبيدي في عيادة ميموزا سمايل بحي ميموزا لإجراء الفحص والعناية بأسنانكم، من العلاج اليومي إلى الزراعة وتجميل الأسنان. وفي الحالات المستعجلة، اتصلوا بالعيادة لمعرفة أقرب موعد متاح.")}
             imageSrc="/assets/mimosa-hero-kenitra.jpg"
             imageAlt={t("Clinique dentaire Mimosa Smile Dr. Oubaidi dentiste Kénitra", "عيادة ميموزا سمايل لطب الأسنان بالقنيطرة")}

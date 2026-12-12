@@ -438,7 +438,7 @@ export const ARTICLES_DATA: ArticleData[] = [
         ],
       },
       {
-        h2: "Qu’est-ce qui peut justifier une extraction ?",
+        h2: "Quand envisager l’extraction d’une dent de sagesse ?",
         paragraphs: [
           "Une dent de sagesse incluse ou partiellement sortie peut rester en place lorsqu’elle ne pose pas de problème. Des infections répétées, certaines caries ou une atteinte de la dent voisine peuvent conduire à discuter son extraction.",
           "Le dentiste examine la zone et peut proposer une radiographie pour voir la position de la dent et de ses racines. Selon la difficulté du cas, il explique les options, les risques et l’intérêt éventuel d’une orientation pour le geste.",

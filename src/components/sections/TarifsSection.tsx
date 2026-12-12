@@ -40,7 +40,7 @@ const TREATMENT_CARDS = [
     tag: "Sourire E-max",
     title: "Facettes & Blanchiment",
     description:
-      "Maquette d’essai en bouche et devis détaillé avant collage de facettes E-max ou éclaircissement médical.",
+      "Le prix d’un blanchiment dentaire ou de facettes E-max est précisé après le bilan esthétique, avec un essai en bouche si indiqué.",
     image: "/assets/mimosa-soin-facettes.jpg",
     alt: "Facettes dentaires E-max Kénitra",
     href: "/soins/facettes-esthetique-kenitra",
@@ -99,7 +99,7 @@ const TREATMENT_CARDS_AR = [
     tag: "قشور إي ماكس (E-max) لتجميل الابتسامة",
     title: "قشور الأسنان والتبييض",
     description:
-      "معاينة بنموذج تجريبي في الفم وعرض سعر مفصل قبل تثبيت قشور إي ماكس أو التبييض الطبي.",
+      "تُحدَّد تكلفة تبييض الأسنان أو قشور إي ماكس بعد الفحص التجميلي، مع تجربة نموذج داخل الفم عند الحاجة.",
     image: "/assets/mimosa-soin-facettes.jpg",
     alt: "قشور الأسنان إي ماكس بالقنيطرة",
     href: "/soins/facettes-esthetique-kenitra",
@@ -161,7 +161,7 @@ const FEE_ROWS: {
     act: "Détartrage & Soin des Gencives",
     protocol:
       "Nettoyage du tartre et polissage selon l’état des dents et des gencives.",
-    modality: "Le devis dépend du soin nécessaire et du nombre éventuel de séances.",
+    modality: "Le prix du détartrage dépend du bilan et du nombre de séances nécessaires. Demandez un devis après l’examen.",
   },
   {
     category: "bilan",
@@ -174,7 +174,7 @@ const FEE_ROWS: {
     act: "Implant Titane & Couronne Zircone",
     protocol:
       "Étude Cone Beam 3D, pose de l’implant titane CE et couronne zircone définitive.",
-    modality: "Le devis distingue le bilan, la pose et la restauration. Demandez ce qui est inclus à chaque étape.",
+    modality: "Le prix d’un implant dentaire dépend du bilan, de la pose et de la couronne. Vérifiez ce que comprend chaque étape du devis.",
   },
   {
     category: "prothese",
@@ -195,7 +195,7 @@ const FEE_ROWS: {
     act: "Aligneurs Invisibles & Orthodontie",
     protocol:
       "Scan optique 3D, série de gouttières transparentes et contrôles périodiques.",
-    modality: "Le montant dépend du plan et du suivi. Demandez si les contrôles et la contention sont compris.",
+    modality: "Le prix d’un appareil dentaire dépend du plan et du suivi. Demandez si les contrôles et la contention sont compris.",
   },
 ];
 
@@ -217,7 +217,7 @@ const FEE_ROWS_AR: {
     act: "إزالة الجير وعلاج اللثة",
     protocol:
       "إزالة الجير وتلميع الأسنان بحسب حالة الأسنان واللثة.",
-    modality: "يعتمد السعر على العلاج اللازم وعدد الجلسات المحتملة.",
+    modality: "تتحدد تكلفة إزالة الجير بعد فحص الأسنان واللثة، بحسب العلاج اللازم وعدد الجلسات.",
   },
   {
     category: "bilan",
@@ -230,7 +230,7 @@ const FEE_ROWS_AR: {
     act: "زرعة تيتانيوم وتاج زيركون",
     protocol:
       "تخطيط بالتصوير المقطعي ثلاثي الأبعاد وتركيب زرعة تيتانيوم بمعيار CE وتاج زيركون دائم.",
-    modality: "يفصل عرض السعر بين الفحص ووضع الزرعة وتركيب التاج. استفسر عما تشمله كل مرحلة.",
+    modality: "تختلف تكلفة زراعة الأسنان بحسب الفحص وتركيب الزرعة والتاج. اسأل عمّا يتضمنه تقدير التكلفة في كل مرحلة.",
   },
   {
     category: "prothese",
@@ -251,7 +251,7 @@ const FEE_ROWS_AR: {
     act: "تقويم الأسنان الشفاف",
     protocol:
       "مسح ضوئي ثلاثي الأبعاد وسلسلة من القوالب الشفافة ومراجعات دورية.",
-    modality: "تعتمد التكلفة على خطة العلاج والمتابعة. اسأل إن كانت المراجعات ومثبّت التقويم مشمولة.",
+    modality: "تعتمد تكلفة جهاز التقويم على خطة العلاج والمتابعة. اسأل إن كانت المراجعات ومثبّت التقويم مشمولة.",
   },
 ];
 

@@ -58,7 +58,7 @@ const FIRST_AID_ITEMS = [
   {
     question: "Joue ou gencive gonflée : quand demander de l’aide ?",
     answer:
-      "Demandez rapidement un avis dentaire. Si vous avez du mal à respirer ou à avaler, ou si le visage ou le cou est très gonflé, contactez les secours locaux ou les urgences hospitalières sans attendre.",
+      "Si votre joue ou votre gencive gonfle, notamment si vous suspectez un abcès dentaire, demandez rapidement un avis dentaire. Si vous avez du mal à respirer ou à avaler, ou si le visage ou le cou est très gonflé, contactez les secours locaux ou les urgences hospitalières sans attendre.",
   },
   {
     question: "Douleur aiguë : que faut-il absolument éviter ?",
@@ -81,7 +81,7 @@ const FIRST_AID_ITEMS_AR = [
   {
     question: "متى تطلب المساعدة إذا تورم الخد أو اللثة؟",
     answer:
-      "اطلب استشارة لطبيب الأسنان بسرعة. إذا واجهت صعوبة في التنفس أو البلع، أو تورماً شديداً في الوجه أو الرقبة، فاتصل بخدمات الطوارئ المحلية أو توجه إلى قسم المستعجلات دون تأخير.",
+      "إذا تورم الخد أو اللثة، ولا سيما إذا اشتبهت في وجود خراج في الأسنان، فاطلب فحصاً لدى طبيب الأسنان بسرعة. وإذا واجهت صعوبة في التنفس أو البلع، أو تورماً شديداً في الوجه أو الرقبة، فاتصل بخدمات الطوارئ المحلية أو توجه إلى قسم المستعجلات دون تأخير.",
   },
   {
     question: "ما الذي يجب تجنبه في حالة الألم الحاد؟",
@@ -102,6 +102,11 @@ const URGENCE_FAQS = [
       `Appelez le ${CLINIC_INFO.phoneDisplay} avant de vous déplacer pour confirmer les disponibilités. Vous pouvez aussi joindre le secrétariat sur WhatsApp au ${CLINIC_INFO.whatsappDisplay}.`,
   },
   {
+    question: "Cherchez-vous un dentiste de garde à Kénitra ?",
+    answer:
+      `Appelez le ${CLINIC_INFO.phoneDisplay} avant de vous déplacer pour vérifier les disponibilités. Vous pouvez aussi joindre le secrétariat sur WhatsApp au ${CLINIC_INFO.whatsappDisplay}.`,
+  },
+  {
     question: "Quel est le coût d’une consultation d’urgence ?",
     answer:
       "Demandez au cabinet le prix de la consultation et si une éventuelle radio est comprise. Le traitement proposé après l’examen est expliqué séparément, avec les frais précisés dans le devis. Le remboursement dépend de votre organisme et de votre contrat.",
@@ -118,6 +123,11 @@ const URGENCE_FAQS_AR = [
     question: "هل تستقبلون طوارئ الأسنان بالقنيطرة دون موعد؟",
     answer:
       `اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للتأكد من الموعد المتاح. يمكنك أيضاً مراسلة فريق الاستقبال عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
+  },
+  {
+    question: "هل تبحث عن طبيب أسنان مناوب في القنيطرة؟",
+    answer:
+      `اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للتأكد من توفر موعد. يمكنك أيضاً مراسلة فريق الاستقبال عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
   },
   {
     question: "كم تبلغ تكلفة استشارة طبيب الأسنان في حالة طارئة؟",
