@@ -169,6 +169,15 @@ export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
                   </ul>
                   <p>{soin.closingParagraph}</p>
 
+                  {soin.aftercareSections?.map((section) => (
+                    <section key={section.title}>
+                      <h3>{section.title}</h3>
+                      {section.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </section>
+                  ))}
+
                   {soin.contentLinks && (
                     <>
                       <h3>{arabic ? "الاستعداد لموعد الفحص" : "Préparer votre consultation"}</h3>

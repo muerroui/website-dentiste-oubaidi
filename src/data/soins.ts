@@ -46,6 +46,7 @@ export interface SoinData {
   middleParagraphs: string[];
   bulletGroup2: string[];
   closingParagraph: string;
+  aftercareSections?: { title: string; paragraphs: string[] }[];
   relatedArticleSlugs: string[];
   contentLinks?: Pick<SoinRelatedLink, "label" | "href">[];
   sources?: Pick<SoinRelatedLink, "label" | "href">[];
@@ -427,6 +428,36 @@ export const SOINS_DATA: SoinData[] = [
     ],
     closingParagraph:
       "Sollicitez votre bilan pré-implantaire à Kénitra : vous repartez avec la lecture de votre scanner 3D et un devis clair adapté à votre cas.",
+    aftercareSections: [
+      {
+        title: "Après la pose d’un implant : les suites possibles",
+        paragraphs: [
+          "Ces informations sont générales. Les consignes du chirurgien qui a réalisé l’intervention priment : elles peuvent varier selon votre situation et le geste effectué.",
+          "Une gêne ou une douleur, un gonflement, des ecchymoses et un léger saignement peuvent survenir après la pose. Leur intensité varie d’une personne à l’autre.",
+        ],
+      },
+      {
+        title: "Entretien et hygiène autour de l’implant",
+        paragraphs: [
+          "Pendant la cicatrisation, suivez les indications du chirurgien pour nettoyer la zone opérée. Demandez quand reprendre le brossage habituel à cet endroit et si un produit de rinçage est indiqué.",
+          "À long terme, l’entretien repose sur le brossage et le nettoyage quotidien des espaces autour de la couronne sur implant, associés aux soins professionnels. Demandez à votre dentiste de vous montrer les moyens de nettoyage adaptés.",
+        ],
+      },
+      {
+        title: "Pourquoi garder les rendez-vous de suivi ?",
+        paragraphs: [
+          "Les contrôles après la chirurgie permettent de vérifier la cicatrisation et de retirer les fils si nécessaire. Respectez le calendrier communiqué par l’équipe qui vous soigne.",
+          "Une fois le traitement terminé, des contrôles et un entretien professionnel restent nécessaires. Leur fréquence est fixée avec votre dentiste pour surveiller l’implant et les tissus qui l’entourent.",
+        ],
+      },
+      {
+        title: "Quels signes doivent vous faire consulter ?",
+        paragraphs: [
+          "Contactez rapidement le chirurgien ou le cabinet en cas de fièvre, de douleur non soulagée par le traitement prescrit, de pus, de gencive rouge ou gonflée autour de l’implant, ou si l’implant semble bouger. Ces signes nécessitent un examen pour en rechercher la cause.",
+          "Demandez une prise en charge médicale urgente si le saignement ne s’arrête pas ou si le visage ou le cou gonfle fortement. En cas de difficulté à respirer ou à avaler, contactez immédiatement les secours locaux ou rendez-vous aux urgences hospitalières.",
+        ],
+      },
+    ],
     relatedArticleSlugs: [
       "bilan-implant-dentaire-3d-kenitra",
       "couronne-zircone-ou-inlay-ceramique",
@@ -434,9 +465,6 @@ export const SOINS_DATA: SoinData[] = [
     contentLinks: [
       { label: "Comparer implant, couronne et bridge dentaire", href: "/soins/protheses-dentaires-kenitra" },
       { label: "Modalités du devis implantaire", href: "/tarifs-mutuelles#tableau-honoraires" },
-    ],
-    sources: [
-      { label: "Mayo Clinic — Chirurgie implantaire et greffe osseuse", href: "https://www.mayoclinic.org/tests-procedures/dental-implant-surgery/about/pac-20384622" },
     ],
     associatedCard: {
       tag: "Implantologie Cone Beam",

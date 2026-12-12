@@ -33,6 +33,8 @@ La page publiée a été ouverte dans le navigateur. Canonique : `https://mimosa
 
 Ces questions ne sont pas intégrées au contenu public et ne constituent pas des recommandations cliniques.
 
+Mise à jour du 12 décembre 2026 : l’utilisateur a autorisé un brouillon d’information générale sur les suites, l’hygiène, le suivi et les signes d’alerte, fondé sur les sources ci-dessous et intégré aux pages Implants FR/AR. Cette autorisation ne vaut pas validation clinique par le Dr Oubaidi. Les questions suivantes restent pertinentes pour personnaliser les consignes officielles du cabinet.
+
 ### Implants
 
 1. Quelles suites peuvent être décrites au patient, avec quelles variations et limites ?
@@ -81,4 +83,28 @@ Correction ciblée : six variantes WebP (400 et 800 px) pour `mimosa-spec-implan
 - Liens Urgence → article vérifiés en FR et AR ; sections couronne/bridge et repères factuels d'accueil vérifiés en HTML.
 - Rendu mobile vérifié à 390 × 844 : les trois nouvelles variantes 400 px sont sélectionnées et chargées sur Implants, sans débordement horizontal. Sections Prothèses arabes présentes, langue `ar-MA`, direction RTL, sans débordement horizontal. Le réglage temporaire de largeur du navigateur a été réinitialisé.
 - `git diff --check` effectué ; aucune modification du site en production ni des réglages GSC.
-- Le contenu complémentaire Implants, les qualifications nouvelles et les protocoles spécifiques restent hors du site en l'absence de validation.
+- Lors de la première intervention, les compléments Implants étaient laissés hors du site. La section suivante décrit l'ajout ultérieur d'informations générales sourcées, autorisé par l'utilisateur ; aucune nouvelle qualification ni aucun protocole propre au cabinet n'est ajouté.
+
+## Complément Implants FR/AR : traçabilité du brouillon général
+
+Les quatre sections sont placées après la présentation des étapes et du devis. Le texte indique leur portée générale et la priorité des instructions du chirurgien. Il ne donne aucun dosage, protocole médicamenteux, délai postopératoire précis ni diagnostic. Il n'est pas présenté comme validé par le praticien. L'ajout au code n'entraîne pas de publication à lui seul.
+
+| Section / conseil | Source vérifiée le 12 décembre 2026 | Portée retenue |
+| --- | --- | --- |
+| Suites possibles et contrôle de la cicatrisation, retrait des fils si nécessaire | [Guy’s and St Thomas’ NHS, After having a dental implant](https://www.guysandstthomas.nhs.uk/health-information/dental-implants/after-having-dental-implant) | Gêne, gonflement, ecchymoses, saignement léger ; rendez-vous de suivi. Fiche revue en décembre 2024, prochaine révision annoncée en décembre 2027. Pas de calendrier repris pour le cabinet. |
+| Nettoyage pendant la cicatrisation ; fièvre, douleur non soulagée, saignement persistant et gonflement important | [Veterans Health Library, Dental Implants: After Surgery](https://veteranshealthlibrary.va.gov/TestsTreatments/DentalHealth/3,89709) | Nettoyage à préciser avec le chirurgien ; recours rapide ou urgent selon les signes. Revue annuelle affichée : 2/1/2025. Pas de dosage ni de consigne de bain de bouche repris. |
+| Hygiène quotidienne, maintenance professionnelle, fréquence des contrôles, pus et mobilité | [Association of Dental Implantology, Aftercare](https://www.adi.org.uk/patient-information/aftercare/) | Entretien général et consultation en cas de signes préoccupants ; aucune date de révision affichée sur la page consultée. Pas de promesse de durée de vie ni de fréquence universelle des visites. |
+| Difficulté à respirer ou à avaler | [NHS, Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) | Recours immédiat aux secours ou aux urgences ; aucune déduction de diagnostic d'abcès chez le lecteur. Fiche revue le 18 mars 2026, prochaine révision annoncée le 18 mars 2029. Aucun numéro britannique transposé au Maroc. |
+
+À la demande ultérieure de l’utilisateur, les références ne sont plus affichées sur les pages Implants FR/AR ; leur traçabilité est conservée dans ce document interne. L'arabe reprend le même niveau d'urgence et les mêmes limites que le français. Les autres sources consultées (CUH et EFP) ne sont pas nécessaires pour étayer les conseils retenus.
+
+### Validation requise avant de transformer le brouillon en consignes officielles du cabinet
+
+- Modalités exactes de nettoyage de la plaie et reprise du brossage ; éventuelle indication d'un rinçage et ses modalités.
+- Organisation des contrôles postopératoires, retrait des fils et maintenance à long terme, actes inclus et interlocuteurs.
+- Contact et orientation effectivement proposés après l'intervention, notamment hors horaires d'ouverture.
+- Relecture clinique de la formulation des suites et des signes d'alerte dans les deux langues.
+
+Les médicaments, restrictions alimentaires ou d'activité, délais de guérison, contre-indications et limites individuelles restent à préciser par le chirurgien. Les différentes fiches hospitalières ne donnent pas toutes les mêmes modalités pratiques : aucun protocole uniforme n'a été déduit de ces différences.
+
+Vérifications du complément : build de production et TypeScript réussis. Dans le HTML généré des deux pages Implants : quatre nouvelles sections présentes sans titres en double, un seul H1 et canonique attendue ; langues `fr-MA` / `ar-MA`, sens LTR / RTL. Après retrait des références visibles, compilation relancée et absence du bloc de sources vérifiée dans le HTML FR/AR ; le rappel de portée générale et de priorité du chirurgien est conservé. `git diff --check` sans erreur. Ce contrôle technique ne vaut pas validation médicale. Aucun déploiement de ce complément effectué pendant cette intervention.
