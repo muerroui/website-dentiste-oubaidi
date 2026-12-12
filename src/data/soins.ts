@@ -37,6 +37,7 @@ export interface SoinData {
   contentTitle: string;
   leadParagraph: string;
   introParagraph: string;
+  treatmentSections?: { title: string; paragraphs: string[] }[];
   section1Title: string;
   bulletGroup1: string[];
   clinicalStepsTitle: string;
@@ -245,8 +246,8 @@ export const SOINS_DATA: SoinData[] = [
     leadParagraph:
       "Le dentiste examine les dents et les gencives avant le nettoyage. Signalez si vos dents sont sensibles ou si vos gencives saignent au brossage, afin que le soin soit adapté.",
     introParagraph:
-      "Le détartrage enlève la plaque et le tartre. Selon le bilan, un polissage ou un suivi des gencives peut être proposé. Si le rendez-vous concerne une carie ou une douleur, le dentiste vous explique le soin indiqué et les modalités du devis.",
-    section1Title: "Traitements conservateurs & prophylaxie gingivale",
+      "Le détartrage enlève la plaque et le tartre. Selon l’examen, le dentiste peut proposer un détartrage ou des soins parodontaux plus approfondis. Le bilan permet de préciser le soin nécessaire, le suivi des gencives et ce que comprend le devis. Si le rendez-vous concerne une carie ou une douleur, le dentiste vous explique le soin indiqué.",
+    section1Title: "Détartrage, soins des gencives et des caries",
     bulletGroup1: [
       "Détartrage et polissage selon l’examen des dents et des gencives",
       "Soin des caries par composite dentaire esthétique invisible, sans mercure",
@@ -659,10 +660,26 @@ export const SOINS_DATA: SoinData[] = [
       "Une couronne recouvre une dent fragilisée ou constitue la partie visible d’un implant. Un bridge remplace une ou plusieurs dents manquantes en prenant appui sur les dents voisines dans sa forme classique.",
     introParagraph:
       "Au Quartier Mimosa à Kénitra, le bilan avec le Dr Oubaidi permet d’examiner la dent et ses appuis, de comparer les solutions et de préciser celles qui peuvent être réalisées au cabinet ou nécessitent une orientation.",
-    section1Title: "Comparer les options de prothèse dentaire",
+    treatmentSections: [
+      {
+        title: "Couronne dentaire : protéger une dent fragilisée",
+        paragraphs: [
+          "La couronne recouvre la partie visible d’une dent préparée. Elle peut être envisagée pour une dent très fragilisée, selon ce que montre l’examen. La zircone fait partie des matériaux possibles.",
+          "Avant le traitement, demandez quelle partie de la dent peut être préservée, quel matériau est adapté et si un soin préalable est nécessaire. Faites préciser les étapes prévues et les éléments inclus dans le devis : nombre de dents, matériau, provisoire et rendez-vous de suivi.",
+          "L’entretien et les contrôles contribuent à la durée de vie de la restauration. Demandez au dentiste les consignes adaptées à votre couronne et le calendrier de suivi.",
+        ],
+      },
+      {
+        title: "Bridge dentaire : remplacer une dent manquante",
+        paragraphs: [
+          "Un bridge remplace une ou plusieurs dents manquantes en prenant appui sur les dents voisines dans sa forme classique. Sa pertinence dépend de l’état et de la solidité de ces appuis.",
+          "Le bilan permet de préciser si les dents voisines peuvent servir d’appui et où l’acte pourra être réalisé. Demandez quels soins préalables seraient nécessaires, quelles étapes sont prévues et ce qu’implique l’entretien.",
+          "Pour le devis, vérifiez le nombre d’éléments, le matériau, les travaux préparatoires, le provisoire et les modalités de suivi. Faites préciser les consignes d’entretien du bridge lors du bilan.",
+        ],
+      },
+    ],
+    section1Title: "Les autres options à comparer au bilan",
     bulletGroup1: [
-      "Couronne en zircone : restauration fixe qui peut recouvrir une dent dont la structure restante a besoin d’être protégée.",
-      "Bridge dentaire : remplacement fixe qui dépend de l’état et de la solidité des appuis.",
       "Implant : racine artificielle placée dans l’os qui peut soutenir une couronne. Son indication dépend du bilan.",
       "Prothèse amovible : solution que le patient peut retirer pour l’entretien. Elle peut être discutée selon les dents manquantes.",
     ],
@@ -675,7 +692,6 @@ export const SOINS_DATA: SoinData[] = [
     section2Title: "Quels éléments font varier le prix d’une prothèse ?",
     middleParagraphs: [
       "Le coût varie selon la solution, le nombre de dents concernées, le matériau et les actes préalables éventuels. Pour comparer deux devis, vérifiez si le provisoire et les rendez-vous de suivi sont inclus.",
-      "Si un bridge est envisagé, le bilan permet aussi de préciser si les dents voisines peuvent servir d’appui et où l’acte pourra être réalisé.",
     ],
     bulletGroup2: ["Nombre d’éléments à fabriquer", "Matériau et travaux préparatoires", "Provisoire et modalités de suivi"],
     closingParagraph: "Pour votre rendez-vous, apportez vos radiographies ou anciens devis s’ils sont disponibles.",

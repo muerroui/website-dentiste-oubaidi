@@ -319,6 +319,15 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
 
               <UrgenceTriageInteractive language={language} />
 
+              <p className="paragraph" style={{ marginTop: "1.5rem" }}>
+                <Link
+                  href={ar ? getArabicPath("/blog/dents-de-sagesse-kenitra") : "/blog/dents-de-sagesse-kenitra"}
+                  style={{ textDecoration: "underline" }}
+                >
+                  {t("Dent de sagesse douloureuse : quand consulter et comment se décide une extraction ?", "ألم ضرس العقل: متى تستشير الطبيب وكيف يُتخذ قرار الخلع؟")}
+                </Link>
+              </p>
+
               <div className="urg-safety-note" role="note">
                 <div className="urg-safety-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

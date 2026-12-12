@@ -113,7 +113,7 @@ export function HomeTemplate({ language = "fr-MA" }: { language?: SiteLanguage }
             ctaLabel={t("Prendre rendez-vous", "حجز موعد")}
             ctaHref="/contact-acces-kenitra"
             exploreHref="#explore"
-            socialProofLabel={t("Recommandé au Quartier Mimosa · Kénitra", "يحظى بثقة مرضانا في حي ميموزا بالقنيطرة")}
+            socialProofLabel={t("Cabinet dentaire au Quartier Mimosa · Kénitra", "عيادة أسنان في حي ميموزا · القنيطرة")}
           />
 
           <SoinsGridSection language={language} />

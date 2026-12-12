@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { CtaButton } from "@/components/ui/CtaButton";
 import { SocialProof } from "@/components/ui/SocialProof";
+import { RESPONSIVE_HERO_IMAGES } from "@/data/responsive-images";
 
 interface HeroPrimaryProps {
   title: string;
@@ -220,6 +221,10 @@ export function HeroSplit({
               <img
                 key={`${img}-${idx}`}
                 src={img}
+                srcSet={RESPONSIVE_HERO_IMAGES[img]?.srcSet}
+                sizes={RESPONSIVE_HERO_IMAGES[img] ? "(max-width: 991px) calc((100vw - 52px) / 2), (max-width: 1400px) 37vw, 480px" : undefined}
+                width={RESPONSIVE_HERO_IMAGES[img]?.width}
+                height={RESPONSIVE_HERO_IMAGES[img]?.height}
                 loading={idx === 0 ? "eager" : "lazy"}
                 fetchPriority={idx === 0 || idx === 3 ? "high" : undefined}
                 alt={ar ? title + " · ميموزا سمايل القنيطرة" : title + " - Mimosa Smile Kénitra"}

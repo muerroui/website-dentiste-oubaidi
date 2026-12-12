@@ -45,7 +45,7 @@ export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
               language={language}
               items={[
                 { label: arabic ? "الرئيسية" : "Accueil", href: getLocalizedPath("/", language) },
-                { label: arabic ? "خدمات طب الأسنان" : "Spécialités", href: getLocalizedPath("/tarifs-mutuelles", language) },
+                { label: arabic ? "الأسعار والتغطية الصحية" : "Tarifs et mutuelles", href: getLocalizedPath("/tarifs-mutuelles", language) },
                 { label: soin.title },
               ]}
             />
@@ -121,6 +121,15 @@ export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
                     <strong>{soin.leadParagraph}</strong>
                   </p>
                   <p>{soin.introParagraph}</p>
+
+                  {soin.treatmentSections?.map((section) => (
+                    <section key={section.title}>
+                      <h3>{section.title}</h3>
+                      {section.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </section>
+                  ))}
 
                   <h3>{soin.section1Title}</h3>
                   <ul>
