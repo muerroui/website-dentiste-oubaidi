@@ -346,6 +346,12 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
           >
             {t("Le cabinet confirme le tarif de consultation sur demande. Pour les soins proposés après le bilan, le devis écrit précise les actes et ce qu’ils comprennent. Demandez les justificatifs nécessaires à votre dossier et vérifiez les conditions auprès de votre organisme.", "تؤكد العيادة سعر الاستشارة عند الطلب. بعد الفحص، يبيّن عرض السعر المكتوب العلاج المقترح وما يشمله. اطلب الوثائق اللازمة لملفك وتحقق من شروط التعويض لدى جهة التغطية الصحية.")}
           </p>
+          <h3 className="heading is-small">
+            {t("Implants dentaires : comment vérifier la prise en charge ?", "هل تعوّض كنوبس عن زراعة الأسنان؟")}
+          </h3>
+          <p className="paragraph" style={{ marginTop: "0.75rem", marginBottom: "2rem" }}>
+            {t("Pour savoir si une partie de votre traitement implantaire peut être prise en charge par la CNOPS, la CNSS ou votre assurance, transmettez le devis à votre organisme et vérifiez ses conditions. Demandez au cabinet les justificatifs nécessaires à votre dossier.", "لمعرفة ما إذا كانت كنوبس أو الصندوق الوطني للضمان الاجتماعي أو التأمين يتحمّل جزءاً من تكلفة زراعة الأسنان، قدّم عرض السعر إلى جهة التغطية واستفسر عن شروط التعويض. واطلب من العيادة الوثائق اللازمة لملفك.")}
+          </p>
         </div>
 
         <div className="caliora-fee-controls">
