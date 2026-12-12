@@ -4,7 +4,7 @@ import { HomeTemplate } from "@/components/templates/HomeTemplate";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "طبيب أسنان بالقنيطرة | عيادة ميموزا سمايل – الدكتور العبيدي",
-  description: "عيادة ميموزا سمايل لطب الأسنان في حي ميموزا بالقنيطرة. احجز موعداً للفحص أو علاج الأسنان أو الزراعة أو التقويم، واتصل بنا في الحالات المستعجلة.",
+  description: "عيادة ميموزا سمايل لطب الأسنان في حي ميموزا بالقنيطرة تستقبل الكبار والأطفال. اتصل بالعيادة لمعرفة المواعيد المتاحة وحجز موعد.",
   path: "/ar",
   language: "ar-MA",
 });

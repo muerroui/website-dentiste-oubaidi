@@ -17,7 +17,7 @@ import { PageStylesheet } from "@/components/layout/PageStylesheet";
 const HOME_FAQS = [
   {
     number: "01",
-    question: "Où se situe notre cabinet dentaire Quartier Mimosa Kénitra ?",
+    question: "Où se trouve le cabinet dentaire dans le quartier Mimosa à Kénitra ?",
     answer:
       "Le cabinet Mimosa Smile se trouve au 23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, près de la gare LGV.",
     linkLabel: "Consulter le plan d’accès détaillé",
@@ -25,7 +25,7 @@ const HOME_FAQS = [
   },
   {
     number: "02",
-    question: "Comment consulter le Dr Oubaidi dentiste Kénitra rapidement ?",
+    question: "Comment prendre rendez-vous avec le Dr Oubaidi ?",
     answer:
       "Pour fixer votre rendez-vous au cabinet dentaire, téléphonez au 05 30 59 48 00, envoyez un message WhatsApp au 07 87 43 05 42 ou complétez la demande en ligne.",
     linkLabel: "Joindre la clinique Mimosa Smile",
@@ -34,10 +34,10 @@ const HOME_FAQS = [
   {
     number: "03",
     question:
-      "Quels traitements réalise votre clinique dentaire Kénitra ?",
+      "Quels soins sont proposés au cabinet dentaire ?",
     answer:
       "Notre équipe réalise le détartrage, les soins des caries, les couronnes en zircone, les facettes E-max, le blanchiment, les implants et les gouttières transparentes.",
-    linkLabel: "Voir nos spécialités et tarifs clairs",
+    linkLabel: "Voir les tarifs et les informations sur les mutuelles",
     linkHref: "/tarifs-mutuelles",
   },
   {
@@ -45,7 +45,7 @@ const HOME_FAQS = [
     question: "Prenez-vous en charge l’urgence dentaire le jour même à Kénitra ?",
     answer:
       "Appelez le cabinet pour confirmer la disponibilité d’un créneau si vous avez une douleur aiguë, un abcès, une dent cassée ou une couronne descellée.",
-    linkLabel: "Découvrir notre accueil urgence du jour",
+    linkLabel: "Que faire en cas d’urgence dentaire ?",
     linkHref: "/urgence-dentaire-kenitra",
   },
   {
@@ -59,10 +59,18 @@ const HOME_FAQS = [
   },
   {
     number: "06",
-    question: "À quelles heures ouvre votre dentiste Kénitra au Quartier Mimosa ?",
+    question: "Quels sont les horaires du cabinet à Kénitra ?",
     answer:
-      "Notre clinique dentaire accueille ses patients du lundi au vendredi de 09h00 à 19h30 ainsi que le samedi matin de 09h00 à 14h30 sur simple appel ou WhatsApp.",
+      "Notre clinique dentaire accueille ses patients du lundi au vendredi de 09h00 à 19h30 et le samedi de 09h00 à 14h30. Des rendez-vous en dehors de ces horaires peuvent être envisagés selon les disponibilités : contactez le cabinet pour en convenir.",
     linkLabel: "Réserver un horaire de visite",
+    linkHref: "/contact-acces-kenitra",
+  },
+  {
+    number: "07",
+    question: "Le cabinet dentaire accueille-t-il les enfants à Kénitra ?",
+    answer:
+      "Oui, le Dr Oubaidi reçoit aussi les enfants au cabinet Mimosa Smile. Pour prendre rendez-vous, contactez le cabinet en précisant l’âge de votre enfant et le motif de la visite.",
+    linkLabel: "Prendre rendez-vous pour un enfant",
     linkHref: "/contact-acces-kenitra",
   },
 ];
@@ -74,7 +82,8 @@ const HOME_FAQS_AR = [
   { question: "ما علاجات الأسنان المتوفرة في العيادة؟", answer: "تشمل علاجات العيادة تنظيف الأسنان وإزالة الجير، وعلاج التسوس، وتيجان الزيركون، وقشور إي ماكس، وتبييض الأسنان، وزراعة الأسنان، والتقويم الشفاف.", linkLabel: "اطّلع على التخصصات والأسعار" },
   { question: "هل يمكن استقبال طوارئ الأسنان بالقنيطرة في اليوم نفسه؟", answer: "اتصل بنا للتأكد من وجود موعد متاح إذا كنت تشعر بألم شديد، أو لديك خراج، أو سن مكسور، أو تاج انفصل عن السن.", linkLabel: "كيف تتواصل معنا في حالة مستعجلة؟" },
   { question: "هل تقدّمون تقديرًا مكتوبًا لتكلفة العلاج ووثائق التغطية الصحية؟", answer: "نعم، يُقدَّم تقدير مكتوب لتكلفة العلاج قبل البدء، مع إمكانية الأداء على مراحل وتسليم وثائق ملف التغطية الصحية مثل CNOPS وCNSS.", linkLabel: "اطّلع على الأسعار والتغطية الصحية" },
-  { question: "ما أوقات عمل عيادة الأسنان في حي ميموزا بالقنيطرة؟", answer: "تستقبل العيادة المرضى من الاثنين إلى الجمعة من 09:00 إلى 19:30، والسبت من 09:00 إلى 14:30. يمكنك الحجز بالهاتف أو واتساب.", linkLabel: "احجز موعد الزيارة" },
+  { question: "ما أوقات عمل عيادة الأسنان في حي ميموزا بالقنيطرة؟", answer: "تستقبل العيادة المرضى من الاثنين إلى الجمعة من 09:00 إلى 19:30، والسبت من 09:00 إلى 14:30. يمكن النظر في مواعيد خارج هذه الأوقات حسب التوفر؛ اتصل بالعيادة للاتفاق على موعد.", linkLabel: "احجز موعد الزيارة" },
+  { question: "هل تستقبل عيادة الأسنان الأطفال في القنيطرة؟", answer: "نعم، يستقبل الدكتور العبيدي الأطفال أيضاً في عيادة ميموزا سمايل. لحجز موعد، اتصل بالعيادة واذكر عمر طفلك وسبب الزيارة.", linkLabel: "حجز موعد لطفل" },
 ];
 
 export function HomeTemplate({ language = "fr-MA" }: { language?: SiteLanguage } = {}) {

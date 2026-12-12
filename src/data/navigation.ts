@@ -19,7 +19,7 @@ export interface MegaMenuQuickAction {
 
 export const NAV_PAGES: NavLinkItem[] = [
   { label: "Accueil", href: "/" },
-  { label: "Urgence du Jour", href: "/urgence-dentaire-kenitra" },
+  { label: "Urgence dentaire", href: "/urgence-dentaire-kenitra" },
   { label: "Tarifs & Mutuelles", href: "/tarifs-mutuelles" },
   { label: "Blog & Conseils", href: "/blog" },
   { label: "Contact & Accès", href: "/contact-acces-kenitra" },
@@ -66,7 +66,7 @@ export const MOBILE_MENU_LINKS: NavLinkItem[] = [
   { label: "Soins & Prévention", href: "/soins/soins-conservateurs-kenitra" },
   { label: "Implants & Zircone", href: "/soins/implantologie-3d-kenitra" },
   { label: "Aligneurs & Orthodontie", href: "/soins/orthodontie-aligneurs-kenitra" },
-  { label: "Urgence du Jour", href: "/urgence-dentaire-kenitra" },
+  { label: "Urgence dentaire", href: "/urgence-dentaire-kenitra" },
   { label: "Tarifs & Mutuelles", href: "/tarifs-mutuelles" },
   { label: "Blog & Conseils", href: "/blog" },
   { label: "Contact & Accès", href: "/contact-acces-kenitra" },
@@ -77,7 +77,7 @@ export const FOOTER_LINK_GROUPS: { title: string; links: NavLinkItem[] }[] = [
     title: "Pages & Guides",
     links: [
       { label: "Accueil", href: "/" },
-      { label: "Urgence dentaire du jour", href: "/urgence-dentaire-kenitra" },
+      { label: "Urgence dentaire", href: "/urgence-dentaire-kenitra" },
       { label: "Tarifs & Mutuelles", href: "/tarifs-mutuelles" },
       { label: "Blog & Conseils dentaires", href: "/blog" },
       { label: "Contact & Plan d’accès", href: "/contact-acces-kenitra" },

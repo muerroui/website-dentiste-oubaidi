@@ -109,7 +109,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                     </div>
                     <div className="location-opening">
                       <p className="paragraph is-small">
-                        {t("Urgence dentaire Kénitra jour même", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
+                        {t("Urgence dentaire · Selon disponibilité", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
                       </p>
                       <p className="paragraph is-small">
                         {t("WhatsApp :", "واتساب:")} <bdi dir="ltr">{CLINIC_INFO.whatsappDisplay}</bdi>
@@ -193,7 +193,7 @@ export function LocationSection({ variant = "home", language = "fr-MA" }: Locati
                   </div>
                   <div className="location-opening">
                     <p className="paragraph is-small">
-                      {t("Urgence dentaire Kénitra jour même", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
+                      {t("Urgence dentaire · Selon disponibilité", "طوارئ الأسنان بالقنيطرة حسب المواعيد المتاحة")}
                     </p>
                     <p className="paragraph is-small">
                       {t("Devis dentaire écrit avant chaque soin", "تقدير مكتوب لتكلفة العلاج قبل البدء")}

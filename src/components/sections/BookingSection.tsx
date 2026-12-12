@@ -24,14 +24,14 @@ const TIME_OPTIONS = [
   { value: "Dès que possible (urgence)", label: "Dès que possible" },
   { value: "Matinée (09h00 – 13h00)", label: "Matinée (09h–13h)" },
   { value: "Après-midi / Fin de journée", label: "Après-midi / Soir" },
-  { value: "Samedi matin (09h00 – 14h30)", label: "Samedi matin" },
+  { value: "Samedi (09h00 – 14h30)", label: "Samedi" },
 ];
 
 const TIME_OPTIONS_AR = [
   { value: "في أقرب وقت ممكن (حالة طارئة)", label: "في أقرب وقت ممكن" },
   { value: "صباحاً (09:00–13:00)", label: "صباحاً (09:00–13:00)" },
   { value: "بعد الظهر أو آخر النهار", label: "بعد الظهر أو مساءً" },
-  { value: "صباح السبت (09:00–14:30)", label: "صباح السبت" },
+  { value: "السبت (09:00–14:30)", label: "السبت" },
 ];
 
 const PRIORITY_OPTIONS = [
@@ -384,7 +384,7 @@ export function BookingSection({ showHours = false, language = "fr-MA" }: Bookin
                       className="form-submit-button w-button"
                     />
                     <div className="submit-button-infotext">
-                      {t("Réponse directe le jour même au", "للاستفسار عن طلبك، اتصل بالعيادة على")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>.
+                      {t("Pour connaître les disponibilités, appelez le", "للاستفسار عن المواعيد المتاحة، اتصل بالعيادة على")} <bdi dir="ltr">{CLINIC_INFO.phoneDisplay}</bdi>.
                     </div>
                   </div>
                 </form>

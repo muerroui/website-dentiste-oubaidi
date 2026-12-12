@@ -17,7 +17,7 @@ const CONTACT_FAQS = [
     question:
       "Quels actes réalise le Dr. Oubaidi avant de prendre rendez-vous à Kénitra ?",
     answer:
-      "Le cabinet regroupe détartrage doux et soins des caries, accueil des urgences dentaires le jour même, implants 3D Cone Beam, couronnes zircone, facettes E-max, blanchiment médical et aligneurs.",
+      "Le cabinet propose notamment le détartrage, les soins des caries, les implants, les couronnes, les facettes, le blanchiment et les aligneurs. Pour une urgence dentaire, appelez afin de vérifier les disponibilités.",
   },
   {
     question: "Que prévoit le premier bilan pour prendre rendez-vous dentiste Kénitra ?",
@@ -32,7 +32,7 @@ const CONTACT_FAQS = [
   {
     question: "Où trouver l’adresse cabinet dentaire Mimosa Kénitra près de la Gare LGV ?",
     answer:
-      "Notre clinique dentaire Avenue Chakib Arslan Gare LGV Kénitra est au 23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, avec stationnement devant l’entrée.",
+      "Notre clinique dentaire se trouve au 23 Av. Chakib Arslan, Résidence Khadija Oum Al Mouminine, Bureau 01, Kénitra 14000, avec stationnement devant l’entrée.",
   },
 ];
 

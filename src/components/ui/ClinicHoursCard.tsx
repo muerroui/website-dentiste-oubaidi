@@ -74,24 +74,24 @@ function getMoroccoTimeState(language: SiteLanguage): MoroccoTimeState {
       dayIndex,
       minutesNow,
       isOpen: true,
-      statusLabel: t("Ouvert maintenant", "العيادة مفتوحة الآن"),
-      statusSub: t(`Ferme à ${closeH}h${closeM}`, `تغلق الساعة ${closeH}:${closeM}`),
+      statusLabel: t("Dans les horaires habituels", "ضمن أوقات العمل المعتادة"),
+      statusSub: t(`Fermeture habituelle à ${closeH}h${closeM} · Confirmez par téléphone`, `الإغلاق المعتاد ${closeH}:${closeM} · اتصل للتأكد`),
     };
   }
 
-  let nextSub = t("Ouvre à 09h00", "تفتح الساعة 09:00");
+  let nextSub = t("Ouverture habituelle à 09h00", "الافتتاح المعتاد الساعة 09:00");
   if (dayIndex === 0 || (dayIndex === 6 && minutesNow >= 870)) {
-    nextSub = t("Ouvre lundi à 09h00", "تفتح الاثنين الساعة 09:00");
+    nextSub = t("Ouverture habituelle lundi à 09h00", "الافتتاح المعتاد الاثنين الساعة 09:00");
   } else if (today && today.closeMin > 0 && minutesNow >= today.closeMin) {
-    nextSub = t("Ouvre demain à 09h00", "تفتح غداً الساعة 09:00");
+    nextSub = t("Ouverture habituelle demain à 09h00", "الافتتاح المعتاد غداً الساعة 09:00");
   }
 
   return {
     dayIndex,
     minutesNow,
     isOpen: false,
-    statusLabel: t("Actuellement fermé", "العيادة مغلقة حالياً"),
-    statusSub: nextSub,
+    statusLabel: t("Hors horaires habituels", "خارج أوقات العمل المعتادة"),
+    statusSub: `${nextSub} · ${t("Autre rendez-vous selon disponibilité", "موعد آخر حسب التوفر")}`,
   };
 }
 
@@ -214,7 +214,7 @@ export function ClinicHoursCard({ language = "fr-MA" }: { language?: SiteLanguag
 
             <div className="booking-hours-footer">
               <span className="booking-hours-footer-dot" aria-hidden="true"></span>
-              <span>{t("Urgences dentaires reçues le jour même · Quartier Mimosa", "طوارئ الأسنان حسب المواعيد المتاحة · حي ميموزا")}</span>
+              <span>{t("Urgences : appelez pour connaître les disponibilités", "الطوارئ: اتصل لمعرفة المواعيد المتاحة")}</span>
             </div>
           </div>
         </div>

@@ -5,7 +5,7 @@ import { HomeTemplate } from "@/components/templates/HomeTemplate";
 export const metadata: Metadata = buildPageMetadata({
   title: "Dentiste à Kénitra | Mimosa Smile – Dr Oubaidi",
   description:
-    "Cabinet dentaire au Quartier Mimosa à Kénitra. Soins, implants, facettes et orthodontie. Appelez le 05 30 59 48 00 pour connaître les disponibilités.",
+    "Dentiste à Kénitra, quartier Mimosa : le Dr Oubaidi reçoit adultes et enfants. Contactez le cabinet pour connaître les disponibilités et prendre rendez-vous.",
   path: "/",
 });
 

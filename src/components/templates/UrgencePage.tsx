@@ -68,7 +68,7 @@ const FIRST_AID_ITEMS = [
   {
     question: "Couronne ou bridge tombé : que faire ?",
     answer:
-      "Conservez la couronne propre dans une petite boîte. N’utilisez jamais de colle forte ou ménagère : le Dr. Oubaidi la rescellera proprement après contrôle de la dent.",
+      "Conservez la couronne propre dans une petite boîte. N’utilisez pas de colle forte ou ménagère : le dentiste examine la dent pour vérifier si la couronne peut être remise en place.",
   },
 ];
 
@@ -104,7 +104,7 @@ const URGENCE_FAQS = [
   {
     question: "Cherchez-vous un dentiste de garde à Kénitra ?",
     answer:
-      `Appelez le ${CLINIC_INFO.phoneDisplay} avant de vous déplacer pour vérifier les disponibilités. Vous pouvez aussi joindre le secrétariat sur WhatsApp au ${CLINIC_INFO.whatsappDisplay}.`,
+      `Des rendez-vous en dehors des horaires habituels peuvent être envisagés selon les disponibilités. Appelez le ${CLINIC_INFO.phoneDisplay} avant de vous déplacer pour en convenir, ou écrivez au ${CLINIC_INFO.whatsappDisplay} sur WhatsApp.`,
   },
   {
     question: "Quel est le coût d’une consultation d’urgence ?",
@@ -127,7 +127,7 @@ const URGENCE_FAQS_AR = [
   {
     question: "هل تبحث عن طبيب أسنان مناوب في القنيطرة؟",
     answer:
-      `اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للتأكد من توفر موعد. يمكنك أيضاً مراسلة فريق الاستقبال عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
+      `يمكن النظر في مواعيد خارج أوقات العمل المعتادة حسب التوفر. اتصل على ${CLINIC_INFO.phoneDisplay} قبل التوجه إلى العيادة للاتفاق على موعد، أو راسلنا عبر واتساب على ${CLINIC_INFO.whatsappDisplay}.`,
   },
   {
     question: "كم تبلغ تكلفة استشارة طبيب الأسنان في حالة طارئة؟",
@@ -402,6 +402,10 @@ export function UrgencePage({ language = "fr-MA" }: { language?: SiteLanguage } 
                   style={{ textDecoration: "underline" }}
                 >
                   {t("NHS – urgences dentaires", "الخدمة الصحية البريطانية — طوارئ الأسنان")}
+                </a>
+                {" · "}
+                <a href="https://www.nhs.uk/conditions/knocked-out-tooth/" style={{ textDecoration: "underline" }}>
+                  {t("NHS – dent expulsée", "الخدمة الصحية البريطانية — خروج السن بسبب صدمة")}
                 </a>
               </p>
             </div>

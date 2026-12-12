@@ -17,42 +17,42 @@ const TRIAGE_CASES: TriageCase[] = [
     title: "Rage de dents aiguë",
     desc: "Douleur lancinante, pulsatile ou réveillant la nuit, sensibilité au chaud/froid.",
     immediateTip:
-      "Évitez le chaud/froid et ne posez jamais d’aspirine sur la gencive. Un pansement calmant ou traitement canalaire soulage rapidement.",
+      "Évitez ce qui déclenche la douleur et ne posez pas d’aspirine sur la gencive. Contactez un dentiste pour évaluer la situation et discuter du soin adapté.",
   },
   {
     id: "abces",
     title: "Abcès & gonflement",
     desc: "Joue ou gencive enflée, boule douloureuse ou sensation de pression.",
     immediateTip:
-      "Appliquez du froid à l’extérieur de la joue (10 min). Ne percez jamais la gencive et consultez rapidement pour drainer l’infection.",
+      "Demandez rapidement un avis dentaire. En cas de difficulté à respirer ou à avaler, ou de gonflement important de la bouche ou du cou, contactez les secours locaux ou les urgences hospitalières.",
   },
   {
     id: "cassee",
     title: "Dent cassée ou expulsée",
     desc: "Choc, chute ou fracture dentaire nécessitant une prise en charge rapide.",
     immediateTip:
-      "Si la dent est expulsée, tenez-la par la couronne et conservez-la dans du lait ou sérum physiologique sans frotter la racine.",
+      "Contactez immédiatement un dentiste. Si c’est une dent définitive, tenez-la par la couronne et conservez-la dans du lait ou du sérum physiologique sans frotter la racine. Ne remettez pas une dent de lait en place.",
   },
   {
     id: "saignement",
     title: "Saignement persistant",
     desc: "Saignement gingival abondant ou suite opératoire difficile à calmer.",
     immediateTip:
-      "Mordez fermement une compresse stérile propre pendant 15 à 20 minutes sans rincer vigoureusement.",
+      "Si le saignement est abondant et ne s’arrête pas, contactez immédiatement les secours locaux ou rendez-vous aux urgences hospitalières.",
   },
   {
     id: "couronne",
     title: "Couronne ou plombage tombé",
     desc: "Prothèse descellée, facette décollée ou obturation perdue.",
     immediateTip:
-      "Gardez la couronne propre dans une boîte et n’utilisez surtout pas de colle ménagère. Nous la rescellons proprement au cabinet.",
+      "Gardez la couronne propre dans une boîte et n’utilisez pas de colle ménagère. Le dentiste examine la dent et vérifie si la couronne peut être remise en place.",
   },
   {
     id: "extraction",
     title: "Douleur après extraction",
     desc: "Douleur persistante ou alvéolite quelques jours après une extraction.",
     immediateTip:
-      "Ne fumez pas et ne faites pas de bains de bouche agressifs. Un pansement alvéolaire apaisant calme la douleur dès la pose.",
+      "Contactez le dentiste qui a réalisé l’extraction pour faire évaluer la douleur et suivez ses instructions.",
   },
 ];
 
@@ -69,21 +69,21 @@ const TRIAGE_CASES_AR: TriageCase[] = [
     title: "خراج وتورّم",
     desc: "تورم الخد أو اللثة، أو كتلة مؤلمة أو إحساس بالضغط.",
     immediateTip:
-      "ضع كمادة باردة على الخد من الخارج لعشر دقائق. تجنب ثقب اللثة، واطلب فحصاً سريعاً ليقيّم الطبيب الحاجة إلى تصريف الخراج.",
+      "اطلب فحصاً عاجلاً لدى طبيب الأسنان. إذا واجهت صعوبة في التنفس أو البلع، أو تورماً شديداً في الفم أو الرقبة، فاتصل بخدمات الطوارئ المحلية أو توجه إلى المستعجلات.",
   },
   {
     id: "cassee",
     title: "سن مكسور أو مخلوع بسبب صدمة",
     desc: "إصابة أو سقوط أو كسر في السن يتطلب تقييماً سريعاً.",
     immediateTip:
-      "إذا خرج سن دائم من مكانه، أمسكه من التاج واحفظه في الحليب أو محلول ملحي دون فرك الجذر. اتصل فوراً بطبيب أسنان.",
+      "اتصل فوراً بطبيب أسنان. إذا خرج سن دائم من مكانه، أمسكه من التاج واحفظه في الحليب أو محلول ملحي دون فرك الجذر. لا تُعِد سناً لبنياً إلى مكانه.",
   },
   {
     id: "saignement",
     title: "نزيف مستمر",
     desc: "نزيف غزير من اللثة أو نزيف يصعب إيقافه بعد العلاج.",
     immediateTip:
-      "اضغط على شاش معقّم نظيف بالعض لمدة 15 إلى 20 دقيقة وتجنب المضمضة القوية. إذا كان النزيف غزيراً ولا يتوقف، اطلب المساعدة فوراً.",
+      "إذا كان النزيف غزيراً ولا يتوقف، فاتصل فوراً بخدمات الطوارئ المحلية أو توجه إلى قسم المستعجلات.",
   },
   {
     id: "couronne",
@@ -97,7 +97,7 @@ const TRIAGE_CASES_AR: TriageCase[] = [
     title: "ألم بعد خلع السن",
     desc: "ألم مستمر أو التهاب السنخ بعد أيام من خلع السن.",
     immediateTip:
-      "تجنب التدخين وغسول الفم المهيّج. بعد التقييم، قد يضع الطبيب ضمادة مهدئة في موضع الخلع.",
+      "اتصل بطبيب الأسنان الذي أجرى الخلع لتقييم الألم، واتبع تعليماته.",
   },
 ];
 function renderCaseIcon(id: string) {

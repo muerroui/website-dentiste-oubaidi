@@ -23,22 +23,22 @@ function getMoroccoOpenStatus(language: SiteLanguage): { isOpen: boolean; label:
   if (weekday === "Sun") {
     return {
       isOpen: false,
-      label: t("Cabinet fermé le dimanche", "العيادة مغلقة يوم الأحد"),
-      sub: t("Contactez-nous pendant les horaires d’ouverture", "تواصل معنا خلال أوقات العمل"),
+      label: t("Hors horaires habituels", "خارج أوقات العمل المعتادة"),
+      sub: t("Autre rendez-vous possible selon disponibilité : appelez", "قد يتاح موعد آخر حسب التوفر: اتصل بالعيادة"),
     };
   }
   const closeMin = weekday === "Sat" ? 870 : 1170;
   if (mins >= 540 && mins < closeMin) {
     return {
       isOpen: true,
-      label: t("Dans les horaires d’ouverture", "العيادة مفتوحة الآن"),
-      sub: t("Appelez pour confirmer un créneau", "اتصل لتأكيد الموعد"),
+      label: t("Dans les horaires habituels", "ضمن أوقات العمل المعتادة"),
+      sub: t("Appelez pour confirmer un créneau, notamment les jours fériés", "اتصل لتأكيد الموعد، خاصة في أيام العطل"),
     };
   }
   return {
     isOpen: false,
-    label: t("Hors horaires d’ouverture", "خارج أوقات العمل"),
-    sub: t("Consultez les horaires avant de vous déplacer", "تحقق من أوقات العمل قبل التوجه إلى العيادة"),
+    label: t("Hors horaires habituels", "خارج أوقات العمل المعتادة"),
+    sub: t("Autre rendez-vous possible selon disponibilité : appelez", "قد يتاح موعد آخر حسب التوفر: اتصل بالعيادة"),
   };
 }
 

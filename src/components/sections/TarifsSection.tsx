@@ -352,6 +352,15 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
           <p className="paragraph" style={{ marginTop: "0.75rem", marginBottom: "2rem" }}>
             {t("Pour savoir si une partie de votre traitement implantaire peut être prise en charge par la CNOPS, la CNSS ou votre assurance, transmettez le devis à votre organisme et vérifiez ses conditions. Demandez au cabinet les justificatifs nécessaires à votre dossier.", "لمعرفة ما إذا كانت كنوبس أو الصندوق الوطني للضمان الاجتماعي أو التأمين يتحمّل جزءاً من تكلفة زراعة الأسنان، قدّم عرض السعر إلى جهة التغطية واستفسر عن شروط التعويض. واطلب من العيادة الوثائق اللازمة لملفك.")}
           </p>
+          <h3 className="heading is-small">
+            {t("Quelles questions poser avant d’accepter un devis ?", "ما الأسئلة التي يمكن طرحها قبل قبول عرض السعر؟")}
+          </h3>
+          <p className="paragraph" style={{ marginTop: "0.75rem" }}>
+            {t("Demandez le tarif de la consultation et si l’imagerie éventuellement nécessaire est comprise. Pour un implant, vérifiez ce que le devis prévoit pour l’implant, le pilier et la couronne. Pour une couronne ou un bridge, demandez le nombre d’éléments, le matériau, les soins préalables et si un provisoire ou le suivi sont compris.", "اسأل عن تكلفة الاستشارة وما إذا كانت صور الأشعة اللازمة عند الحاجة مشمولة. في حالة الزرعة، تحقق مما يشمله العرض للزرعة والدعامة والتاج. وبالنسبة للتاج أو الجسر، اسأل عن عدد القطع والمادة والعلاجات التحضيرية، وعما إذا كانت التركيبة المؤقتة أو المتابعة مشمولة.")}
+          </p>
+          <p className="paragraph" style={{ marginTop: "0.75rem", marginBottom: "2rem" }}>
+            {t("Pour un détartrage, demandez ce qui est prévu après l’examen et si d’autres soins sont nécessaires. Vérifiez avec le cabinet les modalités de paiement et avec votre organisme les conditions de remboursement ; le montant dépend du bilan et des soins retenus.", "بالنسبة لإزالة الجير، اسأل عما يقترحه الطبيب بعد الفحص وما إذا كانت هناك علاجات أخرى لازمة. استفسر من العيادة عن طرق الدفع ومن جهة التغطية عن شروط التعويض؛ تتحدد التكلفة بحسب الفحص والعلاج المقترح.")}
+          </p>
         </div>
 
         <div className="caliora-fee-controls">
@@ -404,8 +413,16 @@ export function TarifsTableSection({ language = "fr-MA" }: { language?: SiteLang
           </table>
         </div>
         <p className="paragraph" style={{ marginTop: "1.5rem" }}>
+          <Link href={language === "ar-MA" ? getArabicPath("/soins/implantologie-3d-kenitra") : "/soins/implantologie-3d-kenitra"} style={{ textDecoration: "underline" }}>
+            {t("Bilan et devis d’implant dentaire", "فحص زراعة الأسنان وعرض السعر")}
+          </Link>
+          {" · "}
           <Link href={language === "ar-MA" ? getArabicPath("/soins/protheses-dentaires-kenitra") : "/soins/protheses-dentaires-kenitra"} style={{ textDecoration: "underline" }}>
             {t("Comparer les options de prothèse dentaire", "مقارنة خيارات تركيبات الأسنان")}
+          </Link>
+          {" · "}
+          <Link href={language === "ar-MA" ? getArabicPath("/soins/soins-conservateurs-kenitra") : "/soins/soins-conservateurs-kenitra"} style={{ textDecoration: "underline" }}>
+            {t("Détartrage et soins des gencives", "إزالة الجير والعناية باللثة")}
           </Link>
           {" · "}
           <Link href={language === "ar-MA" ? getArabicPath("/contact-acces-kenitra") : "/contact-acces-kenitra"} style={{ textDecoration: "underline" }}>

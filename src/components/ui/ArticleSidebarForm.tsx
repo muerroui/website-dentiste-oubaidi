@@ -15,7 +15,7 @@ const labels = {
     needExample: "Ex. Couronne zircone, bilan...",
     send: "Contacter sur WhatsApp",
     call: "Ou appeler :",
-    reassurance: "Réponse le jour même · Quartier Mimosa, Kénitra",
+    reassurance: "Disponibilités sur appel · Quartier Mimosa, Kénitra",
     greeting: "Bonjour Cabinet Mimosa Smile (Dr. Oubaidi, Kénitra),",
     subject: (title: string) => `Suite à votre article « ${title} », je souhaite un rendez-vous :`,
     defaultName: "Patient",
