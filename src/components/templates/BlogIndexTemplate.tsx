@@ -11,6 +11,7 @@ import { ArticleCard } from "@/components/ui/ArticleCard";
 import { BookVisitCtaSection } from "@/components/sections/BookVisitCtaSection";
 import { PageStylesheet } from "@/components/layout/PageStylesheet";
 import { BLOG_TOPIC_DISCLAIMER, BLOG_TOPIC_GUIDES } from "@/data/blog-topic-guides";
+import { SEO_GUIDES } from "@/data/seo-guides";
 import styles from "./BlogIndexTemplate.module.css";
 
 const copy = {
@@ -94,6 +95,17 @@ export function BlogIndexTemplate({ language }: { language: SiteLanguage }) {
                 ))}
               </div>
               <p className={styles.disclaimer}>{BLOG_TOPIC_DISCLAIMER[language]}</p>
+              <div className="spacing"></div>
+              <h2 className="heading is-medium">{language === "ar-MA" ? "أدلة عملية للاستعداد لزيارة طبيب الأسنان" : "Guides pratiques pour votre visite chez le dentiste"}</h2>
+              <div className={styles.topicGrid}>
+                {SEO_GUIDES.map((guide) => {
+                  const text = language === "ar-MA" ? guide.ar : guide.fr;
+                  return <article className={styles.topicCard} key={guide.slug}>
+                    <h3 className="heading is-small"><Link href={getLocalizedPath(`/guides/${guide.slug}`, language)}>{text.title}</Link></h3>
+                    <p className="paragraph">{text.description}</p>
+                  </article>;
+                })}
+              </div>
               <div className="spacing"></div>
               <div className="blog-index-grid">
                 {articles.map((article) => (

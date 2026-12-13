@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { SoinData } from "@/data/soins";
 import { ARTICLES_DATA } from "@/data/articles";
 import { ARTICLES_DATA_AR } from "@/data/articles-ar";
+import { SEO_GUIDES } from "@/data/seo-guides";
 import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -22,6 +23,7 @@ interface SoinTemplateProps {
 export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
   const arabic = language === "ar-MA";
   const pathname = getLocalizedPath(`/soins/${soin.slug}`, language);
+  const practicalGuides = SEO_GUIDES.filter((guide) => guide.relatedHref === `/soins/${soin.slug}`);
   const relatedArticles = (arabic ? ARTICLES_DATA_AR : ARTICLES_DATA).filter((a) =>
     soin.relatedArticleSlugs.includes(a.slug)
   );
@@ -202,6 +204,13 @@ export function SoinTemplate({ soin, language = "fr-MA" }: SoinTemplateProps) {
                       </ul>
                     </>
                   )}
+
+                  {practicalGuides.length > 0 && <section>
+                    <h3>{arabic ? "أدلة عملية عن هذا العلاج" : "Guides pratiques associés"}</h3>
+                    <ul>{practicalGuides.map((guide) => <li key={guide.slug}>
+                      <Link href={getLocalizedPath(`/guides/${guide.slug}`, language)}>{arabic ? guide.ar.title : guide.fr.title}</Link>
+                    </li>)}</ul>
+                  </section>}
 
                   {/* Maillage interne Hub & Spoke vers les articles de blog liés */}
                   {relatedArticles.length > 0 && (

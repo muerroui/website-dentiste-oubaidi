@@ -15,7 +15,7 @@ export function BookVisitCtaSection({
   language = "fr-MA",
   badge = language === "ar-MA" ? "احجز موعدك" : "Réserver votre créneau",
   title = language === "ar-MA" ? "احجز زيارتك للعيادة" : "Planifier votre visite",
-  description = language === "ar-MA" ? "اختر الموعد المناسب لك عبر الاستمارة، أو تواصل مع فريق استقبال العيادة بالهاتف أو واتساب." : "Choisissez un horaire adapté via notre formulaire en ligne ou contactez directement notre secrétariat par téléphone ou WhatsApp.",
+  description = language === "ar-MA" ? "أرسل طلب موعد عبر الاستمارة، أو تواصل مع فريق العيادة بالهاتف أو واتساب لمعرفة المواعيد المتاحة." : "Envoyez une demande de rendez-vous via le formulaire, ou contactez le cabinet par téléphone ou WhatsApp pour connaître les disponibilités.",
   ctaLabel = language === "ar-MA" ? "حجز موعد" : "Prendre rendez-vous",
   ctaHref = "/contact-acces-kenitra",
 }: BookVisitCtaSectionProps) {

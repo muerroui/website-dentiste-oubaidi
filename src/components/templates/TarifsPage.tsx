@@ -1,4 +1,5 @@
-import type { SiteLanguage } from "@/data/locales";
+import Link from "next/link";
+import { getLocalizedPath, type SiteLanguage } from "@/data/locales";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
@@ -32,6 +33,13 @@ export function TarifsPage({ language = "fr-MA" }: { language?: SiteLanguage } =
           />
           <TarifsTreatmentsGridSection language={language} />
           <TarifsTableSection language={language} />
+          <section className="section light-subtle">
+            <div className="container is-narrow">
+              <h2 className="heading is-medium">{t("Comprendre votre devis dentaire", "كيف تفهم عرض سعر علاج الأسنان؟")}</h2>
+              <p className="paragraph">{t("Les questions à poser au cabinet et à votre organisme avant le traitement.", "أسئلة يمكنك طرحها على العيادة وجهة التغطية الصحية قبل العلاج.")}</p>
+              <Link href={getLocalizedPath("/guides/comprendre-devis-remboursement-soins-dentaires", language)}>{t("Lire le guide du devis et du remboursement", "اقرأ دليل عرض السعر والتعويض")}</Link>
+            </div>
+          </section>
           <BookingSection language={language} />
           <LocationSection language={language} variant="row" />
           <Footer language={language} pathname="/tarifs-mutuelles" />

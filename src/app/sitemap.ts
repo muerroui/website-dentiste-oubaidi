@@ -3,6 +3,7 @@ import { CLINIC_INFO } from "@/data/clinic-info";
 import { SOINS_DATA } from "@/data/soins";
 import { ARTICLES_DATA } from "@/data/articles";
 import { getArabicPath, getLanguageAlternates } from "@/data/locales";
+import { SEO_GUIDES } from "@/data/seo-guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CLINIC_INFO.siteUrl;
@@ -55,7 +56,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  const frenchRoutes = [...staticRoutes, ...soinRoutes, ...articleRoutes];
+  const guideRoutes: MetadataRoute.Sitemap = SEO_GUIDES.map((guide) => ({
+    url: `${baseUrl}/guides/${guide.slug}`,
+    lastModified: new Date("2026-12-13"),
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+  const frenchRoutes = [...staticRoutes, ...soinRoutes, ...articleRoutes, ...guideRoutes];
   const arabicRoutes = frenchRoutes.map((route) => ({
     url: `${baseUrl}${getArabicPath(new URL(route.url).pathname)}`,
     lastModified: updated,

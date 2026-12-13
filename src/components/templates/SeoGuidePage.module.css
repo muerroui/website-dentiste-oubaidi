@@ -1,0 +1,9 @@
+.page :global(.hero-primary-overlay) {
+  background: #102e20;
+  opacity: 0.58;
+  mix-blend-mode: normal;
+}
+
+.page :global(.hero-primary-about-text) {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.38);
+}
