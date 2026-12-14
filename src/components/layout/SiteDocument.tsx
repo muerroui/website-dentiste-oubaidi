@@ -61,6 +61,8 @@ export function SiteDocument({
       className={`${geistSans.variable} ${geistMono.variable} ${lora.variable} ${language === "ar-MA" ? arabic.variable : ""} w-mod-js`}
     >
       <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MKPCRWSJ" />
+        <script dangerouslySetInnerHTML={{ __html: "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());" }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
