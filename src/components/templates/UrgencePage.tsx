@@ -17,7 +17,7 @@ const URGENCE_STEPS = [
   {
     num: "01",
     title: "Contact rapide",
-    desc: "Appelez le secrétariat avant de vous déplacer. Précisez le motif, depuis quand il est présent et si vous avez reçu un choc.",
+    desc: "Appelez le secrétariat avant de vous déplacer. Précisez votre motif d’appel, depuis quand les symptômes ont commencé et si vous avez reçu un choc. Signalez également tout gonflement ou toute fièvre.",
   },
   {
     num: "02",
@@ -35,7 +35,7 @@ const URGENCE_STEPS_AR = [
   {
     num: "01",
     title: "الاتصال بالعيادة",
-    desc: "اتصل بفريق الاستقبال قبل التوجه إلى العيادة. اذكر سبب الاتصال ومتى بدأ العرض وما إذا تعرضت لإصابة.",
+    desc: "اتصل بفريق الاستقبال قبل التوجه إلى العيادة. اذكر سبب الاتصال، ومتى بدأت الأعراض، وما إذا تعرضت لإصابة. أخبر الفريق أيضاً إذا لاحظت تورماً أو ارتفاعاً في الحرارة.",
   },
   {
     num: "02",

@@ -419,7 +419,7 @@ export const SOINS_DATA: SoinData[] = [
     section2Title: "Que comprend le devis ? Quand envisager une greffe osseuse ?",
     middleParagraphs: [
       "Si le volume d’os est insuffisant, une greffe osseuse peut être envisagée. Ce n’est pas une étape systématique. Le dentiste explique l’indication, les étapes supplémentaires et, le cas échéant, l’orientation vers un autre praticien.",
-      "Le devis écrit distingue la pose de l’implant et la phase prothétique. Vérifiez avec le cabinet si le bilan, l’imagerie, le pilier, la couronne, le provisoire et les actes complémentaires sont inclus ou facturés séparément.",
+      "Le devis écrit distingue la pose de l’implant et la phase prothétique. Vérifiez avec le cabinet si le bilan, l’imagerie, le pilier, la couronne, le provisoire et les actes complémentaires sont inclus ou facturés séparément. Demandez également si les rendez-vous de suivi sont compris dans le devis ou facturés séparément.",
     ],
     bulletGroup2: [
       "Couronne zircone sur implant sans armature métallique ni ombre grise",
@@ -635,6 +635,10 @@ export const SOINS_DATA: SoinData[] = [
       },
     ],
     faq: [
+      {
+        question: "Que se passe-t-il si je perds un aligneur ou mon appareil de contention ?",
+        answer: "Contactez le cabinet pour connaître la marche à suivre. Vous pouvez aussi demander, avant le traitement, si le remplacement d’un appareil perdu ou endommagé entraîne des frais supplémentaires.",
+      },
       {
         question: "Combien de temps faut-il porter des aligneurs ?",
         answer:

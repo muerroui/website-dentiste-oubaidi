@@ -388,7 +388,8 @@ export const ARTICLES_DATA: ArticleData[] = [
       {
         label: "Appeler pour une urgence dentaire à Kénitra",
         href: "/urgence-dentaire-kenitra",
-      }
+      },
+      { label: "Comprendre le détartrage et les soins des gencives", href: "/guides/detartrage-soins-gencives-kenitra" },
     ],
     sources: [
       {
@@ -461,6 +462,7 @@ export const ARTICLES_DATA: ArticleData[] = [
     relatedLinks: [
       { label: "Coordonnées et accès au cabinet", href: "/contact-acces-kenitra" },
       { label: "Comprendre les devis et la mutuelle", href: "/tarifs-mutuelles#tableau-honoraires" },
+      { label: "Comprendre le déroulement d’une extraction dentaire", href: "/guides/extraction-dentaire-dent-sagesse-kenitra" },
     ],
     sources: [
       { label: "NHS — Extraction des dents de sagesse", href: "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/" },

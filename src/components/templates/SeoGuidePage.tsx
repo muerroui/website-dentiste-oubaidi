@@ -38,6 +38,9 @@ export function SeoGuidePage({ guide, language }: { guide: SeoGuide; language: S
                 {copy.sections.map((section) => <section key={section.title}>
                   <h2>{section.title}</h2>
                   {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                  {guide.slug === "detartrage-soins-gencives-kenitra" && section === copy.sections[copy.sections.length - 1] && (
+                    <p><Link href={getLocalizedPath("/tarifs-mutuelles", language)}>{ar ? "التعرّف على الأسعار وعرض تكلفة العلاج" : "Comprendre les tarifs et les devis"}</Link></p>
+                  )}
                 </section>)}
                 <p>{ar ? "هذه المعلومات عامة ولا تغني عن الفحص أو التشخيص المناسب لحالتك." : "Ces informations générales ne remplacent pas un examen ni un diagnostic adapté à votre situation."}</p>
                 <p><Link href={getLocalizedPath(guide.relatedHref, language)}>{copy.relatedLabel}</Link>{" · "}<Link href={getLocalizedPath("/tarifs-mutuelles", language)}>{ar ? "التكلفة والتغطية الصحية" : "Tarifs et couverture santé"}</Link></p>
